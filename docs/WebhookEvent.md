@@ -12,7 +12,7 @@ The `request.completed` webhook. Signed: `X-ScrapeBadger-Signature` is `sha256=`
 |**requestId** | **String** |  |  |
 |**batchId** | **String** |  |  |
 |**status** | **Integer** | The call&#39;s own HTTP status. |  |
-|**headers** | **Map&lt;String, String&gt;** | The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms, x-api-tier). |  |
+|**headers** | **Map&lt;String, String&gt;** | The call&#39;s kept response headers, lower-case (content-type, x-credits-used, x-request-duration-ms). |  |
 |**resultUrl** | **String** |  |  |
 |**resultExpiresAt** | **Integer** | Unix time. |  |
 |**bodySize** | **Integer** |  |  |

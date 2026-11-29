@@ -65,19 +65,19 @@ public class AccountInfoTest {
     }
 
     /**
-     * Test the property 'tier'
+     * Test the property 'maxConcurrency'
      */
     @Test
-    public void tierTest() {
-        // TODO: test tier
+    public void maxConcurrencyTest() {
+        // TODO: test maxConcurrency
     }
 
     /**
-     * Test the property 'rateLimitPerMinute'
+     * Test the property 'concurrentRequests'
      */
     @Test
-    public void rateLimitPerMinuteTest() {
-        // TODO: test rateLimitPerMinute
+    public void concurrentRequestsTest() {
+        // TODO: test concurrentRequests
     }
 
     /**

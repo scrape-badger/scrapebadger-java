@@ -2,7 +2,7 @@
 
 # AccountInfo
 
-Account information response.
+Account information response: credit balances and max concurrency.
 
 ## Properties
 
@@ -11,8 +11,8 @@ Account information response.
 |**creditsBalance** | **Integer** |  |  |
 |**subscriptionCreditsBalance** | **Integer** |  |  |
 |**totalCreditsBalance** | **Integer** |  |  |
-|**tier** | **String** |  |  |
-|**rateLimitPerMinute** | **Integer** |  |  |
+|**maxConcurrency** | **Integer** |  |  |
+|**concurrentRequests** | **Integer** |  |  |
 |**subscription** | [**SubscriptionInfo**](SubscriptionInfo.md) |  |  [optional] |
 |**agentTrial** | [**AgentTrialInfo**](AgentTrialInfo.md) |  |  [optional] |
 

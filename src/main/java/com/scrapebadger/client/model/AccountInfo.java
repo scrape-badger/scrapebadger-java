@@ -49,7 +49,7 @@ import java.util.Set;
 import com.scrapebadger.client.JSON;
 
 /**
- * Account information response.
+ * Account information response: credit balances and max concurrency.
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.10.0")
 public class AccountInfo {
@@ -68,15 +68,15 @@ public class AccountInfo {
   @javax.annotation.Nonnull
   private Integer totalCreditsBalance;
 
-  public static final String SERIALIZED_NAME_TIER = "tier";
-  @SerializedName(SERIALIZED_NAME_TIER)
-  @javax.annotation.Nullable
-  private String tier;
+  public static final String SERIALIZED_NAME_MAX_CONCURRENCY = "max_concurrency";
+  @SerializedName(SERIALIZED_NAME_MAX_CONCURRENCY)
+  @javax.annotation.Nonnull
+  private Integer maxConcurrency;
 
-  public static final String SERIALIZED_NAME_RATE_LIMIT_PER_MINUTE = "rate_limit_per_minute";
-  @SerializedName(SERIALIZED_NAME_RATE_LIMIT_PER_MINUTE)
-  @javax.annotation.Nullable
-  private Integer rateLimitPerMinute;
+  public static final String SERIALIZED_NAME_CONCURRENT_REQUESTS = "concurrent_requests";
+  @SerializedName(SERIALIZED_NAME_CONCURRENT_REQUESTS)
+  @javax.annotation.Nonnull
+  private Integer concurrentRequests;
 
   public static final String SERIALIZED_NAME_SUBSCRIPTION = "subscription";
   @SerializedName(SERIALIZED_NAME_SUBSCRIPTION)
@@ -148,41 +148,41 @@ public class AccountInfo {
   }
 
 
-  public AccountInfo tier(@javax.annotation.Nullable String tier) {
-    this.tier = tier;
+  public AccountInfo maxConcurrency(@javax.annotation.Nonnull Integer maxConcurrency) {
+    this.maxConcurrency = maxConcurrency;
     return this;
   }
 
   /**
-   * Get tier
-   * @return tier
+   * Get maxConcurrency
+   * @return maxConcurrency
    */
-  @javax.annotation.Nullable
-  public String getTier() {
-    return tier;
+  @javax.annotation.Nonnull
+  public Integer getMaxConcurrency() {
+    return maxConcurrency;
   }
 
-  public void setTier(@javax.annotation.Nullable String tier) {
-    this.tier = tier;
+  public void setMaxConcurrency(@javax.annotation.Nonnull Integer maxConcurrency) {
+    this.maxConcurrency = maxConcurrency;
   }
 
 
-  public AccountInfo rateLimitPerMinute(@javax.annotation.Nullable Integer rateLimitPerMinute) {
-    this.rateLimitPerMinute = rateLimitPerMinute;
+  public AccountInfo concurrentRequests(@javax.annotation.Nonnull Integer concurrentRequests) {
+    this.concurrentRequests = concurrentRequests;
     return this;
   }
 
   /**
-   * Get rateLimitPerMinute
-   * @return rateLimitPerMinute
+   * Get concurrentRequests
+   * @return concurrentRequests
    */
-  @javax.annotation.Nullable
-  public Integer getRateLimitPerMinute() {
-    return rateLimitPerMinute;
+  @javax.annotation.Nonnull
+  public Integer getConcurrentRequests() {
+    return concurrentRequests;
   }
 
-  public void setRateLimitPerMinute(@javax.annotation.Nullable Integer rateLimitPerMinute) {
-    this.rateLimitPerMinute = rateLimitPerMinute;
+  public void setConcurrentRequests(@javax.annotation.Nonnull Integer concurrentRequests) {
+    this.concurrentRequests = concurrentRequests;
   }
 
 
@@ -237,8 +237,8 @@ public class AccountInfo {
     return Objects.equals(this.creditsBalance, accountInfo.creditsBalance) &&
         Objects.equals(this.subscriptionCreditsBalance, accountInfo.subscriptionCreditsBalance) &&
         Objects.equals(this.totalCreditsBalance, accountInfo.totalCreditsBalance) &&
-        Objects.equals(this.tier, accountInfo.tier) &&
-        Objects.equals(this.rateLimitPerMinute, accountInfo.rateLimitPerMinute) &&
+        Objects.equals(this.maxConcurrency, accountInfo.maxConcurrency) &&
+        Objects.equals(this.concurrentRequests, accountInfo.concurrentRequests) &&
         Objects.equals(this.subscription, accountInfo.subscription) &&
         Objects.equals(this.agentTrial, accountInfo.agentTrial);
   }
@@ -249,7 +249,7 @@ public class AccountInfo {
 
   @Override
   public int hashCode() {
-    return Objects.hash(creditsBalance, subscriptionCreditsBalance, totalCreditsBalance, tier, rateLimitPerMinute, subscription, agentTrial);
+    return Objects.hash(creditsBalance, subscriptionCreditsBalance, totalCreditsBalance, maxConcurrency, concurrentRequests, subscription, agentTrial);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -266,8 +266,8 @@ public class AccountInfo {
     sb.append("    creditsBalance: ").append(toIndentedString(creditsBalance)).append("\n");
     sb.append("    subscriptionCreditsBalance: ").append(toIndentedString(subscriptionCreditsBalance)).append("\n");
     sb.append("    totalCreditsBalance: ").append(toIndentedString(totalCreditsBalance)).append("\n");
-    sb.append("    tier: ").append(toIndentedString(tier)).append("\n");
-    sb.append("    rateLimitPerMinute: ").append(toIndentedString(rateLimitPerMinute)).append("\n");
+    sb.append("    maxConcurrency: ").append(toIndentedString(maxConcurrency)).append("\n");
+    sb.append("    concurrentRequests: ").append(toIndentedString(concurrentRequests)).append("\n");
     sb.append("    subscription: ").append(toIndentedString(subscription)).append("\n");
     sb.append("    agentTrial: ").append(toIndentedString(agentTrial)).append("\n");
     sb.append("}");
@@ -295,8 +295,8 @@ public class AccountInfo {
     openapiFields.add("credits_balance");
     openapiFields.add("subscription_credits_balance");
     openapiFields.add("total_credits_balance");
-    openapiFields.add("tier");
-    openapiFields.add("rate_limit_per_minute");
+    openapiFields.add("max_concurrency");
+    openapiFields.add("concurrent_requests");
     openapiFields.add("subscription");
     openapiFields.add("agent_trial");
 
@@ -305,8 +305,8 @@ public class AccountInfo {
     openapiRequiredFields.add("credits_balance");
     openapiRequiredFields.add("subscription_credits_balance");
     openapiRequiredFields.add("total_credits_balance");
-    openapiRequiredFields.add("tier");
-    openapiRequiredFields.add("rate_limit_per_minute");
+    openapiRequiredFields.add("max_concurrency");
+    openapiRequiredFields.add("concurrent_requests");
   }
 
   /**
@@ -337,9 +337,6 @@ public class AccountInfo {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      if ((jsonObj.get("tier") != null && !jsonObj.get("tier").isJsonNull()) && !jsonObj.get("tier").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `tier` to be a primitive type in the JSON string but got `%s`", jsonObj.get("tier").toString()));
-      }
       // validate the optional field `subscription`
       if (jsonObj.get("subscription") != null && !jsonObj.get("subscription").isJsonNull()) {
         SubscriptionInfo.validateJsonElement(jsonObj.get("subscription"));
