@@ -983,6 +983,30 @@ public class TwitterApiTest {
     }
 
     /**
+     * Search tweets across communities
+     *
+     * Search tweets posted in communities, across every community.  The Top and Latest tabs of X&#39;s community search page. &#x60;tweet_type&#x60; is &#x60;Top&#x60; (default) or &#x60;Latest&#x60;. Each tweet carries &#x60;community_id&#x60; and &#x60;community_name&#x60;, the community it was posted in. &#x60;/communities/search&#x60; finds communities by name; &#x60;/communities/{community_id}/search_tweets&#x60; searches inside one community.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterSearchTweetsAcrossCommunitiesTest() throws ApiException {
+        String query = null;
+        String tweetType = null;
+        Integer count = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterSearchTweetsAcrossCommunities(query, tweetType, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Search users
      *
      * Search for users by query.
