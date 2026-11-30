@@ -167,7 +167,7 @@ public class BookingApiTest {
     /**
      * Search properties
      *
-     * Search Booking.com properties by destination, with dates, occupancy, sorting and filters. Returns prices, review scores, coordinates, room configuration and photos. Paginate with &#x60;offset&#x60;.
+     * Search Booking.com properties by destination, with dates, occupancy, sorting and filters. Returns prices, review scores, coordinates, room configuration and photos. Paginate with &#x60;offset&#x60;, up to 1000: split a search with more results into narrower ones (property type, star class, a smaller destination) and merge on &#x60;property_id&#x60;.
      *
      * @throws ApiException if the Api call fails
      */
