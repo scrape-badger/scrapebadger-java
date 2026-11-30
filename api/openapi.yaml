@@ -10013,8 +10013,9 @@ paths:
       - application/json
   /v1/baidu/search:
     get:
-      description: "Baidu web SERP — organic results with real target URLs, related\
-        \ searches, total count."
+      description: |-
+        Baidu web SERP — organic results with real target URLs, Baidu's own cards (Baike, its AI
+        answer, images, goods ...) in `cards`, related searches, total count.
       operationId: baidu_baidu_web_search
       parameters:
       - description: "Search keywords, e.g. '咖啡机' or 'coffee machine'"
