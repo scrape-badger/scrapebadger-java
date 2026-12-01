@@ -15,6 +15,7 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
+import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -34,9 +35,669 @@ public class NaverApiTest {
     private final NaverApi api = new NaverApi();
 
     /**
+     * Cafe search
+     *
+     * Naver Cafe community posts — title, URL, cafe name, snippet, comment count and publish time.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverCafeSearchTest() throws ApiException {
+        String query = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverCafeSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Clip search
+     *
+     * Naver Clip short-form videos — title, URL, author, view count and publish time.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverClipSearchTest() throws ApiException {
+        String query = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverClipSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get group review summary
+     *
+     * The combined rating summary of a storefront variant group.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetGroupReviewSummaryTest() throws ApiException {
+        String groupProductNo = null;
+        String leafCategoryId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetGroupReviewSummary(groupProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get live broadcast
+     *
+     * A Naver Shopping Live broadcast — title, status, schedule, channel and the products it features.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetLiveBroadcastTest() throws ApiException {
+        String broadcastId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetLiveBroadcast(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get live broadcast counts
+     *
+     * Viewer, like and comment counts of a Shopping Live broadcast.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetLiveBroadcastCountsTest() throws ApiException {
+        String broadcastId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetLiveBroadcastCounts(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get live channel
+     *
+     * A Naver Shopping Live channel&#39;s profile (the seller or brand behind it).
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetLiveChannelTest() throws ApiException {
+        String channelId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetLiveChannel(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get live shortclip
+     *
+     * A Shopping Live short clip — title, channel, counts and the products it features.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetLiveShortclipTest() throws ApiException {
+        String shortclipId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetLiveShortclip(shortclipId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get place photos
+     *
+     * Photos of a Naver place — full-size and thumbnail URLs, dimensions, caption and date, cursor-paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetPlacePhotosTest() throws ApiException {
+        String placeId = null;
+        String mediaSource = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetPlacePhotos(placeId, mediaSource, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get product detail
+     *
+     * Full detail of a Naver storefront product — price and discount, rating and review count, brand, images, options, delivery, seller and category.  For a SmartStore product the record can be partial: then &#x60;detail_source&#x60; is &#x60;smartstore_enrich&#x60; and &#x60;missing_fields&#x60; lists what could not be filled.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetProductDetailTest() throws ApiException {
+        String productNo = null;
+        String host = null;
+        String storeUrl = null;
+        String channelUid = null;
+        String broadcastId = null;
+        String liveChannelId = null;
+        String query = null;
+        Boolean includeDetail = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetProductDetail(productNo, host, storeUrl, channelUid, broadcastId, liveChannelId, query, includeDetail, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get product group
+     *
+     * The variant group a storefront product belongs to — group id and member origin product numbers.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetProductGroupTest() throws ApiException {
+        String originProductNo = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetProductGroup(originProductNo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get product review summary
+     *
+     * A storefront product&#39;s rating summary — average score, review count, star distribution and media/type counts.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetProductReviewSummaryTest() throws ApiException {
+        String originProductNo = null;
+        String leafCategoryId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetProductReviewSummary(originProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get review detail
+     *
+     * A Naver storefront review by id.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetReviewDetailTest() throws ApiException {
+        String reviewId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetReviewDetail(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get review page data
+     *
+     * The structured data Naver&#39;s public review page carries for a review, for advanced use.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetReviewPageDataTest() throws ApiException {
+        String reviewId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetReviewPageData(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get review video key
+     *
+     * The playback key for a video attached to a review.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetReviewVideoKeyTest() throws ApiException {
+        String attachVid = null;
+        String stamp = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetReviewVideoKey(attachVid, stamp, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get store bestsellers
+     *
+     * A storefront&#39;s bestselling products for a period.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetStoreBestsellersTest() throws ApiException {
+        String storeUrl = null;
+        String host = null;
+        String period = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetStoreBestsellers(storeUrl, host, period, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get store categories
+     *
+     * The display-category tree shoppers browse a storefront by.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetStoreCategoriesTest() throws ApiException {
+        String storeUrl = null;
+        String host = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetStoreCategories(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get store products
+     *
+     * A storefront&#39;s product listing cards — name, price, discount, stock, review summary and image — with the total product count.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetStoreProductsTest() throws ApiException {
+        String storeUrl = null;
+        String host = null;
+        String categoryId = null;
+        Integer page = null;
+        Integer size = null;
+        String sort = null;
+        String channelUid = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetStoreProducts(storeUrl, host, categoryId, page, size, sort, channelUid, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get store profile
+     *
+     * A Naver SmartStore or Brand Store seller profile — name, description, logo, follower and sale counts, seller grade. Personal identity fields are omitted.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverGetStoreProfileTest() throws ApiException {
+        String storeUrl = null;
+        String host = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverGetStoreProfile(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Image search
+     *
+     * Naver image search — thumbnail and full-size URLs, dimensions, title and source site.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverImageSearchTest() throws ApiException {
+        String query = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverImageSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Knowledge iN search
+     *
+     * Naver Knowledge iN (지식iN) Q&amp;A threads — question, answer, author and publish time.  One page of results; there is no deeper pagination.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverKnowledgeInSearchTest() throws ApiException {
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverKnowledgeInSearch(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live broadcast product categories
+     *
+     * The product categories of a Shopping Live broadcast.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveBroadcastProductCategoriesTest() throws ApiException {
+        String broadcastId = null;
+        String attachmentType = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveBroadcastProductCategories(broadcastId, attachmentType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live broadcast products
+     *
+     * The products a Shopping Live broadcast sells, paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveBroadcastProductsTest() throws ApiException {
+        String broadcastId = null;
+        Integer page = null;
+        Integer size = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveBroadcastProducts(broadcastId, page, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live channel broadcasts
+     *
+     * A Shopping Live channel&#39;s broadcasts, including upcoming scheduled ones.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveChannelBroadcastsTest() throws ApiException {
+        String channelId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveChannelBroadcasts(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live channel products
+     *
+     * The products a Shopping Live channel sells, cursor-paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveChannelProductsTest() throws ApiException {
+        String channelId = null;
+        String next = null;
+        Integer size = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveChannelProducts(channelId, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live channel shortclips
+     *
+     * A Shopping Live channel&#39;s short clips, cursor-paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveChannelShortclipsTest() throws ApiException {
+        String channelId = null;
+        String sortType = null;
+        String next = null;
+        Integer size = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveChannelShortclips(channelId, sortType, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live replay products
+     *
+     * The product timeline of an ended Shopping Live broadcast&#39;s replay.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveReplayProductsTest() throws ApiException {
+        String broadcastId = null;
+        Boolean includeBefore = null;
+        String next = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveReplayProducts(broadcastId, includeBefore, next, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List live shortclip products
+     *
+     * The products a Shopping Live short clip sells, paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListLiveShortclipProductsTest() throws ApiException {
+        String shortclipId = null;
+        String attachmentType = null;
+        Integer page = null;
+        Integer size = null;
+        String sort = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListLiveShortclipProducts(shortclipId, attachmentType, page, size, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List product Q&amp;A
+     *
+     * A storefront product&#39;s shopper questions, paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListProductQATest() throws ApiException {
+        String originProductNo = null;
+        String storeUrl = null;
+        String productNo = null;
+        String host = null;
+        String channelUid = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListProductQA(originProductNo, storeUrl, productNo, host, channelUid, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * List product reviews
+     *
+     * A storefront product&#39;s reviews — rating, body, masked author, purchased options and media — paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverListProductReviewsTest() throws ApiException {
+        String originProductNo = null;
+        String storeUrl = null;
+        String productNo = null;
+        String host = null;
+        String channelUid = null;
+        Integer checkoutMerchantNo = null;
+        Integer page = null;
+        String sort = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverListProductReviews(originProductNo, storeUrl, productNo, host, channelUid, checkoutMerchantNo, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Naver blog search
      *
-     * Naver blog vertical — post title, blog name and real post URLs.
+     * Naver blog vertical — post title, blog name, snippet, publish time and post URL.
      *
      * @throws ApiException if the Api call fails
      */
@@ -69,6 +730,9 @@ public class NaverApiTest {
         String endDate = null;
         String timeUnit = null;
         Integer count = null;
+        String age = null;
+        String gender = null;
+        String device = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -76,14 +740,14 @@ public class NaverApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.naverNaverDatalabShoppingKeywordInsight(categoryId, startDate, endDate, timeUnit, count, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.naverNaverDatalabShoppingKeywordInsight(categoryId, startDate, endDate, timeUnit, count, age, gender, device, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
     /**
      * Naver news search
      *
-     * Naver news vertical — publisher, age string and real article URLs.
+     * Naver news vertical — headline, publisher, snippet, publish time and article URL.
      *
      * @throws ApiException if the Api call fails
      */
@@ -91,6 +755,7 @@ public class NaverApiTest {
     public void naverNaverNewsSearchTest() throws ApiException {
         String query = null;
         Integer page = null;
+        String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -98,14 +763,14 @@ public class NaverApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.naverNaverNewsSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.naverNaverNewsSearch(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
     /**
      * Naver place detail
      *
-     * Naver Place detail by place id.
+     * Naver Place detail by place id — categories, addresses, phone, website, rating, menus, photos and coordinates.
      *
      * @throws ApiException if the Api call fails
      */
@@ -126,13 +791,17 @@ public class NaverApiTest {
     /**
      * Naver Place/Local search
      *
-     * Naver Place/Local search — name, category, rating, hours status.
+     * Naver Place/Local search — places with category, road and lot-number addresses, phone, rating, review counts, opening status, coordinates and badges, plus the total match count.
      *
      * @throws ApiException if the Api call fails
      */
     @Test
     public void naverNaverPlaceLocalSearchTest() throws ApiException {
         String query = null;
+        Integer start = null;
+        Integer display = null;
+        BigDecimal x = null;
+        BigDecimal y = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -140,7 +809,7 @@ public class NaverApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.naverNaverPlaceLocalSearch(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.naverNaverPlaceLocalSearch(query, start, display, x, y, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -154,6 +823,8 @@ public class NaverApiTest {
     @Test
     public void naverNaverPlaceVisitorReviewsTest() throws ApiException {
         String placeId = null;
+        String cursor = null;
+        Integer size = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -161,7 +832,7 @@ public class NaverApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.naverNaverPlaceVisitorReviews(placeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.naverNaverPlaceVisitorReviews(placeId, cursor, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -238,7 +909,7 @@ public class NaverApiTest {
     /**
      * Naver Shopping trending keyword rankings
      *
-     * Trending Naver Shopping keywords for a category (snxbest keyword rankings).
+     * Trending Naver Shopping keywords for a category, with rise/fall status and rank movement.
      *
      * @throws ApiException if the Api call fails
      */
@@ -262,7 +933,7 @@ public class NaverApiTest {
     /**
      * Naver web search
      *
-     * Naver integrated SERP — organic results plus the inline Place pack.
+     * Naver integrated SERP — organic results plus the inline Place pack.  Each organic result has the page &#x60;title&#x60;, the result &#x60;url&#x60;, the breadcrumb Naver shows (&#x60;display_url&#x60;), a &#x60;snippet&#x60; and the site name (&#x60;source&#x60;). &#x60;related_searches&#x60; holds Naver&#39;s related search keywords and &#x60;place_results&#x60; the local place pack, when Naver shows them for the query.
      *
      * @throws ApiException if the Api call fails
      */
@@ -270,6 +941,7 @@ public class NaverApiTest {
     public void naverNaverWebSearchTest() throws ApiException {
         String query = null;
         Integer page = null;
+        String view = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -277,14 +949,14 @@ public class NaverApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.naverNaverWebSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.naverNaverWebSearch(query, page, view, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
     /**
      * Search suggestions
      *
-     * Naver search-box suggestions.
+     * Naver search-box suggestions.  &#x60;suggestions&#x60; is empty when Naver has none for the term; an empty answer is not billed.
      *
      * @throws ApiException if the Api call fails
      */
@@ -299,6 +971,332 @@ public class NaverApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.naverSearchSuggestions(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping brand categories
+     *
+     * One level of the category tree that scopes /shopping/brand-rank.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingBrandCategoriesTest() throws ApiException {
+        String parentId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingBrandCategories(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping brand rankings
+     *
+     * The top 20 Naver Shopping brands for a category, age bracket and period — rank, name, logo, storefront URL and movement.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingBrandRankingsTest() throws ApiException {
+        String categoryId = null;
+        String ageType = null;
+        String sortType = null;
+        String periodType = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingBrandRankings(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping catalog search
+     *
+     * Full Naver Shopping catalog search — paginated products with catalogue identity, price, review stats, delivery fee and category path; ads stay in the list flagged &#x60;is_ad&#x60;.  The heaviest Naver call: a page can take up to about 90 seconds. An empty result is not billed.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingCatalogSearchTest() throws ApiException {
+        String query = null;
+        String sort = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingCatalogSearch(query, sort, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping category tree
+     *
+     * One level of the Naver Shopping ranking category tree, each node with its ancestor chain.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingCategoryTreeTest() throws ApiException {
+        String parentId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingCategoryTree(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping deals
+     *
+     * Naver Shopping&#39;s curated best-deal products for an audience — a fixed list of 12 with rank, catalogue id, price, discount and labels.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingDealsTest() throws ApiException {
+        String gender = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingDeals(gender, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping filtered search
+     *
+     * Naver Shopping product search narrowed by a brand and/or attribute id (at least one is required), up to 10 pages of 8 products in one response.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingFilteredSearchTest() throws ApiException {
+        String query = null;
+        String brandId = null;
+        String attributeId = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingFilteredSearch(query, brandId, attributeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping IT items
+     *
+     * Naver Shopping&#39;s curated \&quot;IT item\&quot; cards — themed lists, each with its products.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingItItemsTest() throws ApiException {
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingItItems(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping keyword periods
+     *
+     * The weeks or months available for the Naver Shopping new-keyword ranking of a category and age bracket.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingKeywordPeriodsTest() throws ApiException {
+        String categoryId = null;
+        String ageType = null;
+        String sortType = null;
+        String periodType = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingKeywordPeriods(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping Live keyword rankings
+     *
+     * Naver Shopping Live&#39;s trending search keyword ranking.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingLiveKeywordRankingsTest() throws ApiException {
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingLiveKeywordRankings(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping price compare
+     *
+     * Naver price comparison (가격비교) — for each matching catalog product, its offer count and the lowest-price seller offers. Can take up to about 90 seconds.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingPriceCompareTest() throws ApiException {
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingPriceCompare(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping product search
+     *
+     * Naver Shopping product search preview — every preview page in one response, each product with catalogue id, mall, price, discount, review score and category path. For deep paginated results use /shopping/search-catalog.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingProductSearchTest() throws ApiException {
+        String query = null;
+        String tab = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingProductSearch(query, tab, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping search filters
+     *
+     * The brand and attribute filters Naver Shopping offers for a query, with their value ids (use them with /shopping/search-filtered).
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingSearchFiltersTest() throws ApiException {
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingSearchFilters(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Shopping vertical
+     *
+     * Naver Shopping&#39;s curated products for a named section — a fixed list of 12.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverShoppingVerticalTest() throws ApiException {
+        String vertical = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverShoppingVertical(vertical, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Video search
+     *
+     * Naver video search — title, URL, duration, channel, view count, source and publish time.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverVideoSearchTest() throws ApiException {
+        String query = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverVideoSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Web vertical search
+     *
+     * Naver&#39;s web-document tab — organic documents with destination URL, display URL and snippet.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void naverWebVerticalSearchTest() throws ApiException {
+        String query = null;
+        Integer page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.naverWebVerticalSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
