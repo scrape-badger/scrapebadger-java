@@ -76,7 +76,7 @@ public class InstagramApiTest {
     /**
      * Get active stories
      *
-     * Active stories (account pool only).
+     * Active stories.
      *
      * @throws ApiException if the Api call fails
      */
@@ -137,7 +137,7 @@ public class InstagramApiTest {
     /**
      * Get followers
      *
-     * Followers list, paginated (account pool).
+     * Followers list, paginated.
      *
      * @throws ApiException if the Api call fails
      */
@@ -387,6 +387,8 @@ public class InstagramApiTest {
     /**
      * Recent hashtag posts
      *
+     * Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     *
      * @throws ApiException if the Api call fails
      */
     @Test
@@ -464,6 +466,8 @@ public class InstagramApiTest {
 
     /**
      * Top hashtag posts
+     *
+     * Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
      *
      * @throws ApiException if the Api call fails
      */

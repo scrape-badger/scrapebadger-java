@@ -249,7 +249,7 @@ public class Example {
     //ApiKeyAuth.setApiKeyPrefix("Token");
 
     GoogleApi apiInstance = new GoogleApi(defaultClient);
-    String q = "q_example"; // String | Cluster ID from a search result
+    String q = "q_example"; // String | The `id` of a `/scholar/search` result, e.g. 'QEhbjTxy5DIJ' (not `inline_links.versions.cluster_id`)
     String hl = "en"; // String | Language code
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -276,7 +276,7 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **q** | **String**| Cluster ID from a search result | |
+| **q** | **String**| The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;) | |
 | **hl** | **String**| Language code | [optional] [default to en] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
@@ -757,7 +757,7 @@ public class Example {
 
 Google AI Mode search
 
-Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district, wherever the request exits from. Located answers echo a &#x60;location&#x60; object.
+Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district. Located answers echo a &#x60;location&#x60; object.
 
 ### Example
 ```java
@@ -782,9 +782,9 @@ public class Example {
 
     GoogleApi apiInstance = new GoogleApi(defaultClient);
     String q = "q_example"; // String | Search query for AI-generated response
-    String gl = "us"; // String | Google country (market) code. It shapes the answer; it does not pick the exit IP's country. Defaults to the `location`'s country when `location` is set.
+    String gl = "us"; // String | Google country (market) code. It shapes the answer. Defaults to the `location`'s country when `location` is set.
     String hl = "en"; // String | Language code
-    Boolean includeHtml = true; // Boolean | Include the raw `answer_html` (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured `text_blocks` + `markdown`.
+    Boolean includeHtml = true; // Boolean | Include the raw `answer_html` (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured `text_blocks` + `markdown`.
     String location = "location_example"; // String | Answer as if the user were here: a Google canonical location name (e.g. `Wonju-si,Gangwon-do,South Korea`), a Google criteria ID, or an unambiguous short name within `gl`. Use only one of location, uule, or lat/lon.
     String uule = "uule_example"; // String | A Google UULE value in its `w+` (canonical name) or `j+` (coordinates) form.
     BigDecimal lat = new BigDecimal(78); // BigDecimal | Latitude of the user's location (with lon).
@@ -815,9 +815,9 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **q** | **String**| Search query for AI-generated response | |
-| **gl** | **String**| Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. | [optional] [default to us] |
+| **gl** | **String**| Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. | [optional] [default to us] |
 | **hl** | **String**| Language code | [optional] [default to en] |
-| **includeHtml** | **Boolean**| Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. | [optional] [default to true] |
+| **includeHtml** | **Boolean**| Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. | [optional] [default to true] |
 | **location** | **String**| Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. | [optional] |
 | **uule** | **String**| A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. | [optional] |
 | **lat** | **BigDecimal**| Latitude of the user&#39;s location (with lon). | [optional] |
@@ -1056,7 +1056,7 @@ public class Example {
 
 <a id="googleGoogleFlightsSearch"></a>
 # **googleGoogleFlightsSearch**
-> Object googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Google Flights search
 
@@ -1099,6 +1099,7 @@ public class Example {
     String hl = "en"; // String | 
     String stops = "any"; // String | 
     Integer maxPrice = 56; // Integer | 
+    String sortBy = "top"; // String | top (Google's order) | price (cheapest first)
     String departureToken = "departureToken_example"; // String | A round-trip offer's departure_token; returns the return-leg flights for that selected outbound (round-trip only).
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -1108,7 +1109,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleGoogleFlightsSearch");
@@ -1140,6 +1141,7 @@ public class Example {
 | **hl** | **String**|  | [optional] [default to en] |
 | **stops** | **String**|  | [optional] [default to any] |
 | **maxPrice** | **Integer**|  | [optional] |
+| **sortBy** | **String**| top (Google&#39;s order) | price (cheapest first) | [optional] [default to top] [enum: top, price] |
 | **departureToken** | **String**| A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). | [optional] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
@@ -1175,7 +1177,7 @@ public class Example {
 
 Google Lens visual search
 
-Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; (Scrapingdog parity alias) with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped (SCR-177, SCR-180).  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it (SCR-325).
+Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped.  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it.
 
 ### Example
 ```java
@@ -1313,7 +1315,7 @@ public class Example {
     String safe = "off"; // String | Safe search: off or active
     Integer filter = 56; // Integer | 
     Integer nfpr = 0; // Integer | Disable auto-correction
-    Boolean requireResolvedLinks = false; // Boolean | Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full).
+    Boolean requireResolvedLinks = false; // Boolean | Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with `POST /v1/google/resolve`.
     String output = "json"; // String | 
     String oq = "oq_example"; // String | Original query sent to Google. Defaults to q; an empty string omits it.
     String sourceid = "sourceid_example"; // String | Google source identifier. Defaults to chrome; an empty string omits it.
@@ -1384,7 +1386,7 @@ public class Example {
 | **safe** | **String**| Safe search: off or active | [optional] [default to off] |
 | **filter** | **Integer**|  | [optional] |
 | **nfpr** | **Integer**| Disable auto-correction | [optional] [default to 0] |
-| **requireResolvedLinks** | **Boolean**| Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). | [optional] [default to false] |
+| **requireResolvedLinks** | **Boolean**| Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. | [optional] [default to false] |
 | **output** | **String**|  | [optional] [default to json] [enum: json, html] |
 | **oq** | **String**| Original query sent to Google. Defaults to q; an empty string omits it. | [optional] |
 | **sourceid** | **String**| Google source identifier. Defaults to chrome; an empty string omits it. | [optional] |
@@ -1797,7 +1799,7 @@ public class Example {
     String domain = "google.com"; // String | Google domain
     String device = "desktop"; // String | Device target: desktop, mobile, iphone, android, tablet
     String userAgent = "userAgent_example"; // String | Custom User-Agent (overrides device)
-    Boolean requireResolvedLinks = false; // Boolean | Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full).
+    Boolean requireResolvedLinks = false; // Boolean | Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with `POST /v1/google/resolve`.
     String output = "json"; // String | Response format: json (parsed) or html (raw SERP)
     String location = "location_example"; // String | City-level geo-targeting
     String lr = "lr_example"; // String | Language restrict (e.g. lang_en)
@@ -1871,7 +1873,7 @@ public class Example {
 | **domain** | **String**| Google domain | [optional] [default to google.com] |
 | **device** | **String**| Device target: desktop, mobile, iphone, android, tablet | [optional] [default to desktop] [enum: desktop, mobile, iphone, android, tablet] |
 | **userAgent** | **String**| Custom User-Agent (overrides device) | [optional] |
-| **requireResolvedLinks** | **Boolean**| Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). | [optional] [default to false] |
+| **requireResolvedLinks** | **Boolean**| Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. | [optional] [default to false] |
 | **output** | **String**| Response format: json (parsed) or html (raw SERP) | [optional] [default to json] [enum: json, html] |
 | **location** | **String**| City-level geo-targeting | [optional] |
 | **lr** | **String**| Language restrict (e.g. lang_en) | [optional] |
@@ -1942,7 +1944,7 @@ public class Example {
 
 <a id="googleHotelDetails"></a>
 # **googleHotelDetails**
-> Object googleHotelDetails(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleHotelDetails(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Hotel details
 
@@ -1971,6 +1973,10 @@ public class Example {
     String propertyToken = "propertyToken_example"; // String | Property token
     String checkIn = "checkIn_example"; // String | YYYY-MM-DD
     String checkOut = "checkOut_example"; // String | YYYY-MM-DD
+    Integer adults = 2; // Integer | 
+    String currency = "USD"; // String | Accepted; rates are returned as Google shows them (no conversion)
+    String gl = "us"; // String | 
+    String hl = "en"; // String | Language code
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -1979,7 +1985,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleHotelDetails(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleHotelDetails(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleHotelDetails");
@@ -1999,6 +2005,10 @@ public class Example {
 | **propertyToken** | **String**| Property token | |
 | **checkIn** | **String**| YYYY-MM-DD | |
 | **checkOut** | **String**| YYYY-MM-DD | |
+| **adults** | **Integer**|  | [optional] [default to 2] |
+| **currency** | **String**| Accepted; rates are returned as Google shows them (no conversion) | [optional] [default to USD] |
+| **gl** | **String**|  | [optional] [default to us] |
+| **hl** | **String**| Language code | [optional] [default to en] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -2029,7 +2039,7 @@ public class Example {
 
 <a id="googleImmersiveProductDetail"></a>
 # **googleImmersiveProductDetail**
-> Object googleImmersiveProductDetail(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleImmersiveProductDetail(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Immersive product detail
 
@@ -2057,16 +2067,17 @@ public class Example {
     //ApiKeyAuth.setApiKeyPrefix("Token");
 
     GoogleApi apiInstance = new GoogleApi(defaultClient);
-    String productId = "productId_example"; // String | Google Shopping ``gpcid`` — the product_id returned on ``/shopping/search`` tiles. Scrapingdog-compatible.
-    String q = "q_example"; // String | Original search query that surfaced the product. Required by Google's ``/async/oapv`` RPC.
+    String pageToken = "pageToken_example"; // String | The ``page_token`` of a ``/shopping/search`` result (also in its ``scrapebadger_product_detail_link``). Carries the product, query and market, so ``product_id`` and ``q`` are not needed with it.
+    String productId = "productId_example"; // String | Google Shopping ``gpcid`` — the product_id returned on ``/shopping/search`` tiles. Required unless ``page_token`` is given.
+    String q = "q_example"; // String | Original search query that surfaced the product. Required with ``product_id``.
     String gl = "us"; // String | Country code (ISO 3166 alpha-2)
     String hl = "en"; // String | Language code
-    String catalogId = "catalogId_example"; // String | Optional ``catalogid`` from the Shopping tile (improves parity).
+    String catalogId = "catalogId_example"; // String | Optional ``catalogid`` from the Shopping tile (more complete results).
     String imageDocid = "imageDocid_example"; // String | Optional ``imageDocid`` for higher-fidelity images.
     String headlineOfferDocid = "headlineOfferDocid_example"; // String | Optional ``headlineOfferDocid`` to pin the featured seller.
     String mid = "mid_example"; // String | Optional Google Knowledge-Graph ``mid``.
-    Boolean includeOffers = false; // Boolean | When true, fetch the full merchant-offer list via a secondary RPC (``/async/piu_ps``). Adds ~1 s.
-    Boolean includeVariants = false; // Boolean | When true, fetch size/colour variants via a secondary RPC (``/async/toy_v``). Adds ~1 s.
+    Boolean includeOffers = false; // Boolean | When true, also return the full merchant-offer list. Adds ~1 s.
+    Boolean includeVariants = false; // Boolean | When true, also return size/colour variants. Adds ~1 s.
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -2075,7 +2086,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleImmersiveProductDetail(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleImmersiveProductDetail(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleImmersiveProductDetail");
@@ -2092,16 +2103,17 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **productId** | **String**| Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible. | |
-| **q** | **String**| Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC. | |
+| **pageToken** | **String**| The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. | [optional] |
+| **productId** | **String**| Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. | [optional] |
+| **q** | **String**| Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. | [optional] |
 | **gl** | **String**| Country code (ISO 3166 alpha-2) | [optional] [default to us] |
 | **hl** | **String**| Language code | [optional] [default to en] |
-| **catalogId** | **String**| Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). | [optional] |
+| **catalogId** | **String**| Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). | [optional] |
 | **imageDocid** | **String**| Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. | [optional] |
 | **headlineOfferDocid** | **String**| Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. | [optional] |
 | **mid** | **String**| Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. | [optional] |
-| **includeOffers** | **Boolean**| When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. | [optional] [default to false] |
-| **includeVariants** | **Boolean**| When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. | [optional] [default to false] |
+| **includeOffers** | **Boolean**| When true, also return the full merchant-offer list. Adds ~1 s. | [optional] [default to false] |
+| **includeVariants** | **Boolean**| When true, also return size/colour variants. Adds ~1 s. | [optional] [default to false] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -2308,7 +2320,7 @@ public class Example {
 
 Multi-seller offers by barcode
 
-Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; (resolved via Google web search) or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60; (read straight off Google&#39;s product page, all seller pages fetched in parallel).
+Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60;. A &#x60;&#x60;barcode&#x60;&#x60; that matches no product is a 404.
 
 ### Example
 ```java
@@ -2573,6 +2585,8 @@ public class Example {
 
 Related topics &amp; queries
 
+Related queries for a search term. Related topics are not available.
+
 ### Example
 ```java
 // Import classes:
@@ -2826,9 +2840,11 @@ public class Example {
 
 <a id="googleSearchGoogleJobs"></a>
 # **googleSearchGoogleJobs**
-> Object googleSearchGoogleJobs(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleSearchGoogleJobs(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Search Google Jobs
+
+Search Google Jobs. Page with &#x60;next_page_token&#x60; until &#x60;pagination.next&#x60; is null.
 
 ### Example
 ```java
@@ -2855,8 +2871,19 @@ public class Example {
     String q = "q_example"; // String | Job title, keywords
     String location = "location_example"; // String | 
     String gl = "us"; // String | 
-    String jobType = "jobType_example"; // String | 
-    String datePosted = "datePosted_example"; // String | 
+    String hl = "en"; // String | Language code, e.g. 'de'
+    String language = "language_example"; // String | Result language; overrides `hl`
+    String country = "country_example"; // String | Country code; overrides `gl`
+    String domain = "google.com"; // String | Google domain, e.g. google.de
+    String jobType = "jobType_example"; // String | FULLTIME | PARTTIME | CONTRACTOR | INTERN
+    String datePosted = "datePosted_example"; // String | today | 3days | week | month
+    String ltype = "ltype_example"; // String | Work location: remote | work_from_home | hybrid | onsite
+    String chips = "chips_example"; // String | Google Jobs filter chips, comma-separated
+    String uds = "uds_example"; // String | A filter's `uds` token from the `filters` of a previous response
+    String uule = "uule_example"; // String | Google UULE location
+    String lrad = "lrad_example"; // String | Search radius around the location
+    String mode = "serp"; // String | serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers).
+    String nextPageToken = "nextPageToken_example"; // String | `pagination.next` from the previous page
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -2865,7 +2892,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleSearchGoogleJobs(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleSearchGoogleJobs(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleSearchGoogleJobs");
@@ -2885,8 +2912,19 @@ public class Example {
 | **q** | **String**| Job title, keywords | |
 | **location** | **String**|  | [optional] |
 | **gl** | **String**|  | [optional] [default to us] |
-| **jobType** | **String**|  | [optional] |
-| **datePosted** | **String**|  | [optional] |
+| **hl** | **String**| Language code, e.g. &#39;de&#39; | [optional] [default to en] |
+| **language** | **String**| Result language; overrides &#x60;hl&#x60; | [optional] |
+| **country** | **String**| Country code; overrides &#x60;gl&#x60; | [optional] |
+| **domain** | **String**| Google domain, e.g. google.de | [optional] [default to google.com] |
+| **jobType** | **String**| FULLTIME | PARTTIME | CONTRACTOR | INTERN | [optional] |
+| **datePosted** | **String**| today | 3days | week | month | [optional] |
+| **ltype** | **String**| Work location: remote | work_from_home | hybrid | onsite | [optional] |
+| **chips** | **String**| Google Jobs filter chips, comma-separated | [optional] |
+| **uds** | **String**| A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response | [optional] |
+| **uule** | **String**| Google UULE location | [optional] |
+| **lrad** | **String**| Search radius around the location | [optional] |
+| **mode** | **String**| serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). | [optional] [default to serp] [enum: serp, rpc] |
+| **nextPageToken** | **String**| &#x60;pagination.next&#x60; from the previous page | [optional] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -3101,7 +3139,7 @@ public class Example {
 
 Search Google Scholar
 
-Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). Envelope carries &#x60;&#x60;scholar_results&#x60;&#x60; alias (Scrapingdog parity), &#x60;&#x60;related_searches&#x60;&#x60;, and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
+Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). The envelope also carries the same list as &#x60;&#x60;scholar_results&#x60;&#x60;, plus &#x60;&#x60;related_searches&#x60;&#x60; and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
 
 ### Example
 ```java
@@ -3289,9 +3327,11 @@ public class Example {
 
 <a id="googleSearchHotels"></a>
 # **googleSearchHotels**
-> Object googleSearchHotels(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleSearchHotels(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Search hotels
+
+Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
 
 ### Example
 ```java
@@ -3319,8 +3359,10 @@ public class Example {
     String checkIn = "checkIn_example"; // String | YYYY-MM-DD
     String checkOut = "checkOut_example"; // String | YYYY-MM-DD
     Integer adults = 2; // Integer | 
+    Integer children = 0; // Integer | 
     String currency = "USD"; // String | 
     String gl = "us"; // String | 
+    String hl = "en"; // String | Language code
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -3329,7 +3371,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleSearchHotels(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleSearchHotels(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleSearchHotels");
@@ -3350,8 +3392,10 @@ public class Example {
 | **checkIn** | **String**| YYYY-MM-DD | |
 | **checkOut** | **String**| YYYY-MM-DD | |
 | **adults** | **Integer**|  | [optional] [default to 2] |
+| **children** | **Integer**|  | [optional] [default to 0] |
 | **currency** | **String**|  | [optional] [default to USD] |
 | **gl** | **String**|  | [optional] [default to us] |
+| **hl** | **String**| Language code | [optional] [default to en] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -3386,6 +3430,8 @@ public class Example {
 
 Search patents
 
+Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
+
 ### Example
 ```java
 // Import classes:
@@ -3412,14 +3458,14 @@ public class Example {
     Integer page = 0; // Integer | 
     Integer num = 10; // Integer | 
     String sort = "sort_example"; // String | 'new' or 'old'
-    String inventor = "inventor_example"; // String | Inventor name(s)
-    String assignee = "assignee_example"; // String | Assignee / company name(s)
-    String country = "country_example"; // String | Country code (US, EP, WO, …)
+    String inventor = "inventor_example"; // String | Inventor name(s), comma-separated
+    String assignee = "assignee_example"; // String | Assignee / company name(s), comma-separated
+    String country = "country_example"; // String | Country code(s), comma-separated (US, EP, WO, …)
     String language = "language_example"; // String | Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH
     String status = "status_example"; // String | GRANT or APPLICATION
     String patentType = "patentType_example"; // String | PATENT or DESIGN
-    String before = "before_example"; // String | Before date YYYYMMDD
-    String after = "after_example"; // String | After date YYYYMMDD
+    String before = "before_example"; // String | Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101
+    String after = "after_example"; // String | After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -3449,14 +3495,14 @@ public class Example {
 | **page** | **Integer**|  | [optional] [default to 0] |
 | **num** | **Integer**|  | [optional] [default to 10] |
 | **sort** | **String**| &#39;new&#39; or &#39;old&#39; | [optional] |
-| **inventor** | **String**| Inventor name(s) | [optional] |
-| **assignee** | **String**| Assignee / company name(s) | [optional] |
-| **country** | **String**| Country code (US, EP, WO, …) | [optional] |
+| **inventor** | **String**| Inventor name(s), comma-separated | [optional] |
+| **assignee** | **String**| Assignee / company name(s), comma-separated | [optional] |
+| **country** | **String**| Country code(s), comma-separated (US, EP, WO, …) | [optional] |
 | **language** | **String**| Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH | [optional] |
 | **status** | **String**| GRANT or APPLICATION | [optional] |
 | **patentType** | **String**| PATENT or DESIGN | [optional] |
-| **before** | **String**| Before date YYYYMMDD | [optional] |
-| **after** | **String**| After date YYYYMMDD | [optional] |
+| **before** | **String**| Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 | [optional] |
+| **after** | **String**| After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 | [optional] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -3515,9 +3561,9 @@ public class Example {
     GoogleApi apiInstance = new GoogleApi(defaultClient);
     String q = "q_example"; // String | Product search query
     String gl = "us"; // String | 
-    Integer minPrice = 56; // Integer | 
-    Integer maxPrice = 56; // Integer | 
-    String sortBy = "sortBy_example"; // String | 
+    Integer minPrice = 56; // Integer | Minimum price
+    Integer maxPrice = 56; // Integer | Maximum price; below `min_price` is a 422
+    String sortBy = "sortBy_example"; // String | price_low | price_high | rating
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -3545,9 +3591,9 @@ public class Example {
 |------------- | ------------- | ------------- | -------------|
 | **q** | **String**| Product search query | |
 | **gl** | **String**|  | [optional] [default to us] |
-| **minPrice** | **Integer**|  | [optional] |
-| **maxPrice** | **Integer**|  | [optional] |
-| **sortBy** | **String**|  | [optional] |
+| **minPrice** | **Integer**| Minimum price | [optional] |
+| **maxPrice** | **Integer**| Maximum price; below &#x60;min_price&#x60; is a 422 | [optional] |
+| **sortBy** | **String**| price_low | price_high | rating | [optional] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |
@@ -3582,7 +3628,7 @@ public class Example {
 
 Search Scholar author profiles
 
-Search Google Scholar for author profiles by name.
+Search Google Scholar for author profiles by name. No matching profile is a 404.
 
 ### Example
 ```java
@@ -3608,8 +3654,8 @@ public class Example {
     GoogleApi apiInstance = new GoogleApi(defaultClient);
     String mauthors = "mauthors_example"; // String | Author name query (e.g. 'Geoffrey Hinton')
     String hl = "en"; // String | Language code
-    String afterAuthor = "afterAuthor_example"; // String | Pagination token (next page)
-    String beforeAuthor = "beforeAuthor_example"; // String | Pagination token (previous page)
+    String afterAuthor = "afterAuthor_example"; // String | Next-page token from a previous response
+    String beforeAuthor = "beforeAuthor_example"; // String | Previous-page token from a previous response
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
     String idempotencyKey = "idempotencyKey_example"; // String | 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call's current state (`Idempotent-Replayed: true`) without running or billing it again; on a different call it is `409 idempotency_key_reused`. Applies to async calls only; on a synchronous call it is ignored. Wins over `idempotency_key`.
@@ -3637,8 +3683,8 @@ public class Example {
 |------------- | ------------- | ------------- | -------------|
 | **mauthors** | **String**| Author name query (e.g. &#39;Geoffrey Hinton&#39;) | |
 | **hl** | **String**| Language code | [optional] [default to en] |
-| **afterAuthor** | **String**| Pagination token (next page) | [optional] |
-| **beforeAuthor** | **String**| Pagination token (previous page) | [optional] |
+| **afterAuthor** | **String**| Next-page token from a previous response | [optional] |
+| **beforeAuthor** | **String**| Previous-page token from a previous response | [optional] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
 | **idempotencyKey** | **String**| 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. | [optional] |

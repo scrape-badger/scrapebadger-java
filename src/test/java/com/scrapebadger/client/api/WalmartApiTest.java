@@ -153,7 +153,7 @@ public class WalmartApiTest {
     /**
      * Get seller profile
      *
-     * Marketplace seller profile — contact details, address, rating, policies.  No &#x60;page&#x60;: adding one makes Walmart&#39;s own SSR throw. Use &#x60;/sellers/{id}/products&#x60; for the catalogue.
+     * Marketplace seller profile — contact details, address, rating, policies.  Takes no &#x60;page&#x60; parameter: use &#x60;/sellers/{id}/products&#x60; for the catalogue.
      *
      * @throws ApiException if the Api call fails
      */

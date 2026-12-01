@@ -413,7 +413,7 @@ public class GooglePlayApi {
 
     /**
      * Get app detail
-     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.
+     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.  &#x60;developer.developer_id&#x60; is the id from the app&#39;s developer link: numeric where Play has a custom developer page, otherwise the developer name (e.g. \&quot;Spotify AB\&quot;). Pass it as-is to &#x60;/developers/{developer}&#x60;. &#x60;version&#x60; and &#x60;android_version_text&#x60; can be \&quot;Varies with device\&quot;; &#x60;android_version&#x60; is then null.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -442,7 +442,7 @@ public class GooglePlayApi {
 
     /**
      * Get app detail
-     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.
+     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.  &#x60;developer.developer_id&#x60; is the id from the app&#39;s developer link: numeric where Play has a custom developer page, otherwise the developer name (e.g. \&quot;Spotify AB\&quot;). Pass it as-is to &#x60;/developers/{developer}&#x60;. &#x60;version&#x60; and &#x60;android_version_text&#x60; can be \&quot;Varies with device\&quot;; &#x60;android_version&#x60; is then null.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -472,7 +472,7 @@ public class GooglePlayApi {
 
     /**
      * Get app detail (asynchronously)
-     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.
+     * Full app detail: ratings histogram, installs, pricing, IAP, developer, screenshots, version metadata and what&#39;s-new.  &#x60;developer.developer_id&#x60; is the id from the app&#39;s developer link: numeric where Play has a custom developer page, otherwise the developer name (e.g. \&quot;Spotify AB\&quot;). Pass it as-is to &#x60;/developers/{developer}&#x60;. &#x60;version&#x60; and &#x60;android_version_text&#x60; can be \&quot;Varies with device\&quot;; &#x60;android_version&#x60; is then null.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -840,7 +840,7 @@ public class GooglePlayApi {
 
     /**
      * Get app reviews
-     * Paginated app reviews via the Play batchexecute RPC.
+     * Paginated app reviews: send &#x60;next_page_token&#x60; back as &#x60;page_token&#x60; for the next page.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -872,7 +872,7 @@ public class GooglePlayApi {
 
     /**
      * Get app reviews
-     * Paginated app reviews via the Play batchexecute RPC.
+     * Paginated app reviews: send &#x60;next_page_token&#x60; back as &#x60;page_token&#x60; for the next page.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -905,7 +905,7 @@ public class GooglePlayApi {
 
     /**
      * Get app reviews (asynchronously)
-     * Paginated app reviews via the Play batchexecute RPC.
+     * Paginated app reviews: send &#x60;next_page_token&#x60; back as &#x60;page_token&#x60; for the next page.
      * @param appId Android package id, e.g. &#39;com.whatsapp&#39;. (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -940,7 +940,7 @@ public class GooglePlayApi {
     }
     /**
      * Build call for googlePlayGetDeveloperApps
-     * @param developer Developer name or numeric id (required)
+     * @param developer Developer name or numeric id: &#x60;developer.developer_id&#x60; from app detail (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
      * @param num Max apps; follows rail continuations above the page&#39;s directly-rendered slice (optional, default to 100)
@@ -1065,7 +1065,7 @@ public class GooglePlayApi {
     /**
      * Get developer apps
      * A developer&#39;s published apps.
-     * @param developer Developer name or numeric id (required)
+     * @param developer Developer name or numeric id: &#x60;developer.developer_id&#x60; from app detail (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
      * @param num Max apps; follows rail continuations above the page&#39;s directly-rendered slice (optional, default to 100)
@@ -1095,7 +1095,7 @@ public class GooglePlayApi {
     /**
      * Get developer apps
      * A developer&#39;s published apps.
-     * @param developer Developer name or numeric id (required)
+     * @param developer Developer name or numeric id: &#x60;developer.developer_id&#x60; from app detail (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
      * @param num Max apps; follows rail continuations above the page&#39;s directly-rendered slice (optional, default to 100)
@@ -1126,7 +1126,7 @@ public class GooglePlayApi {
     /**
      * Get developer apps (asynchronously)
      * A developer&#39;s published apps.
-     * @param developer Developer name or numeric id (required)
+     * @param developer Developer name or numeric id: &#x60;developer.developer_id&#x60; from app detail (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
      * @param num Max apps; follows rail continuations above the page&#39;s directly-rendered slice (optional, default to 100)
@@ -1855,7 +1855,7 @@ public class GooglePlayApi {
 
     /**
      * Search apps
-     * Search Google Play for apps and games (the ~30 server-rendered results; Play exposes no page parameter).
+     * Search Google Play for apps and games (Play&#39;s first ~30 results; Play has no further pages).
      * @param query Search keywords, e.g. &#39;puzzle&#39; (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -1885,7 +1885,7 @@ public class GooglePlayApi {
 
     /**
      * Search apps
-     * Search Google Play for apps and games (the ~30 server-rendered results; Play exposes no page parameter).
+     * Search Google Play for apps and games (Play&#39;s first ~30 results; Play has no further pages).
      * @param query Search keywords, e.g. &#39;puzzle&#39; (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)
@@ -1916,7 +1916,7 @@ public class GooglePlayApi {
 
     /**
      * Search apps (asynchronously)
-     * Search Google Play for apps and games (the ~30 server-rendered results; Play exposes no page parameter).
+     * Search Google Play for apps and games (Play&#39;s first ~30 results; Play has no further pages).
      * @param query Search keywords, e.g. &#39;puzzle&#39; (required)
      * @param country Play storefront country (gl), ISO 3166-1 alpha-2, e.g. &#39;US&#39; (optional, default to US)
      * @param lang Play content language (hl), e.g. &#39;en&#39; or &#39;pt-BR&#39; (optional, default to en)

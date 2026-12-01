@@ -21,6 +21,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
 import java.util.Arrays;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -60,6 +61,11 @@ public class GitHubNamedLink {
   @javax.annotation.Nonnull
   private String link;
 
+  public static final String SERIALIZED_NAME_REPOSITORY_COUNT = "repository_count";
+  @SerializedName(SERIALIZED_NAME_REPOSITORY_COUNT)
+  @javax.annotation.Nullable
+  private Integer repositoryCount;
+
   public GitHubNamedLink() {
   }
 
@@ -98,6 +104,26 @@ public class GitHubNamedLink {
 
   public void setLink(@javax.annotation.Nonnull String link) {
     this.link = link;
+  }
+
+
+  public GitHubNamedLink repositoryCount(@javax.annotation.Nullable Integer repositoryCount) {
+    this.repositoryCount = repositoryCount;
+    return this;
+  }
+
+  /**
+   * Get repositoryCount
+   * minimum: 0
+   * @return repositoryCount
+   */
+  @javax.annotation.Nullable
+  public Integer getRepositoryCount() {
+    return repositoryCount;
+  }
+
+  public void setRepositoryCount(@javax.annotation.Nullable Integer repositoryCount) {
+    this.repositoryCount = repositoryCount;
   }
 
   /**
@@ -156,13 +182,25 @@ public class GitHubNamedLink {
     }
     GitHubNamedLink gitHubNamedLink = (GitHubNamedLink) o;
     return Objects.equals(this.name, gitHubNamedLink.name) &&
-        Objects.equals(this.link, gitHubNamedLink.link)&&
+        Objects.equals(this.link, gitHubNamedLink.link) &&
+        Objects.equals(this.repositoryCount, gitHubNamedLink.repositoryCount)&&
         Objects.equals(this.additionalProperties, gitHubNamedLink.additionalProperties);
+  }
+
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(name, link, additionalProperties);
+    return Objects.hash(name, link, repositoryCount, additionalProperties);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -171,6 +209,7 @@ public class GitHubNamedLink {
     sb.append("class GitHubNamedLink {\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    link: ").append(toIndentedString(link)).append("\n");
+    sb.append("    repositoryCount: ").append(toIndentedString(repositoryCount)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -196,6 +235,7 @@ public class GitHubNamedLink {
     openapiFields = new HashSet<String>();
     openapiFields.add("name");
     openapiFields.add("link");
+    openapiFields.add("repository_count");
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>();

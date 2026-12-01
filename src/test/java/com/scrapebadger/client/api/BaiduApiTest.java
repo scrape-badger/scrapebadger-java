@@ -36,7 +36,7 @@ public class BaiduApiTest {
     /**
      * Baidu image search
      *
-     * Baidu image search via the acjson JSON API.
+     * Baidu image search: title, full-size and thumbnail URLs, size and the source page of each image.
      *
      * @throws ApiException if the Api call fails
      */
@@ -66,6 +66,7 @@ public class BaiduApiTest {
     public void baiduBaiduNewsSearchTest() throws ApiException {
         String query = null;
         Integer page = null;
+        String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -73,7 +74,7 @@ public class BaiduApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.baiduBaiduNewsSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.baiduBaiduNewsSearch(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -115,6 +116,9 @@ public class BaiduApiTest {
         String query = null;
         Integer page = null;
         Integer num = null;
+        String language = null;
+        Integer timeFrom = null;
+        Integer timeTo = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -122,7 +126,7 @@ public class BaiduApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.baiduBaiduWebSearch(query, page, num, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.baiduBaiduWebSearch(query, page, num, language, timeFrom, timeTo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

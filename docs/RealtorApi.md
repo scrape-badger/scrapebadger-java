@@ -440,7 +440,7 @@ public class Example {
     Integer sqftMin = 56; // Integer | US only
     Integer sqftMax = 56; // Integer | US only
     String propertyType = "propertyType_example"; // String | US only, CSV of property types
-    String sort = "relevant"; // String | relevant | newest | price_low | price_high | photo_count
+    String sort = "relevant"; // String | relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and `newest` means) most recently sold first.
     Integer page = 1; // Integer | 
     Integer limit = 56; // Integer | 
     BigDecimal latMin = new BigDecimal(78); // BigDecimal | CA bbox south
@@ -482,7 +482,7 @@ public class Example {
 | **sqftMin** | **Integer**| US only | [optional] |
 | **sqftMax** | **Integer**| US only | [optional] |
 | **propertyType** | **String**| US only, CSV of property types | [optional] |
-| **sort** | **String**| relevant | newest | price_low | price_high | photo_count | [optional] [default to relevant] |
+| **sort** | **String**| relevant | newest | price_low | price_high | photo_count | open_house. US sold searches default to (and &#x60;newest&#x60; means) most recently sold first. | [optional] [default to relevant] |
 | **page** | **Integer**|  | [optional] [default to 1] |
 | **limit** | **Integer**|  | [optional] |
 | **latMin** | **BigDecimal**| CA bbox south | [optional] |

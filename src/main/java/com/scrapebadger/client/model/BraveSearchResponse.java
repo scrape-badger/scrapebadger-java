@@ -297,7 +297,7 @@ public class BraveSearchResponse {
   }
 
   /**
-   * Get queryInfo
+   * How Brave read the query (original and altered query, spellcheck, related queries, operators, safesearch) and the &#x60;applied_preferences&#x60;.
    * @return queryInfo
    */
   @javax.annotation.Nonnull
@@ -316,7 +316,7 @@ public class BraveSearchResponse {
   }
 
   /**
-   * Get sourceUrl
+   * The Brave Search results page for the same request.
    * @return sourceUrl
    */
   @javax.annotation.Nonnull

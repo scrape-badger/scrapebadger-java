@@ -81,7 +81,7 @@ public class LinkedInApiTest {
     /**
      * Get a public article
      *
-     * A public Pulse article — title, body, author, reactions (JSON-LD).
+     * A public Pulse article — title, body, author, reactions. &#x60;comments&#x60; holds the comments shown publicly, not all &#x60;comment_count&#x60; of them.
      *
      * @throws ApiException if the Api call fails
      */
@@ -103,7 +103,7 @@ public class LinkedInApiTest {
     /**
      * Get a public post
      *
-     * A public activity share — text, author, reactions, comments (JSON-LD).
+     * A public activity share — text, author, reactions, comments.
      *
      * @throws ApiException if the Api call fails
      */
@@ -125,7 +125,7 @@ public class LinkedInApiTest {
     /**
      * Get company
      *
-     * Public company page — industry, size, HQ, followers, specialties (JSON-LD + SSR).
+     * Public company page — industry, size, HQ, followers, specialties.
      *
      * @throws ApiException if the Api call fails
      */
@@ -145,9 +145,9 @@ public class LinkedInApiTest {
     }
 
     /**
-     * Get full profile through the authenticated projection
+     * Get full profile
      *
-     * Full profile using the server-owned authenticated LinkedIn session.
+     * Full member profile: paginated positions and the richer sections a public profile does not show. A separate, higher tier than the public profile, never a fallback for it.
      *
      * @throws ApiException if the Api call fails
      */
@@ -169,7 +169,7 @@ public class LinkedInApiTest {
     /**
      * Get job detail
      *
-     * Full detail for one job posting (guest API, no login).
+     * Full detail for one public job posting. &#x60;apply_url&#x60; is null when the posting&#39;s external apply link is not public.
      *
      * @throws ApiException if the Api call fails
      */
@@ -191,7 +191,7 @@ public class LinkedInApiTest {
     /**
      * Get public profile
      *
-     * Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) — name, headline, location, about, experience, education (public JSON-LD + SSR subset).
+     * Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) — name, headline, location, about, experience, education (what the public profile shows).
      *
      * @throws ApiException if the Api call fails
      */
@@ -261,7 +261,7 @@ public class LinkedInApiTest {
     /**
      * Search LinkedIn jobs
      *
-     * Search public LinkedIn job postings (guest API, no login).
+     * Search public LinkedIn job postings.
      *
      * @throws ApiException if the Api call fails
      */

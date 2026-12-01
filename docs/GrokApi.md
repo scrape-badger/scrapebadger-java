@@ -45,8 +45,8 @@ public class Example {
 
     GrokApi apiInstance = new GrokApi(defaultClient);
     String prompt = "prompt_example"; // String | Prompt to send to Grok (max 4000 characters).
-    String conversationId = "conversationId_example"; // String | Existing Grok conversation to continue.
-    String mode = "auto"; // String | Assistant mode: auto, fast, or expert.
+    String conversationId = "conversationId_example"; // String | The `conversation_id` of an earlier answer, to continue that conversation.
+    String mode = "auto"; // String | Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode=fast.
     String webSearch = "auto"; // String | Web and X search: auto, force, or off.
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -74,8 +74,8 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **prompt** | **String**| Prompt to send to Grok (max 4000 characters). | |
-| **conversationId** | **String**| Existing Grok conversation to continue. | [optional] |
-| **mode** | **String**| Assistant mode: auto, fast, or expert. | [optional] [default to auto] |
+| **conversationId** | **String**| The &#x60;conversation_id&#x60; of an earlier answer, to continue that conversation. | [optional] |
+| **mode** | **String**| Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode&#x3D;fast. | [optional] [default to auto] |
 | **webSearch** | **String**| Web and X search: auto, force, or off. | [optional] [default to auto] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |
@@ -506,7 +506,7 @@ public class Example {
     String brand = "brand_example"; // String | Brand name to measure.
     List<String> competitors = Arrays.asList(); // List<String> | Competitor brand names.
     String brandDomain = "brandDomain_example"; // String | Brand domain for citation rank.
-    String mode = "auto"; // String | Assistant mode: auto, fast, or expert.
+    String mode = "auto"; // String | Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode=fast.
     String webSearch = "force"; // String | Web and X search mode.
     String prefer = "respond-async, wait=25"; // String | `respond-async[, wait=N]` (RFC 7240): run the call async. If it has not finished after `wait` seconds (0-120, default 25) the answer is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its `wait=` wins over `async_wait`; without one, `async_wait` sets the wait.
     URI xCallbackURL = new URI(); // URI | An `https` URL that receives the signed `request.completed` webhook when the call finishes. Implies async: on its own (no `Prefer`, `async` or `async_wait`) the answer is an immediate `202`; with `Prefer: respond-async` or `async=true` the call still waits 25 s unless a wait is given. Wins over `callback_url`.
@@ -537,7 +537,7 @@ public class Example {
 | **brand** | **String**| Brand name to measure. | |
 | **competitors** | [**List&lt;String&gt;**](String.md)| Competitor brand names. | [optional] |
 | **brandDomain** | **String**| Brand domain for citation rank. | [optional] |
-| **mode** | **String**| Assistant mode: auto, fast, or expert. | [optional] [default to auto] |
+| **mode** | **String**| Assistant mode: auto (answers in fast mode), fast, or expert. expert can answer 503 (not billed) asking you to retry with mode&#x3D;fast. | [optional] [default to auto] |
 | **webSearch** | **String**| Web and X search mode. | [optional] [default to force] |
 | **prefer** | **String**| &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. | [optional] |
 | **xCallbackURL** | **URI**| An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. | [optional] |

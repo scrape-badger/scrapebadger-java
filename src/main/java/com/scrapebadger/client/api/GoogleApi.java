@@ -489,7 +489,7 @@ public class GoogleApi {
     }
     /**
      * Build call for googleGetCitationFormatsForAScholarPaper
-     * @param q Cluster ID from a search result (required)
+     * @param q The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;) (required)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -607,7 +607,7 @@ public class GoogleApi {
     /**
      * Get citation formats for a Scholar paper
      * Return MLA, APA, Chicago, Harvard, and Vancouver citation formats for a paper.
-     * @param q Cluster ID from a search result (required)
+     * @param q The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;) (required)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -635,7 +635,7 @@ public class GoogleApi {
     /**
      * Get citation formats for a Scholar paper
      * Return MLA, APA, Chicago, Harvard, and Vancouver citation formats for a paper.
-     * @param q Cluster ID from a search result (required)
+     * @param q The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;) (required)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -664,7 +664,7 @@ public class GoogleApi {
     /**
      * Get citation formats for a Scholar paper (asynchronously)
      * Return MLA, APA, Chicago, Harvard, and Vancouver citation formats for a paper.
-     * @param q Cluster ID from a search result (required)
+     * @param q The &#x60;id&#x60; of a &#x60;/scholar/search&#x60; result, e.g. &#39;QEhbjTxy5DIJ&#39; (not &#x60;inline_links.versions.cluster_id&#x60;) (required)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -1779,9 +1779,9 @@ public class GoogleApi {
     /**
      * Build call for googleGoogleAiModeSearch
      * @param q Search query for AI-generated response (required)
-     * @param gl Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
+     * @param gl Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
+     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
      * @param location Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. (optional)
      * @param uule A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. (optional)
      * @param lat Latitude of the user&#39;s location (with lon). (optional)
@@ -1925,11 +1925,11 @@ public class GoogleApi {
 
     /**
      * Google AI Mode search
-     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district, wherever the request exits from. Located answers echo a &#x60;location&#x60; object.
+     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district. Located answers echo a &#x60;location&#x60; object.
      * @param q Search query for AI-generated response (required)
-     * @param gl Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
+     * @param gl Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
+     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
      * @param location Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. (optional)
      * @param uule A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. (optional)
      * @param lat Latitude of the user&#39;s location (with lon). (optional)
@@ -1959,11 +1959,11 @@ public class GoogleApi {
 
     /**
      * Google AI Mode search
-     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district, wherever the request exits from. Located answers echo a &#x60;location&#x60; object.
+     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district. Located answers echo a &#x60;location&#x60; object.
      * @param q Search query for AI-generated response (required)
-     * @param gl Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
+     * @param gl Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
+     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
      * @param location Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. (optional)
      * @param uule A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. (optional)
      * @param lat Latitude of the user&#39;s location (with lon). (optional)
@@ -1994,11 +1994,11 @@ public class GoogleApi {
 
     /**
      * Google AI Mode search (asynchronously)
-     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district, wherever the request exits from. Located answers echo a &#x60;location&#x60; object.
+     * Get AI-generated search results from Google AI Mode.  Returns the structured &#x60;text_blocks&#x60; (paragraphs, headings, comparison &#x60;table&#x60; blocks and lists), a flat &#x60;references&#x60; source list, a compact &#x60;markdown&#x60; rendering of the whole answer and — unless &#x60;include_html&#x60; is false — the raw &#x60;answer_html&#x60; body.  &#x60;location&#x60;, &#x60;uule&#x60; or &#x60;lat&#x60;/&#x60;lon&#x60; localise the answer (\&quot;near me\&quot;, local results) to that place, down to the city or district. Located answers echo a &#x60;location&#x60; object.
      * @param q Search query for AI-generated response (required)
-     * @param gl Google country (market) code. It shapes the answer; it does not pick the exit IP&#39;s country. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
+     * @param gl Google country (market) code. It shapes the answer. Defaults to the &#x60;location&#x60;&#39;s country when &#x60;location&#x60; is set. (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response for maximum parity. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
+     * @param includeHtml Include the raw &#x60;answer_html&#x60; (full answer body HTML) in the response. It can be 100s of KB — set false when you only need the structured &#x60;text_blocks&#x60; + &#x60;markdown&#x60;. (optional, default to true)
      * @param location Answer as if the user were here: a Google canonical location name (e.g. &#x60;Wonju-si,Gangwon-do,South Korea&#x60;), a Google criteria ID, or an unambiguous short name within &#x60;gl&#x60;. Use only one of location, uule, or lat/lon. (optional)
      * @param uule A Google UULE value in its &#x60;w+&#x60; (canonical name) or &#x60;j+&#x60; (coordinates) form. (optional)
      * @param lat Latitude of the user&#39;s location (with lon). (optional)
@@ -2591,6 +2591,7 @@ public class GoogleApi {
      * @param hl  (optional, default to en)
      * @param stops  (optional, default to any)
      * @param maxPrice  (optional)
+     * @param sortBy top (Google&#39;s order) | price (cheapest first) (optional, default to top)
      * @param departureToken A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -2611,7 +2612,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleGoogleFlightsSearchCall(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleGoogleFlightsSearchCall(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String sortBy, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2696,6 +2697,10 @@ public class GoogleApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("max_price", maxPrice));
         }
 
+        if (sortBy != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("sort_by", sortBy));
+        }
+
         if (departureToken != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("departure_token", departureToken));
         }
@@ -2751,7 +2756,7 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleGoogleFlightsSearchValidateBeforeCall(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleGoogleFlightsSearchValidateBeforeCall(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String sortBy, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'departureId' is set
         if (departureId == null) {
             throw new ApiException("Missing the required parameter 'departureId' when calling googleGoogleFlightsSearch(Async)");
@@ -2767,7 +2772,7 @@ public class GoogleApi {
             throw new ApiException("Missing the required parameter 'outboundDate' when calling googleGoogleFlightsSearch(Async)");
         }
 
-        return googleGoogleFlightsSearchCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleGoogleFlightsSearchCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
@@ -2789,6 +2794,7 @@ public class GoogleApi {
      * @param hl  (optional, default to en)
      * @param stops  (optional, default to any)
      * @param maxPrice  (optional)
+     * @param sortBy top (Google&#39;s order) | price (cheapest first) (optional, default to top)
      * @param departureToken A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -2808,8 +2814,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleGoogleFlightsSearch(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleGoogleFlightsSearchWithHttpInfo(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleGoogleFlightsSearch(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String sortBy, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleGoogleFlightsSearchWithHttpInfo(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
@@ -2831,6 +2837,7 @@ public class GoogleApi {
      * @param hl  (optional, default to en)
      * @param stops  (optional, default to any)
      * @param maxPrice  (optional)
+     * @param sortBy top (Google&#39;s order) | price (cheapest first) (optional, default to top)
      * @param departureToken A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -2850,8 +2857,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleGoogleFlightsSearchWithHttpInfo(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleGoogleFlightsSearchValidateBeforeCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleGoogleFlightsSearchWithHttpInfo(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String sortBy, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleGoogleFlightsSearchValidateBeforeCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
@@ -2874,6 +2881,7 @@ public class GoogleApi {
      * @param hl  (optional, default to en)
      * @param stops  (optional, default to any)
      * @param maxPrice  (optional)
+     * @param sortBy top (Google&#39;s order) | price (cheapest first) (optional, default to top)
      * @param departureToken A round-trip offer&#39;s departure_token; returns the return-leg flights for that selected outbound (round-trip only). (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
@@ -2894,9 +2902,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleGoogleFlightsSearchAsync(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleGoogleFlightsSearchAsync(String departureId, String arrivalId, String outboundDate, String returnDate, String tripType, Integer adults, Integer children, Integer infantsInSeat, Integer infantsOnLap, String travelClass, String currency, String gl, String hl, String stops, Integer maxPrice, String sortBy, String departureToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleGoogleFlightsSearchValidateBeforeCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleGoogleFlightsSearchValidateBeforeCall(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -3055,7 +3063,7 @@ public class GoogleApi {
 
     /**
      * Google Lens visual search
-     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; (Scrapingdog parity alias) with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped (SCR-177, SCR-180).  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it (SCR-325).
+     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped.  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it.
      * @param url Public URL of the image to search visually (required)
      * @param query Optional text refinement (e.g. &#39;pizza&#39;) (optional)
      * @param country ISO country code (alias for gl) (optional)
@@ -3090,7 +3098,7 @@ public class GoogleApi {
 
     /**
      * Google Lens visual search
-     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; (Scrapingdog parity alias) with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped (SCR-177, SCR-180).  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it (SCR-325).
+     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped.  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it.
      * @param url Public URL of the image to search visually (required)
      * @param query Optional text refinement (e.g. &#39;pizza&#39;) (optional)
      * @param country ISO country code (alias for gl) (optional)
@@ -3126,7 +3134,7 @@ public class GoogleApi {
 
     /**
      * Google Lens visual search (asynchronously)
-     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; (Scrapingdog parity alias) with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped (SCR-177, SCR-180).  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it (SCR-325).
+     * Google Lens visual search.  Response carries &#x60;&#x60;lens_results&#x60;&#x60; with &#x60;&#x60;title&#x60;&#x60; / &#x60;&#x60;source&#x60;&#x60; / &#x60;&#x60;source_favicon&#x60;&#x60; / &#x60;&#x60;thumbnail&#x60;&#x60; / &#x60;&#x60;original_thumbnail&#x60;&#x60; / &#x60;&#x60;rating&#x60;&#x60; / &#x60;&#x60;reviews&#x60;&#x60; / &#x60;&#x60;in_stock&#x60;&#x60;, plus &#x60;&#x60;price&#x60;&#x60; (&#x60;&#x60;{value, currency, extracted}&#x60;&#x60;) and the raw &#x60;&#x60;tag&#x60;&#x60; chip it is parsed from, on shoppable matches. &#x60;&#x60;related_searches&#x60;&#x60; chips come alongside. Legacy &#x60;&#x60;results&#x60;&#x60; alias kept for backwards compat.  &#x60;&#x60;query&#x60;&#x60; refines the grid with text. &#x60;&#x60;exact_matches&#x3D;true&#x60;&#x60; returns just the pages hosting the image, each flagged &#x60;&#x60;exact_match: true&#x60;&#x60;, instead of the broad grid — available for most images (8 of 10 in sampling) and falling back to the grid otherwise. &#x60;&#x60;product&#x3D;true&#x60;&#x60; narrows the grid to the tiles Google marked buyable. &#x60;&#x60;visual_matches&#x3D;false&#x60;&#x60; cannot be honoured: visual matches are the only grid served. Anything that could not be applied — including an exact-match lookup that came back empty — is named in the &#x60;&#x60;warnings&#x60;&#x60; array rather than silently dropped.  When Google has no matches for an image — it filters explicit images and matches removed under DMCA — the response is &#x60;&#x60;404&#x60;&#x60; with &#x60;&#x60;error: lens_no_visual_matches&#x60;&#x60;. That is Google&#39;s final answer for the image: it is not charged, and retrying will not change it.
      * @param url Public URL of the image to search visually (required)
      * @param query Optional text refinement (e.g. &#39;pizza&#39;) (optional)
      * @param country ISO country code (alias for gl) (optional)
@@ -3177,7 +3185,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3515,7 +3523,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3587,7 +3595,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3660,7 +3668,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -4413,7 +4421,7 @@ public class GoogleApi {
      * @param domain Google domain (optional, default to google.com)
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output Response format: json (parsed) or html (raw SERP) (optional, default to json)
      * @param location City-level geo-targeting (optional)
      * @param lr Language restrict (e.g. lang_en) (optional)
@@ -4766,7 +4774,7 @@ public class GoogleApi {
      * @param domain Google domain (optional, default to google.com)
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output Response format: json (parsed) or html (raw SERP) (optional, default to json)
      * @param location City-level geo-targeting (optional)
      * @param lr Language restrict (e.g. lang_en) (optional)
@@ -4841,7 +4849,7 @@ public class GoogleApi {
      * @param domain Google domain (optional, default to google.com)
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output Response format: json (parsed) or html (raw SERP) (optional, default to json)
      * @param location City-level geo-targeting (optional)
      * @param lr Language restrict (e.g. lang_en) (optional)
@@ -4917,7 +4925,7 @@ public class GoogleApi {
      * @param domain Google domain (optional, default to google.com)
      * @param device Device target: desktop, mobile, iphone, android, tablet (optional, default to desktop)
      * @param userAgent Custom User-Agent (overrides device) (optional)
-     * @param requireResolvedLinks Require direct organic result URLs and resolve Google redirects in returned result links. JSON only. The handler returns HTTP 503 on a budget miss (2 s fast, 2.5 s full). (optional, default to false)
+     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
      * @param output Response format: json (parsed) or html (raw SERP) (optional, default to json)
      * @param location City-level geo-targeting (optional)
      * @param lr Language restrict (e.g. lang_en) (optional)
@@ -4989,6 +4997,10 @@ public class GoogleApi {
      * @param propertyToken Property token (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
+     * @param adults  (optional, default to 2)
+     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5008,7 +5020,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleHotelDetailsCall(String propertyToken, String checkIn, String checkOut, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleHotelDetailsCall(String propertyToken, String checkIn, String checkOut, Integer adults, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5043,6 +5055,22 @@ public class GoogleApi {
 
         if (checkOut != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("check_out", checkOut));
+        }
+
+        if (adults != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("adults", adults));
+        }
+
+        if (currency != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("currency", currency));
+        }
+
+        if (gl != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("gl", gl));
+        }
+
+        if (hl != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("hl", hl));
         }
 
         if (async != null) {
@@ -5096,7 +5124,7 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleHotelDetailsValidateBeforeCall(String propertyToken, String checkIn, String checkOut, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleHotelDetailsValidateBeforeCall(String propertyToken, String checkIn, String checkOut, Integer adults, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'propertyToken' is set
         if (propertyToken == null) {
             throw new ApiException("Missing the required parameter 'propertyToken' when calling googleHotelDetails(Async)");
@@ -5112,7 +5140,7 @@ public class GoogleApi {
             throw new ApiException("Missing the required parameter 'checkOut' when calling googleHotelDetails(Async)");
         }
 
-        return googleHotelDetailsCall(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleHotelDetailsCall(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
@@ -5122,6 +5150,10 @@ public class GoogleApi {
      * @param propertyToken Property token (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
+     * @param adults  (optional, default to 2)
+     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5140,8 +5172,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleHotelDetails(String propertyToken, String checkIn, String checkOut, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleHotelDetailsWithHttpInfo(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleHotelDetails(String propertyToken, String checkIn, String checkOut, Integer adults, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleHotelDetailsWithHttpInfo(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
@@ -5151,6 +5183,10 @@ public class GoogleApi {
      * @param propertyToken Property token (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
+     * @param adults  (optional, default to 2)
+     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5169,8 +5205,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleHotelDetailsWithHttpInfo(String propertyToken, String checkIn, String checkOut, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleHotelDetailsValidateBeforeCall(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleHotelDetailsWithHttpInfo(String propertyToken, String checkIn, String checkOut, Integer adults, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleHotelDetailsValidateBeforeCall(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
@@ -5181,6 +5217,10 @@ public class GoogleApi {
      * @param propertyToken Property token (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
+     * @param adults  (optional, default to 2)
+     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5200,25 +5240,26 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleHotelDetailsAsync(String propertyToken, String checkIn, String checkOut, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleHotelDetailsAsync(String propertyToken, String checkIn, String checkOut, Integer adults, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleHotelDetailsValidateBeforeCall(propertyToken, checkIn, checkOut, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleHotelDetailsValidateBeforeCall(propertyToken, checkIn, checkOut, adults, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
     }
     /**
      * Build call for googleImmersiveProductDetail
-     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible. (required)
-     * @param q Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC. (required)
+     * @param pageToken The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. (optional)
+     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. (optional)
+     * @param q Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). (optional)
+     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). (optional)
      * @param imageDocid Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. (optional)
      * @param headlineOfferDocid Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. (optional)
      * @param mid Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. (optional)
-     * @param includeOffers When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. (optional, default to false)
-     * @param includeVariants When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. (optional, default to false)
+     * @param includeOffers When true, also return the full merchant-offer list. Adds ~1 s. (optional, default to false)
+     * @param includeVariants When true, also return size/colour variants. Adds ~1 s. (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5238,7 +5279,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleImmersiveProductDetailCall(String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleImmersiveProductDetailCall(String pageToken, String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5262,6 +5303,10 @@ public class GoogleApi {
         Map<String, String> localVarHeaderParams = new HashMap<String, String>();
         Map<String, String> localVarCookieParams = new HashMap<String, String>();
         Map<String, Object> localVarFormParams = new HashMap<String, Object>();
+
+        if (pageToken != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("page_token", pageToken));
+        }
 
         if (productId != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("product_id", productId));
@@ -5354,34 +5399,25 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleImmersiveProductDetailValidateBeforeCall(String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
-        // verify the required parameter 'productId' is set
-        if (productId == null) {
-            throw new ApiException("Missing the required parameter 'productId' when calling googleImmersiveProductDetail(Async)");
-        }
-
-        // verify the required parameter 'q' is set
-        if (q == null) {
-            throw new ApiException("Missing the required parameter 'q' when calling googleImmersiveProductDetail(Async)");
-        }
-
-        return googleImmersiveProductDetailCall(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+    private okhttp3.Call googleImmersiveProductDetailValidateBeforeCall(String pageToken, String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+        return googleImmersiveProductDetailCall(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Immersive product detail
      * Get deep product details from Google&#39;s immersive product page.
-     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible. (required)
-     * @param q Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC. (required)
+     * @param pageToken The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. (optional)
+     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. (optional)
+     * @param q Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). (optional)
+     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). (optional)
      * @param imageDocid Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. (optional)
      * @param headlineOfferDocid Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. (optional)
      * @param mid Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. (optional)
-     * @param includeOffers When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. (optional, default to false)
-     * @param includeVariants When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. (optional, default to false)
+     * @param includeOffers When true, also return the full merchant-offer list. Adds ~1 s. (optional, default to false)
+     * @param includeVariants When true, also return size/colour variants. Adds ~1 s. (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5400,24 +5436,25 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleImmersiveProductDetail(String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleImmersiveProductDetailWithHttpInfo(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleImmersiveProductDetail(String pageToken, String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleImmersiveProductDetailWithHttpInfo(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Immersive product detail
      * Get deep product details from Google&#39;s immersive product page.
-     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible. (required)
-     * @param q Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC. (required)
+     * @param pageToken The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. (optional)
+     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. (optional)
+     * @param q Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). (optional)
+     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). (optional)
      * @param imageDocid Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. (optional)
      * @param headlineOfferDocid Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. (optional)
      * @param mid Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. (optional)
-     * @param includeOffers When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. (optional, default to false)
-     * @param includeVariants When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. (optional, default to false)
+     * @param includeOffers When true, also return the full merchant-offer list. Adds ~1 s. (optional, default to false)
+     * @param includeVariants When true, also return size/colour variants. Adds ~1 s. (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5436,8 +5473,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleImmersiveProductDetailWithHttpInfo(String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleImmersiveProductDetailValidateBeforeCall(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleImmersiveProductDetailWithHttpInfo(String pageToken, String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleImmersiveProductDetailValidateBeforeCall(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
@@ -5445,16 +5482,17 @@ public class GoogleApi {
     /**
      * Immersive product detail (asynchronously)
      * Get deep product details from Google&#39;s immersive product page.
-     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Scrapingdog-compatible. (required)
-     * @param q Original search query that surfaced the product. Required by Google&#39;s &#x60;&#x60;/async/oapv&#x60;&#x60; RPC. (required)
+     * @param pageToken The &#x60;&#x60;page_token&#x60;&#x60; of a &#x60;&#x60;/shopping/search&#x60;&#x60; result (also in its &#x60;&#x60;scrapebadger_product_detail_link&#x60;&#x60;). Carries the product, query and market, so &#x60;&#x60;product_id&#x60;&#x60; and &#x60;&#x60;q&#x60;&#x60; are not needed with it. (optional)
+     * @param productId Google Shopping &#x60;&#x60;gpcid&#x60;&#x60; — the product_id returned on &#x60;&#x60;/shopping/search&#x60;&#x60; tiles. Required unless &#x60;&#x60;page_token&#x60;&#x60; is given. (optional)
+     * @param q Original search query that surfaced the product. Required with &#x60;&#x60;product_id&#x60;&#x60;. (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional, default to us)
      * @param hl Language code (optional, default to en)
-     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (improves parity). (optional)
+     * @param catalogId Optional &#x60;&#x60;catalogid&#x60;&#x60; from the Shopping tile (more complete results). (optional)
      * @param imageDocid Optional &#x60;&#x60;imageDocid&#x60;&#x60; for higher-fidelity images. (optional)
      * @param headlineOfferDocid Optional &#x60;&#x60;headlineOfferDocid&#x60;&#x60; to pin the featured seller. (optional)
      * @param mid Optional Google Knowledge-Graph &#x60;&#x60;mid&#x60;&#x60;. (optional)
-     * @param includeOffers When true, fetch the full merchant-offer list via a secondary RPC (&#x60;&#x60;/async/piu_ps&#x60;&#x60;). Adds ~1 s. (optional, default to false)
-     * @param includeVariants When true, fetch size/colour variants via a secondary RPC (&#x60;&#x60;/async/toy_v&#x60;&#x60;). Adds ~1 s. (optional, default to false)
+     * @param includeOffers When true, also return the full merchant-offer list. Adds ~1 s. (optional, default to false)
+     * @param includeVariants When true, also return size/colour variants. Adds ~1 s. (optional, default to false)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -5474,9 +5512,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleImmersiveProductDetailAsync(String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleImmersiveProductDetailAsync(String pageToken, String productId, String q, String gl, String hl, String catalogId, String imageDocid, String headlineOfferDocid, String mid, Boolean includeOffers, Boolean includeVariants, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleImmersiveProductDetailValidateBeforeCall(productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleImmersiveProductDetailValidateBeforeCall(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -6028,7 +6066,7 @@ public class GoogleApi {
 
     /**
      * Multi-seller offers by barcode
-     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; (resolved via Google web search) or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60; (read straight off Google&#39;s product page, all seller pages fetched in parallel).
+     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60;. A &#x60;&#x60;barcode&#x60;&#x60; that matches no product is a 404.
      * @param barcode Product barcode — GTIN-8 / UPC-A / EAN-13 / GTIN-14 (optional)
      * @param catalogId Google Shopping catalogid (the &#x60;catalog_id&#x60; on /shopping/search tiles, or &#x60;prds&#x3D;catalogid:&lt;id&gt;&#x60; in a Google Shopping URL). Alternative to &#x60;barcode&#x60;; exactly one of the two is required (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional)
@@ -6059,7 +6097,7 @@ public class GoogleApi {
 
     /**
      * Multi-seller offers by barcode
-     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; (resolved via Google web search) or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60; (read straight off Google&#39;s product page, all seller pages fetched in parallel).
+     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60;. A &#x60;&#x60;barcode&#x60;&#x60; that matches no product is a 404.
      * @param barcode Product barcode — GTIN-8 / UPC-A / EAN-13 / GTIN-14 (optional)
      * @param catalogId Google Shopping catalogid (the &#x60;catalog_id&#x60; on /shopping/search tiles, or &#x60;prds&#x3D;catalogid:&lt;id&gt;&#x60; in a Google Shopping URL). Alternative to &#x60;barcode&#x60;; exactly one of the two is required (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional)
@@ -6091,7 +6129,7 @@ public class GoogleApi {
 
     /**
      * Multi-seller offers by barcode (asynchronously)
-     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; (resolved via Google web search) or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60; (read straight off Google&#39;s product page, all seller pages fetched in parallel).
+     * Google Shopping seller offers (source + price + link per merchant) for a product identified either by &#x60;&#x60;barcode&#x60;&#x60; or by its Google Shopping &#x60;&#x60;catalog_id&#x60;&#x60;. A &#x60;&#x60;barcode&#x60;&#x60; that matches no product is a 404.
      * @param barcode Product barcode — GTIN-8 / UPC-A / EAN-13 / GTIN-14 (optional)
      * @param catalogId Google Shopping catalogid (the &#x60;catalog_id&#x60; on /shopping/search tiles, or &#x60;prds&#x3D;catalogid:&lt;id&gt;&#x60; in a Google Shopping URL). Alternative to &#x60;barcode&#x60;; exactly one of the two is required (optional)
      * @param gl Country code (ISO 3166 alpha-2) (optional)
@@ -6660,7 +6698,7 @@ public class GoogleApi {
 
     /**
      * Related topics &amp; queries
-     * 
+     * Related queries for a search term. Related topics are not available.
      * @param q Search term (required)
      * @param geo  (optional, default to )
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -6688,7 +6726,7 @@ public class GoogleApi {
 
     /**
      * Related topics &amp; queries
-     * 
+     * Related queries for a search term. Related topics are not available.
      * @param q Search term (required)
      * @param geo  (optional, default to )
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -6717,7 +6755,7 @@ public class GoogleApi {
 
     /**
      * Related topics &amp; queries (asynchronously)
-     * 
+     * Related queries for a search term. Related topics are not available.
      * @param q Search term (required)
      * @param geo  (optional, default to )
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -7147,8 +7185,19 @@ public class GoogleApi {
      * @param q Job title, keywords (required)
      * @param location  (optional)
      * @param gl  (optional, default to us)
-     * @param jobType  (optional)
-     * @param datePosted  (optional)
+     * @param hl Language code, e.g. &#39;de&#39; (optional, default to en)
+     * @param language Result language; overrides &#x60;hl&#x60; (optional)
+     * @param country Country code; overrides &#x60;gl&#x60; (optional)
+     * @param domain Google domain, e.g. google.de (optional, default to google.com)
+     * @param jobType FULLTIME | PARTTIME | CONTRACTOR | INTERN (optional)
+     * @param datePosted today | 3days | week | month (optional)
+     * @param ltype Work location: remote | work_from_home | hybrid | onsite (optional)
+     * @param chips Google Jobs filter chips, comma-separated (optional)
+     * @param uds A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response (optional)
+     * @param uule Google UULE location (optional)
+     * @param lrad Search radius around the location (optional)
+     * @param mode serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). (optional, default to serp)
+     * @param nextPageToken &#x60;pagination.next&#x60; from the previous page (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7168,7 +7217,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchGoogleJobsCall(String q, String location, String gl, String jobType, String datePosted, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleSearchGoogleJobsCall(String q, String location, String gl, String hl, String language, String country, String domain, String jobType, String datePosted, String ltype, String chips, String uds, String uule, String lrad, String mode, String nextPageToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -7205,12 +7254,56 @@ public class GoogleApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("gl", gl));
         }
 
+        if (hl != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("hl", hl));
+        }
+
+        if (language != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("language", language));
+        }
+
+        if (country != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("country", country));
+        }
+
+        if (domain != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("domain", domain));
+        }
+
         if (jobType != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("job_type", jobType));
         }
 
         if (datePosted != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("date_posted", datePosted));
+        }
+
+        if (ltype != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("ltype", ltype));
+        }
+
+        if (chips != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("chips", chips));
+        }
+
+        if (uds != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("uds", uds));
+        }
+
+        if (uule != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("uule", uule));
+        }
+
+        if (lrad != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("lrad", lrad));
+        }
+
+        if (mode != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("mode", mode));
+        }
+
+        if (nextPageToken != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("next_page_token", nextPageToken));
         }
 
         if (async != null) {
@@ -7264,24 +7357,35 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleSearchGoogleJobsValidateBeforeCall(String q, String location, String gl, String jobType, String datePosted, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleSearchGoogleJobsValidateBeforeCall(String q, String location, String gl, String hl, String language, String country, String domain, String jobType, String datePosted, String ltype, String chips, String uds, String uule, String lrad, String mode, String nextPageToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'q' is set
         if (q == null) {
             throw new ApiException("Missing the required parameter 'q' when calling googleSearchGoogleJobs(Async)");
         }
 
-        return googleSearchGoogleJobsCall(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleSearchGoogleJobsCall(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Search Google Jobs
-     * 
+     * Search Google Jobs. Page with &#x60;next_page_token&#x60; until &#x60;pagination.next&#x60; is null.
      * @param q Job title, keywords (required)
      * @param location  (optional)
      * @param gl  (optional, default to us)
-     * @param jobType  (optional)
-     * @param datePosted  (optional)
+     * @param hl Language code, e.g. &#39;de&#39; (optional, default to en)
+     * @param language Result language; overrides &#x60;hl&#x60; (optional)
+     * @param country Country code; overrides &#x60;gl&#x60; (optional)
+     * @param domain Google domain, e.g. google.de (optional, default to google.com)
+     * @param jobType FULLTIME | PARTTIME | CONTRACTOR | INTERN (optional)
+     * @param datePosted today | 3days | week | month (optional)
+     * @param ltype Work location: remote | work_from_home | hybrid | onsite (optional)
+     * @param chips Google Jobs filter chips, comma-separated (optional)
+     * @param uds A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response (optional)
+     * @param uule Google UULE location (optional)
+     * @param lrad Search radius around the location (optional)
+     * @param mode serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). (optional, default to serp)
+     * @param nextPageToken &#x60;pagination.next&#x60; from the previous page (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7300,19 +7404,30 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleSearchGoogleJobs(String q, String location, String gl, String jobType, String datePosted, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleSearchGoogleJobsWithHttpInfo(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleSearchGoogleJobs(String q, String location, String gl, String hl, String language, String country, String domain, String jobType, String datePosted, String ltype, String chips, String uds, String uule, String lrad, String mode, String nextPageToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleSearchGoogleJobsWithHttpInfo(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Search Google Jobs
-     * 
+     * Search Google Jobs. Page with &#x60;next_page_token&#x60; until &#x60;pagination.next&#x60; is null.
      * @param q Job title, keywords (required)
      * @param location  (optional)
      * @param gl  (optional, default to us)
-     * @param jobType  (optional)
-     * @param datePosted  (optional)
+     * @param hl Language code, e.g. &#39;de&#39; (optional, default to en)
+     * @param language Result language; overrides &#x60;hl&#x60; (optional)
+     * @param country Country code; overrides &#x60;gl&#x60; (optional)
+     * @param domain Google domain, e.g. google.de (optional, default to google.com)
+     * @param jobType FULLTIME | PARTTIME | CONTRACTOR | INTERN (optional)
+     * @param datePosted today | 3days | week | month (optional)
+     * @param ltype Work location: remote | work_from_home | hybrid | onsite (optional)
+     * @param chips Google Jobs filter chips, comma-separated (optional)
+     * @param uds A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response (optional)
+     * @param uule Google UULE location (optional)
+     * @param lrad Search radius around the location (optional)
+     * @param mode serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). (optional, default to serp)
+     * @param nextPageToken &#x60;pagination.next&#x60; from the previous page (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7331,20 +7446,31 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleSearchGoogleJobsWithHttpInfo(String q, String location, String gl, String jobType, String datePosted, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleSearchGoogleJobsValidateBeforeCall(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleSearchGoogleJobsWithHttpInfo(String q, String location, String gl, String hl, String language, String country, String domain, String jobType, String datePosted, String ltype, String chips, String uds, String uule, String lrad, String mode, String nextPageToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleSearchGoogleJobsValidateBeforeCall(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Search Google Jobs (asynchronously)
-     * 
+     * Search Google Jobs. Page with &#x60;next_page_token&#x60; until &#x60;pagination.next&#x60; is null.
      * @param q Job title, keywords (required)
      * @param location  (optional)
      * @param gl  (optional, default to us)
-     * @param jobType  (optional)
-     * @param datePosted  (optional)
+     * @param hl Language code, e.g. &#39;de&#39; (optional, default to en)
+     * @param language Result language; overrides &#x60;hl&#x60; (optional)
+     * @param country Country code; overrides &#x60;gl&#x60; (optional)
+     * @param domain Google domain, e.g. google.de (optional, default to google.com)
+     * @param jobType FULLTIME | PARTTIME | CONTRACTOR | INTERN (optional)
+     * @param datePosted today | 3days | week | month (optional)
+     * @param ltype Work location: remote | work_from_home | hybrid | onsite (optional)
+     * @param chips Google Jobs filter chips, comma-separated (optional)
+     * @param uds A filter&#39;s &#x60;uds&#x60; token from the &#x60;filters&#x60; of a previous response (optional)
+     * @param uule Google UULE location (optional)
+     * @param lrad Search radius around the location (optional)
+     * @param mode serp (default): Google Jobs, the listings from across the web that Google Search shows for the query and location. rpc: only job openings at Google itself (Google Careers). (optional, default to serp)
+     * @param nextPageToken &#x60;pagination.next&#x60; from the previous page (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7364,9 +7490,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchGoogleJobsAsync(String q, String location, String gl, String jobType, String datePosted, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleSearchGoogleJobsAsync(String q, String location, String gl, String hl, String language, String country, String domain, String jobType, String datePosted, String ltype, String chips, String uds, String uule, String lrad, String mode, String nextPageToken, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleSearchGoogleJobsValidateBeforeCall(q, location, gl, jobType, datePosted, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleSearchGoogleJobsValidateBeforeCall(q, location, gl, hl, language, country, domain, jobType, datePosted, ltype, chips, uds, uule, lrad, mode, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -7965,7 +8091,7 @@ public class GoogleApi {
 
     /**
      * Search Google Scholar
-     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). Envelope carries &#x60;&#x60;scholar_results&#x60;&#x60; alias (Scrapingdog parity), &#x60;&#x60;related_searches&#x60;&#x60;, and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
+     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). The envelope also carries the same list as &#x60;&#x60;scholar_results&#x60;&#x60;, plus &#x60;&#x60;related_searches&#x60;&#x60; and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
      * @param q Search query for scholarly articles (required)
      * @param hl Language code (optional, default to en)
      * @param asYlo Year from (e.g. 2020) (optional)
@@ -7998,7 +8124,7 @@ public class GoogleApi {
 
     /**
      * Search Google Scholar
-     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). Envelope carries &#x60;&#x60;scholar_results&#x60;&#x60; alias (Scrapingdog parity), &#x60;&#x60;related_searches&#x60;&#x60;, and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
+     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). The envelope also carries the same list as &#x60;&#x60;scholar_results&#x60;&#x60;, plus &#x60;&#x60;related_searches&#x60;&#x60; and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
      * @param q Search query for scholarly articles (required)
      * @param hl Language code (optional, default to en)
      * @param asYlo Year from (e.g. 2020) (optional)
@@ -8032,7 +8158,7 @@ public class GoogleApi {
 
     /**
      * Search Google Scholar (asynchronously)
-     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). Envelope carries &#x60;&#x60;scholar_results&#x60;&#x60; alias (Scrapingdog parity), &#x60;&#x60;related_searches&#x60;&#x60;, and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
+     * Search Google Scholar for scholarly articles.  Each result ships with its doc &#x60;&#x60;id&#x60;&#x60;, &#x60;&#x60;type&#x60;&#x60; badge ([BOOK]/[PDF]/...), wrapped &#x60;&#x60;inline_links&#x60;&#x60; (versions + cited_by + related), PDF &#x60;&#x60;resources&#x60;&#x60; list, and structured &#x60;&#x60;authors&#x60;&#x60; (with &#x60;&#x60;author_id&#x60;&#x60; for profiled authors — pipe straight into &#x60;&#x60;/scholar/author&#x60;&#x60;). The envelope also carries the same list as &#x60;&#x60;scholar_results&#x60;&#x60;, plus &#x60;&#x60;related_searches&#x60;&#x60; and matched &#x60;&#x60;profiles&#x60;&#x60; cards.
      * @param q Search query for scholarly articles (required)
      * @param hl Language code (optional, default to en)
      * @param asYlo Year from (e.g. 2020) (optional)
@@ -8309,8 +8435,10 @@ public class GoogleApi {
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
+     * @param children  (optional, default to 0)
      * @param currency  (optional, default to USD)
      * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8330,7 +8458,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchHotelsCall(String q, String checkIn, String checkOut, Integer adults, String currency, String gl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleSearchHotelsCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8371,12 +8499,20 @@ public class GoogleApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("adults", adults));
         }
 
+        if (children != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("children", children));
+        }
+
         if (currency != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("currency", currency));
         }
 
         if (gl != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("gl", gl));
+        }
+
+        if (hl != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("hl", hl));
         }
 
         if (async != null) {
@@ -8430,7 +8566,7 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleSearchHotelsValidateBeforeCall(String q, String checkIn, String checkOut, Integer adults, String currency, String gl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleSearchHotelsValidateBeforeCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'q' is set
         if (q == null) {
             throw new ApiException("Missing the required parameter 'q' when calling googleSearchHotels(Async)");
@@ -8446,19 +8582,21 @@ public class GoogleApi {
             throw new ApiException("Missing the required parameter 'checkOut' when calling googleSearchHotels(Async)");
         }
 
-        return googleSearchHotelsCall(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleSearchHotelsCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Search hotels
-     * 
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
+     * @param children  (optional, default to 0)
      * @param currency  (optional, default to USD)
      * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8477,20 +8615,22 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleSearchHotels(String q, String checkIn, String checkOut, Integer adults, String currency, String gl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleSearchHotelsWithHttpInfo(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleSearchHotels(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleSearchHotelsWithHttpInfo(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Search hotels
-     * 
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
+     * @param children  (optional, default to 0)
      * @param currency  (optional, default to USD)
      * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8509,21 +8649,23 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleSearchHotelsWithHttpInfo(String q, String checkIn, String checkOut, Integer adults, String currency, String gl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleSearchHotelsWithHttpInfo(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Search hotels (asynchronously)
-     * 
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
+     * @param children  (optional, default to 0)
      * @param currency  (optional, default to USD)
      * @param gl  (optional, default to us)
+     * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8543,9 +8685,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchHotelsAsync(String q, String checkIn, String checkOut, Integer adults, String currency, String gl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleSearchHotelsAsync(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, currency, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -8556,14 +8698,14 @@ public class GoogleApi {
      * @param page  (optional, default to 0)
      * @param num  (optional, default to 10)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
-     * @param inventor Inventor name(s) (optional)
-     * @param assignee Assignee / company name(s) (optional)
-     * @param country Country code (US, EP, WO, …) (optional)
+     * @param inventor Inventor name(s), comma-separated (optional)
+     * @param assignee Assignee / company name(s), comma-separated (optional)
+     * @param country Country code(s), comma-separated (US, EP, WO, …) (optional)
      * @param language Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH (optional)
      * @param status GRANT or APPLICATION (optional)
      * @param patentType PATENT or DESIGN (optional)
-     * @param before Before date YYYYMMDD (optional)
-     * @param after After date YYYYMMDD (optional)
+     * @param before Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
+     * @param after After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8719,19 +8861,19 @@ public class GoogleApi {
 
     /**
      * Search patents
-     * 
+     * Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
      * @param q Search query (Boolean logic supported) (required)
      * @param page  (optional, default to 0)
      * @param num  (optional, default to 10)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
-     * @param inventor Inventor name(s) (optional)
-     * @param assignee Assignee / company name(s) (optional)
-     * @param country Country code (US, EP, WO, …) (optional)
+     * @param inventor Inventor name(s), comma-separated (optional)
+     * @param assignee Assignee / company name(s), comma-separated (optional)
+     * @param country Country code(s), comma-separated (US, EP, WO, …) (optional)
      * @param language Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH (optional)
      * @param status GRANT or APPLICATION (optional)
      * @param patentType PATENT or DESIGN (optional)
-     * @param before Before date YYYYMMDD (optional)
-     * @param after After date YYYYMMDD (optional)
+     * @param before Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
+     * @param after After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8757,19 +8899,19 @@ public class GoogleApi {
 
     /**
      * Search patents
-     * 
+     * Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
      * @param q Search query (Boolean logic supported) (required)
      * @param page  (optional, default to 0)
      * @param num  (optional, default to 10)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
-     * @param inventor Inventor name(s) (optional)
-     * @param assignee Assignee / company name(s) (optional)
-     * @param country Country code (US, EP, WO, …) (optional)
+     * @param inventor Inventor name(s), comma-separated (optional)
+     * @param assignee Assignee / company name(s), comma-separated (optional)
+     * @param country Country code(s), comma-separated (US, EP, WO, …) (optional)
      * @param language Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH (optional)
      * @param status GRANT or APPLICATION (optional)
      * @param patentType PATENT or DESIGN (optional)
-     * @param before Before date YYYYMMDD (optional)
-     * @param after After date YYYYMMDD (optional)
+     * @param before Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
+     * @param after After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8796,19 +8938,19 @@ public class GoogleApi {
 
     /**
      * Search patents (asynchronously)
-     * 
+     * Search Google Patents. A malformed &#x60;before&#x60;/&#x60;after&#x60; date is a 422.
      * @param q Search query (Boolean logic supported) (required)
      * @param page  (optional, default to 0)
      * @param num  (optional, default to 10)
      * @param sort &#39;new&#39; or &#39;old&#39; (optional)
-     * @param inventor Inventor name(s) (optional)
-     * @param assignee Assignee / company name(s) (optional)
-     * @param country Country code (US, EP, WO, …) (optional)
+     * @param inventor Inventor name(s), comma-separated (optional)
+     * @param assignee Assignee / company name(s), comma-separated (optional)
+     * @param country Country code(s), comma-separated (US, EP, WO, …) (optional)
      * @param language Patent language: ENGLISH, GERMAN, CHINESE, FRENCH, JAPANESE, KOREAN, SPANISH (optional)
      * @param status GRANT or APPLICATION (optional)
      * @param patentType PATENT or DESIGN (optional)
-     * @param before Before date YYYYMMDD (optional)
-     * @param after After date YYYYMMDD (optional)
+     * @param before Before date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
+     * @param after After date: YYYYMMDD (the priority date), or prefixed with priority:, filing: or publication:, e.g. publication:20200101 (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8839,9 +8981,9 @@ public class GoogleApi {
      * Build call for googleSearchProducts
      * @param q Product search query (required)
      * @param gl  (optional, default to us)
-     * @param minPrice  (optional)
-     * @param maxPrice  (optional)
-     * @param sortBy  (optional)
+     * @param minPrice Minimum price (optional)
+     * @param maxPrice Maximum price; below &#x60;min_price&#x60; is a 422 (optional)
+     * @param sortBy price_low | price_high | rating (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8972,9 +9114,9 @@ public class GoogleApi {
      * 
      * @param q Product search query (required)
      * @param gl  (optional, default to us)
-     * @param minPrice  (optional)
-     * @param maxPrice  (optional)
-     * @param sortBy  (optional)
+     * @param minPrice Minimum price (optional)
+     * @param maxPrice Maximum price; below &#x60;min_price&#x60; is a 422 (optional)
+     * @param sortBy price_low | price_high | rating (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9003,9 +9145,9 @@ public class GoogleApi {
      * 
      * @param q Product search query (required)
      * @param gl  (optional, default to us)
-     * @param minPrice  (optional)
-     * @param maxPrice  (optional)
-     * @param sortBy  (optional)
+     * @param minPrice Minimum price (optional)
+     * @param maxPrice Maximum price; below &#x60;min_price&#x60; is a 422 (optional)
+     * @param sortBy price_low | price_high | rating (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9035,9 +9177,9 @@ public class GoogleApi {
      * 
      * @param q Product search query (required)
      * @param gl  (optional, default to us)
-     * @param minPrice  (optional)
-     * @param maxPrice  (optional)
-     * @param sortBy  (optional)
+     * @param minPrice Minimum price (optional)
+     * @param maxPrice Maximum price; below &#x60;min_price&#x60; is a 422 (optional)
+     * @param sortBy price_low | price_high | rating (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9068,8 +9210,8 @@ public class GoogleApi {
      * Build call for googleSearchScholarAuthorProfiles
      * @param mauthors Author name query (e.g. &#39;Geoffrey Hinton&#39;) (required)
      * @param hl Language code (optional, default to en)
-     * @param afterAuthor Pagination token (next page) (optional)
-     * @param beforeAuthor Pagination token (previous page) (optional)
+     * @param afterAuthor Next-page token from a previous response (optional)
+     * @param beforeAuthor Previous-page token from a previous response (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9193,11 +9335,11 @@ public class GoogleApi {
 
     /**
      * Search Scholar author profiles
-     * Search Google Scholar for author profiles by name.
+     * Search Google Scholar for author profiles by name. No matching profile is a 404.
      * @param mauthors Author name query (e.g. &#39;Geoffrey Hinton&#39;) (required)
      * @param hl Language code (optional, default to en)
-     * @param afterAuthor Pagination token (next page) (optional)
-     * @param beforeAuthor Pagination token (previous page) (optional)
+     * @param afterAuthor Next-page token from a previous response (optional)
+     * @param beforeAuthor Previous-page token from a previous response (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9223,11 +9365,11 @@ public class GoogleApi {
 
     /**
      * Search Scholar author profiles
-     * Search Google Scholar for author profiles by name.
+     * Search Google Scholar for author profiles by name. No matching profile is a 404.
      * @param mauthors Author name query (e.g. &#39;Geoffrey Hinton&#39;) (required)
      * @param hl Language code (optional, default to en)
-     * @param afterAuthor Pagination token (next page) (optional)
-     * @param beforeAuthor Pagination token (previous page) (optional)
+     * @param afterAuthor Next-page token from a previous response (optional)
+     * @param beforeAuthor Previous-page token from a previous response (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -9254,11 +9396,11 @@ public class GoogleApi {
 
     /**
      * Search Scholar author profiles (asynchronously)
-     * Search Google Scholar for author profiles by name.
+     * Search Google Scholar for author profiles by name. No matching profile is a 404.
      * @param mauthors Author name query (e.g. &#39;Geoffrey Hinton&#39;) (required)
      * @param hl Language code (optional, default to en)
-     * @param afterAuthor Pagination token (next page) (optional)
-     * @param beforeAuthor Pagination token (previous page) (optional)
+     * @param afterAuthor Next-page token from a previous response (optional)
+     * @param beforeAuthor Previous-page token from a previous response (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)

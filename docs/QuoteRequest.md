@@ -20,6 +20,9 @@
 |---- | -----|
 | GET | &quot;GET&quot; |
 | POST | &quot;POST&quot; |
+| PUT | &quot;PUT&quot; |
+| PATCH | &quot;PATCH&quot; |
+| DELETE | &quot;DELETE&quot; |
 
 
 

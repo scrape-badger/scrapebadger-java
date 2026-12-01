@@ -60,7 +60,13 @@ public class QuoteRequest {
   public enum MethodEnum {
     GET("GET"),
     
-    POST("POST");
+    POST("POST"),
+    
+    PUT("PUT"),
+    
+    PATCH("PATCH"),
+    
+    DELETE("DELETE");
 
     private String value;
 

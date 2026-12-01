@@ -63,7 +63,7 @@ public class DepopApiTest {
     /**
      * Get a user&#39;s products
      *
-     * A user&#39;s active listings (cursor-paginated).
+     * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      *
      * @throws ApiException if the Api call fails
      */
@@ -72,6 +72,7 @@ public class DepopApiTest {
         String username = null;
         String market = null;
         Integer perPage = null;
+        Integer page = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
@@ -80,7 +81,7 @@ public class DepopApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.depopGetAUserSProducts(username, market, perPage, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.depopGetAUserSProducts(username, market, perPage, page, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -151,7 +152,7 @@ public class DepopApiTest {
     /**
      * Search Depop products
      *
-     * Search the Depop catalog with filters (cursor-paginated).
+     * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      *
      * @throws ApiException if the Api call fails
      */
@@ -160,11 +161,12 @@ public class DepopApiTest {
         String query = null;
         String market = null;
         Integer perPage = null;
+        Integer page = null;
         String cursor = null;
         BigDecimal priceMin = null;
         BigDecimal priceMax = null;
         String brands = null;
-        String categories = null;
+        String colours = null;
         String sizes = null;
         String conditions = null;
         String gender = null;
@@ -176,7 +178,7 @@ public class DepopApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.depopSearchDepopProducts(query, market, perPage, cursor, priceMin, priceMax, brands, categories, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.depopSearchDepopProducts(query, market, perPage, page, cursor, priceMin, priceMax, brands, colours, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

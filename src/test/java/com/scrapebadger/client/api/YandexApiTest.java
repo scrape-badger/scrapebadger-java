@@ -79,7 +79,7 @@ public class YandexApiTest {
     /**
      * Reverse image search
      *
-     * Reverse image search by URL — hosting pages, similar images, tags, other sizes.
+     * Reverse image search by URL — hosting pages, similar images, tags, other sizes.  An image Yandex cannot download answers an unbilled 422; check that the URL is public and points at an image.
      *
      * @throws ApiException if the Api call fails
      */
@@ -101,7 +101,7 @@ public class YandexApiTest {
     /**
      * Web search
      *
-     * Search Yandex web results — organic results, ads, displayed URLs, snippets.
+     * Search Yandex web results — organic results with title, site name, displayed URL, snippet and favicon, plus ads.
      *
      * @throws ApiException if the Api call fails
      */

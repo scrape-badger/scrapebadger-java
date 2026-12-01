@@ -20,6 +20,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
 import java.util.Arrays;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -51,6 +52,14 @@ public class GitHubNamedLinkTest {
     @Test
     public void linkTest() {
         // TODO: test link
+    }
+
+    /**
+     * Test the property 'repositoryCount'
+     */
+    @Test
+    public void repositoryCountTest() {
+        // TODO: test repositoryCount
     }
 
 }

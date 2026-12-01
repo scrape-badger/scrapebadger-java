@@ -9,6 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**name** | **String** |  |  |
 |**link** | **String** |  |  |
+|**repositoryCount** | **Integer** |  |  [optional] |
 
 
 

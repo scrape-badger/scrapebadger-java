@@ -203,7 +203,7 @@ public class Example {
 
 Get active stories
 
-Active stories (account pool only).
+Active stories.
 
 ### Example
 ```java
@@ -458,7 +458,7 @@ public class Example {
 
 Get followers
 
-Followers list, paginated (account pool).
+Followers list, paginated.
 
 ### Example
 ```java
@@ -1527,6 +1527,8 @@ This endpoint does not need any parameter.
 
 Recent hashtag posts
 
+Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+
 ### Example
 ```java
 // Import classes:
@@ -1862,6 +1864,8 @@ public class Example {
 > Object instagramTopHashtagPosts(tag, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Top hashtag posts
+
+Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
 
 ### Example
 ```java

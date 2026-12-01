@@ -313,8 +313,9 @@ public class DepopApi {
      * Build call for depopGetAUserSProducts
      * @param username  (required)
      * @param market Market code (optional, default to us)
-     * @param perPage  (optional, default to 24)
-     * @param cursor Pagination cursor (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -334,7 +335,7 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call depopGetAUserSProductsCall(String username, String market, Integer perPage, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call depopGetAUserSProductsCall(String username, String market, Integer perPage, Integer page, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -366,6 +367,10 @@ public class DepopApi {
 
         if (perPage != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("per_page", perPage));
+        }
+
+        if (page != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("page", page));
         }
 
         if (cursor != null) {
@@ -423,23 +428,24 @@ public class DepopApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call depopGetAUserSProductsValidateBeforeCall(String username, String market, Integer perPage, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call depopGetAUserSProductsValidateBeforeCall(String username, String market, Integer perPage, Integer page, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'username' is set
         if (username == null) {
             throw new ApiException("Missing the required parameter 'username' when calling depopGetAUserSProducts(Async)");
         }
 
-        return depopGetAUserSProductsCall(username, market, perPage, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return depopGetAUserSProductsCall(username, market, perPage, page, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Get a user&#39;s products
-     * A user&#39;s active listings (cursor-paginated).
+     * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      * @param username  (required)
      * @param market Market code (optional, default to us)
-     * @param perPage  (optional, default to 24)
-     * @param cursor Pagination cursor (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -458,18 +464,19 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object depopGetAUserSProducts(String username, String market, Integer perPage, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = depopGetAUserSProductsWithHttpInfo(username, market, perPage, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object depopGetAUserSProducts(String username, String market, Integer perPage, Integer page, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = depopGetAUserSProductsWithHttpInfo(username, market, perPage, page, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Get a user&#39;s products
-     * A user&#39;s active listings (cursor-paginated).
+     * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      * @param username  (required)
      * @param market Market code (optional, default to us)
-     * @param perPage  (optional, default to 24)
-     * @param cursor Pagination cursor (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -488,19 +495,20 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> depopGetAUserSProductsWithHttpInfo(String username, String market, Integer perPage, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = depopGetAUserSProductsValidateBeforeCall(username, market, perPage, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> depopGetAUserSProductsWithHttpInfo(String username, String market, Integer perPage, Integer page, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = depopGetAUserSProductsValidateBeforeCall(username, market, perPage, page, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Get a user&#39;s products (asynchronously)
-     * A user&#39;s active listings (cursor-paginated).
+     * A user&#39;s active listings. Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;).
      * @param username  (required)
      * @param market Market code (optional, default to us)
-     * @param perPage  (optional, default to 24)
-     * @param cursor Pagination cursor (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -520,9 +528,9 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call depopGetAUserSProductsAsync(String username, String market, Integer perPage, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call depopGetAUserSProductsAsync(String username, String market, Integer perPage, Integer page, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = depopGetAUserSProductsValidateBeforeCall(username, market, perPage, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = depopGetAUserSProductsValidateBeforeCall(username, market, perPage, page, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -1115,12 +1123,13 @@ public class DepopApi {
      * Build call for depopSearchDepopProducts
      * @param query Search text, e.g. &#39;nike vintage&#39; (required)
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to us)
-     * @param perPage Results per page (optional, default to 24)
-     * @param cursor Pagination cursor (from previous page) (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
      * @param brands Comma-separated brand IDs (optional)
-     * @param categories Comma-separated category IDs (optional)
+     * @param colours Comma-separated colour slugs, e.g. &#39;black,red&#39; (optional)
      * @param sizes Comma-separated size IDs (optional)
      * @param conditions Comma-separated condition slugs (brand_new, used_excellent, ...) (optional)
      * @param gender male | female (optional)
@@ -1144,7 +1153,7 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call depopSearchDepopProductsCall(String query, String market, Integer perPage, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String categories, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call depopSearchDepopProductsCall(String query, String market, Integer perPage, Integer page, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String colours, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1181,6 +1190,10 @@ public class DepopApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("per_page", perPage));
         }
 
+        if (page != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("page", page));
+        }
+
         if (cursor != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("cursor", cursor));
         }
@@ -1197,8 +1210,8 @@ public class DepopApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("brands", brands));
         }
 
-        if (categories != null) {
-            localVarQueryParams.addAll(localVarApiClient.parameterToPair("categories", categories));
+        if (colours != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("colours", colours));
         }
 
         if (sizes != null) {
@@ -1268,27 +1281,28 @@ public class DepopApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call depopSearchDepopProductsValidateBeforeCall(String query, String market, Integer perPage, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String categories, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call depopSearchDepopProductsValidateBeforeCall(String query, String market, Integer perPage, Integer page, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String colours, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling depopSearchDepopProducts(Async)");
         }
 
-        return depopSearchDepopProductsCall(query, market, perPage, cursor, priceMin, priceMax, brands, categories, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return depopSearchDepopProductsCall(query, market, perPage, page, cursor, priceMin, priceMax, brands, colours, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Search Depop products
-     * Search the Depop catalog with filters (cursor-paginated).
+     * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      * @param query Search text, e.g. &#39;nike vintage&#39; (required)
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to us)
-     * @param perPage Results per page (optional, default to 24)
-     * @param cursor Pagination cursor (from previous page) (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
      * @param brands Comma-separated brand IDs (optional)
-     * @param categories Comma-separated category IDs (optional)
+     * @param colours Comma-separated colour slugs, e.g. &#39;black,red&#39; (optional)
      * @param sizes Comma-separated size IDs (optional)
      * @param conditions Comma-separated condition slugs (brand_new, used_excellent, ...) (optional)
      * @param gender male | female (optional)
@@ -1311,22 +1325,23 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object depopSearchDepopProducts(String query, String market, Integer perPage, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String categories, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = depopSearchDepopProductsWithHttpInfo(query, market, perPage, cursor, priceMin, priceMax, brands, categories, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object depopSearchDepopProducts(String query, String market, Integer perPage, Integer page, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String colours, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = depopSearchDepopProductsWithHttpInfo(query, market, perPage, page, cursor, priceMin, priceMax, brands, colours, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Search Depop products
-     * Search the Depop catalog with filters (cursor-paginated).
+     * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      * @param query Search text, e.g. &#39;nike vintage&#39; (required)
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to us)
-     * @param perPage Results per page (optional, default to 24)
-     * @param cursor Pagination cursor (from previous page) (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
      * @param brands Comma-separated brand IDs (optional)
-     * @param categories Comma-separated category IDs (optional)
+     * @param colours Comma-separated colour slugs, e.g. &#39;black,red&#39; (optional)
      * @param sizes Comma-separated size IDs (optional)
      * @param conditions Comma-separated condition slugs (brand_new, used_excellent, ...) (optional)
      * @param gender male | female (optional)
@@ -1349,23 +1364,24 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> depopSearchDepopProductsWithHttpInfo(String query, String market, Integer perPage, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String categories, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = depopSearchDepopProductsValidateBeforeCall(query, market, perPage, cursor, priceMin, priceMax, brands, categories, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> depopSearchDepopProductsWithHttpInfo(String query, String market, Integer perPage, Integer page, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String colours, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = depopSearchDepopProductsValidateBeforeCall(query, market, perPage, page, cursor, priceMin, priceMax, brands, colours, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Search Depop products (asynchronously)
-     * Search the Depop catalog with filters (cursor-paginated).
+     * Search the Depop catalog with filters.  Page with &#x60;cursor&#x60; (the previous page&#39;s &#x60;meta.next_cursor&#x60;) while &#x60;meta.has_more&#x60; is true. Search results carry no seller: &#x60;seller_username&#x60; is null; get the seller from product detail.
      * @param query Search text, e.g. &#39;nike vintage&#39; (required)
      * @param market Market code (us, gb, au, it, fr, ...) (optional, default to us)
-     * @param perPage Results per page (optional, default to 24)
-     * @param cursor Pagination cursor (from previous page) (optional)
+     * @param perPage Results per page (at most 24) (optional, default to 24)
+     * @param page Page number; or page with &#x60;cursor&#x60; (optional, default to 1)
+     * @param cursor &#x60;meta.next_cursor&#x60; of the previous page, to get the next one (optional)
      * @param priceMin Minimum price (optional)
      * @param priceMax Maximum price (optional)
      * @param brands Comma-separated brand IDs (optional)
-     * @param categories Comma-separated category IDs (optional)
+     * @param colours Comma-separated colour slugs, e.g. &#39;black,red&#39; (optional)
      * @param sizes Comma-separated size IDs (optional)
      * @param conditions Comma-separated condition slugs (brand_new, used_excellent, ...) (optional)
      * @param gender male | female (optional)
@@ -1389,9 +1405,9 @@ public class DepopApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call depopSearchDepopProductsAsync(String query, String market, Integer perPage, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String categories, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call depopSearchDepopProductsAsync(String query, String market, Integer perPage, Integer page, String cursor, BigDecimal priceMin, BigDecimal priceMax, String brands, String colours, String sizes, String conditions, String gender, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = depopSearchDepopProductsValidateBeforeCall(query, market, perPage, cursor, priceMin, priceMax, brands, categories, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = depopSearchDepopProductsValidateBeforeCall(query, market, perPage, page, cursor, priceMin, priceMax, brands, colours, sizes, conditions, gender, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
