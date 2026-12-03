@@ -64,7 +64,7 @@ public class GoogleResolveItem {
   }
 
   /**
-   * The &#x60;link_token&#x60; of an organic result, from a Google Search or Light Search response or from an earlier resolve response.
+   * The &#x60;link_token&#x60; of an organic result, from a Google Search response or from an earlier resolve response.
    * @return linkToken
    */
   @javax.annotation.Nonnull

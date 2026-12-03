@@ -2177,7 +2177,7 @@ public class Example {
     YouTubeApi apiInstance = new YouTubeApi(defaultClient);
     String query = "query_example"; // String | Search keywords
     String type = "type_example"; // String | video|channel|playlist|movie|all
-    String sortBy = "sortBy_example"; // String | relevance|date|views|rating
+    String sortBy = "sortBy_example"; // String | relevance|views (YouTube's Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads
     String uploadDate = "uploadDate_example"; // String | hour|today|week|month|year
     String duration = "duration_example"; // String | short|medium|long
     String features = "features_example"; // String | hd,4k,360,vr180,3d,hdr,cc,subtitles,live
@@ -2211,7 +2211,7 @@ public class Example {
 |------------- | ------------- | ------------- | -------------|
 | **query** | **String**| Search keywords | |
 | **type** | **String**| video|channel|playlist|movie|all | [optional] |
-| **sortBy** | **String**| relevance|date|views|rating | [optional] |
+| **sortBy** | **String**| relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads | [optional] |
 | **uploadDate** | **String**| hour|today|week|month|year | [optional] |
 | **duration** | **String**| short|medium|long | [optional] |
 | **features** | **String**| hd,4k,360,vr180,3d,hdr,cc,subtitles,live | [optional] |

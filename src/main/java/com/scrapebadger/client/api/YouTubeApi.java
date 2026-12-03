@@ -5012,7 +5012,7 @@ public class YouTubeApi {
      * Build call for youtubeSearchYoutube
      * @param query Search keywords (required)
      * @param type video|channel|playlist|movie|all (optional)
-     * @param sortBy relevance|date|views|rating (optional)
+     * @param sortBy relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads (optional)
      * @param uploadDate hour|today|week|month|year (optional)
      * @param duration short|medium|long (optional)
      * @param features hd,4k,360,vr180,3d,hdr,cc,subtitles,live (optional)
@@ -5165,7 +5165,7 @@ public class YouTubeApi {
      * Search videos / channels / playlists with the full filter matrix.
      * @param query Search keywords (required)
      * @param type video|channel|playlist|movie|all (optional)
-     * @param sortBy relevance|date|views|rating (optional)
+     * @param sortBy relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads (optional)
      * @param uploadDate hour|today|week|month|year (optional)
      * @param duration short|medium|long (optional)
      * @param features hd,4k,360,vr180,3d,hdr,cc,subtitles,live (optional)
@@ -5200,7 +5200,7 @@ public class YouTubeApi {
      * Search videos / channels / playlists with the full filter matrix.
      * @param query Search keywords (required)
      * @param type video|channel|playlist|movie|all (optional)
-     * @param sortBy relevance|date|views|rating (optional)
+     * @param sortBy relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads (optional)
      * @param uploadDate hour|today|week|month|year (optional)
      * @param duration short|medium|long (optional)
      * @param features hd,4k,360,vr180,3d,hdr,cc,subtitles,live (optional)
@@ -5236,7 +5236,7 @@ public class YouTubeApi {
      * Search videos / channels / playlists with the full filter matrix.
      * @param query Search keywords (required)
      * @param type video|channel|playlist|movie|all (optional)
-     * @param sortBy relevance|date|views|rating (optional)
+     * @param sortBy relevance|views (YouTube&#39;s Popularity order). YouTube no longer sorts search by upload date or rating: date and rating return the relevance order; use upload_date for recent uploads (optional)
      * @param uploadDate hour|today|week|month|year (optional)
      * @param duration short|medium|long (optional)
      * @param features hd,4k,360,vr180,3d,hdr,cc,subtitles,live (optional)

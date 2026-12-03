@@ -931,9 +931,9 @@ public class Example {
 
     LeboncoinApi apiInstance = new LeboncoinApi(defaultClient);
     String text = "text_example"; // String | Free-text query
-    String category = "category_example"; // String | Category id (see /categories)
-    String regionId = "regionId_example"; // String | Region id (see /regions)
-    String departmentId = "departmentId_example"; // String | Department id, e.g. 75
+    String category = "category_example"; // String | Category id, key or label from /categories, e.g. 2 or voitures (cars). A value Leboncoin cannot filter by is a 422.
+    String regionId = "regionId_example"; // String | Region id, key or name from /regions, e.g. 12 or Ile-de-France
+    String departmentId = "departmentId_example"; // String | Department id or name from /departments, e.g. 75 or Paris. An overseas department searches its region; Leboncoin has no departments in Corsica (use region_id=9).
     String city = "city_example"; // String | 
     String zipcode = "zipcode_example"; // String | 
     Integer priceMin = 56; // Integer | 
@@ -969,9 +969,9 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **text** | **String**| Free-text query | [optional] |
-| **category** | **String**| Category id (see /categories) | [optional] |
-| **regionId** | **String**| Region id (see /regions) | [optional] |
-| **departmentId** | **String**| Department id, e.g. 75 | [optional] |
+| **category** | **String**| Category id, key or label from /categories, e.g. 2 or voitures (cars). A value Leboncoin cannot filter by is a 422. | [optional] |
+| **regionId** | **String**| Region id, key or name from /regions, e.g. 12 or Ile-de-France | [optional] |
+| **departmentId** | **String**| Department id or name from /departments, e.g. 75 or Paris. An overseas department searches its region; Leboncoin has no departments in Corsica (use region_id&#x3D;9). | [optional] |
 | **city** | **String**|  | [optional] |
 | **zipcode** | **String**|  | [optional] |
 | **priceMin** | **Integer**|  | [optional] |

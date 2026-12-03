@@ -271,6 +271,7 @@ public class InstagramApi {
     /**
      * Build call for instagramBlendedTopSearch
      * @param query  (required)
+     * @param cursor  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -290,7 +291,7 @@ public class InstagramApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call instagramBlendedTopSearchCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call instagramBlendedTopSearchCall(String query, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -317,6 +318,10 @@ public class InstagramApi {
 
         if (query != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("query", query));
+        }
+
+        if (cursor != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("cursor", cursor));
         }
 
         if (async != null) {
@@ -370,20 +375,21 @@ public class InstagramApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call instagramBlendedTopSearchValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call instagramBlendedTopSearchValidateBeforeCall(String query, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling instagramBlendedTopSearch(Async)");
         }
 
-        return instagramBlendedTopSearchCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return instagramBlendedTopSearchCall(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Blended top search
-     * 
+     * Top results for a keyword: the posts Instagram&#39;s search shows for it, under &#x60;media_grid.sections[].layout_content.fill_items[].media&#x60;. Pass &#x60;next_cursor&#x60; back as &#x60;cursor&#x60; for the next page. An unbilled 503 means no results could be read right now; retry later.
      * @param query  (required)
+     * @param cursor  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -402,15 +408,16 @@ public class InstagramApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object instagramBlendedTopSearch(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = instagramBlendedTopSearchWithHttpInfo(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object instagramBlendedTopSearch(String query, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = instagramBlendedTopSearchWithHttpInfo(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Blended top search
-     * 
+     * Top results for a keyword: the posts Instagram&#39;s search shows for it, under &#x60;media_grid.sections[].layout_content.fill_items[].media&#x60;. Pass &#x60;next_cursor&#x60; back as &#x60;cursor&#x60; for the next page. An unbilled 503 means no results could be read right now; retry later.
      * @param query  (required)
+     * @param cursor  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -429,16 +436,17 @@ public class InstagramApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> instagramBlendedTopSearchWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = instagramBlendedTopSearchValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> instagramBlendedTopSearchWithHttpInfo(String query, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = instagramBlendedTopSearchValidateBeforeCall(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Blended top search (asynchronously)
-     * 
+     * Top results for a keyword: the posts Instagram&#39;s search shows for it, under &#x60;media_grid.sections[].layout_content.fill_items[].media&#x60;. Pass &#x60;next_cursor&#x60; back as &#x60;cursor&#x60; for the next page. An unbilled 503 means no results could be read right now; retry later.
      * @param query  (required)
+     * @param cursor  (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -458,9 +466,9 @@ public class InstagramApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call instagramBlendedTopSearchAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call instagramBlendedTopSearchAsync(String query, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = instagramBlendedTopSearchValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = instagramBlendedTopSearchValidateBeforeCall(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -3640,7 +3648,7 @@ public class InstagramApi {
 
     /**
      * Recent hashtag posts
-     * Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Posts for a hashtag, newest first. Instagram no longer lists a hashtag&#39;s posts by date: this returns the posts Instagram shows for &#x60;#tag&#x60; (as &#x60;top&#x60; does), each page ordered by &#x60;taken_at&#x60;, newest first. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)
@@ -3669,7 +3677,7 @@ public class InstagramApi {
 
     /**
      * Recent hashtag posts
-     * Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Posts for a hashtag, newest first. Instagram no longer lists a hashtag&#39;s posts by date: this returns the posts Instagram shows for &#x60;#tag&#x60; (as &#x60;top&#x60; does), each page ordered by &#x60;taken_at&#x60;, newest first. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)
@@ -3699,7 +3707,7 @@ public class InstagramApi {
 
     /**
      * Recent hashtag posts (asynchronously)
-     * Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Posts for a hashtag, newest first. Instagram no longer lists a hashtag&#39;s posts by date: this returns the posts Instagram shows for &#x60;#tag&#x60; (as &#x60;top&#x60; does), each page ordered by &#x60;taken_at&#x60;, newest first. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)
@@ -4438,7 +4446,7 @@ public class InstagramApi {
 
     /**
      * Top hashtag posts
-     * Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Top posts for a hashtag: the posts Instagram shows for &#x60;#tag&#x60;, in its order. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)
@@ -4467,7 +4475,7 @@ public class InstagramApi {
 
     /**
      * Top hashtag posts
-     * Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Top posts for a hashtag: the posts Instagram shows for &#x60;#tag&#x60;, in its order. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)
@@ -4497,7 +4505,7 @@ public class InstagramApi {
 
     /**
      * Top hashtag posts (asynchronously)
-     * Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Top posts for a hashtag: the posts Instagram shows for &#x60;#tag&#x60;, in its order. An unbilled 503 means they can&#39;t be read right now; retry later.
      * @param tag  (required)
      * @param amount  (optional, default to 20)
      * @param cursor  (optional)

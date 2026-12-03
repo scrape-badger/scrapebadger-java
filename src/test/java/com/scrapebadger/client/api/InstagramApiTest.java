@@ -57,11 +57,14 @@ public class InstagramApiTest {
     /**
      * Blended top search
      *
+     * Top results for a keyword: the posts Instagram&#39;s search shows for it, under &#x60;media_grid.sections[].layout_content.fill_items[].media&#x60;. Pass &#x60;next_cursor&#x60; back as &#x60;cursor&#x60; for the next page. An unbilled 503 means no results could be read right now; retry later.
+     *
      * @throws ApiException if the Api call fails
      */
     @Test
     public void instagramBlendedTopSearchTest() throws ApiException {
         String query = null;
+        String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -69,7 +72,7 @@ public class InstagramApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.instagramBlendedTopSearch(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.instagramBlendedTopSearch(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -387,7 +390,7 @@ public class InstagramApiTest {
     /**
      * Recent hashtag posts
      *
-     * Recent posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Posts for a hashtag, newest first. Instagram no longer lists a hashtag&#39;s posts by date: this returns the posts Instagram shows for &#x60;#tag&#x60; (as &#x60;top&#x60; does), each page ordered by &#x60;taken_at&#x60;, newest first. An unbilled 503 means they can&#39;t be read right now; retry later.
      *
      * @throws ApiException if the Api call fails
      */
@@ -467,7 +470,7 @@ public class InstagramApiTest {
     /**
      * Top hashtag posts
      *
-     * Top posts for a hashtag. An unbilled 503 means they can&#39;t be read right now; retry later.
+     * Top posts for a hashtag: the posts Instagram shows for &#x60;#tag&#x60;, in its order. An unbilled 503 means they can&#39;t be read right now; retry later.
      *
      * @throws ApiException if the Api call fails
      */

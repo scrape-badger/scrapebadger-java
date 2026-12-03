@@ -3185,7 +3185,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
+     * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It changes nothing here: Light links are always the result&#39;s own URL. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3195,8 +3195,8 @@ public class GoogleApi {
      * @param lon Longitude; supply together with lat. (optional)
      * @param radius Location accuracy in meters; requires lat/lon or a named city with a known center. (optional)
      * @param colorScheme Google color scheme. (optional)
-     * @param tbm Google search type. Use output&#x3D;html for verticals; dedicated APIs provide parsed vertical results. (optional)
-     * @param udm Google result filter: web or 14 for web, 18 for forums. Other verticals require output&#x3D;html. (optional)
+     * @param tbm Not supported on Light: any value answers 422. Light returns web results only; use &#x60;GET /v1/google/search&#x60; or a dedicated API for other search types. (optional)
+     * @param udm Only 14 or web (web results) is accepted; any other value answers 422. (optional)
      * @param noCache Ignored: responses are never cached. (optional, default to false)
      * @param asDt Site restriction mode: i includes, e excludes as_sitesearch. (optional)
      * @param asEpq Exact phrase. (optional)
@@ -3209,15 +3209,15 @@ public class GoogleApi {
      * @param asQdr Time range, such as d, w, m or y1. (optional)
      * @param asRq Related URL; availability depends on Google. (optional)
      * @param asSitesearch Restrict results to a site. (optional)
-     * @param device Device target. (optional)
-     * @param userAgent Custom User-Agent. (optional)
+     * @param device Accepted and echoed in &#x60;search_metadata.requested_device&#x60;. Does not change Light results. (optional)
+     * @param userAgent Accepted; &#x60;search_metadata.custom_user_agent&#x60; says whether it was sent. Does not change Light results. (optional)
      * @param cr Country restrict. (optional)
-     * @param ludocid Place CID. (optional)
-     * @param lsig Map view ID. (optional)
-     * @param kgmid Knowledge Graph entity ID. (optional)
+     * @param ludocid Place CID. Not supported on Light: answers 422. (optional)
+     * @param lsig Map view ID. Not supported on Light: answers 422. (optional)
+     * @param kgmid Knowledge Graph entity ID. Not supported on Light: answers 422. (optional)
      * @param si Cached Google parameters. (optional)
-     * @param ibp Layout control. (optional)
-     * @param uds Google filter string. (optional)
+     * @param ibp Layout control. Not supported on Light: answers 422. (optional)
+     * @param uds Google filter string. Not supported on Light: answers 422. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3509,7 +3509,7 @@ public class GoogleApi {
 
     /**
      * Google Light web search
-     * Organic results and related searches only. Costs 10 credits per successful uncached request, compared with 20 credits for regular Google Search. Light always skips rich SERP blocks; mode and ai_overview cannot enable them.
+     * Google web results only: organic results, each with the result&#39;s own URL.  Costs 10 credits per successful request, compared with 20 credits for Google Search. Failed requests are not billed. A typical response takes about 1 second.  The JSON has &#x60;search_parameters&#x60;, &#x60;search_metadata&#x60;, &#x60;search_information&#x60; (&#x60;query_displayed&#x60;, &#x60;url&#x60;), &#x60;organic_results&#x60; and &#x60;pagination&#x60; (&#x60;current&#x60;). Each organic result has &#x60;position&#x60;, &#x60;title&#x60;, &#x60;link&#x60;, &#x60;displayed_link&#x60;, &#x60;snippet&#x60;, &#x60;rank&#x60; and &#x60;page_rank&#x60;. Fields without a value are left out, never null, so a result can lack &#x60;displayed_link&#x60; or &#x60;snippet&#x60;. &#x60;organic_results&#x60; is &#x60;[]&#x60; when Google has no results for the query.  &#x60;link&#x60; is always the result&#39;s own URL. Light results have no &#x60;link_token&#x60;, so they never need &#x60;POST /v1/google/resolve&#x60;.  &#x60;num&#x60; (1-100), &#x60;start&#x60;, &#x60;site:&#x60; and &#x60;inurl:&#x60;, location (&#x60;location&#x60;, &#x60;uule&#x60;, or &#x60;lat&#x60;/&#x60;lon&#x60;/&#x60;radius&#x60;), &#x60;gl&#x60;, &#x60;hl&#x60;, &#x60;safe&#x60;, &#x60;tbs&#x60;, &#x60;lr&#x60;, &#x60;cr&#x60;, &#x60;nfpr&#x60;, &#x60;filter&#x60; and the &#x60;as_*&#x60; parameters all apply. &#x60;device&#x60; and &#x60;user_agent&#x60; are echoed in &#x60;search_metadata&#x60; but do not change the results. &#x60;output&#x3D;html&#x60; returns Google&#39;s results page HTML instead of JSON.  Light has no ads, Knowledge Graph, AI Overview, People Also Ask, local results, news, videos or related searches: use &#x60;GET /v1/google/search&#x60; for those. &#x60;tbm&#x60;, &#x60;udm&#x60; other than &#x60;14&#x60; or &#x60;web&#x60;, &#x60;ludocid&#x60;, &#x60;lsig&#x60;, &#x60;kgmid&#x60;, &#x60;ibp&#x60; and &#x60;uds&#x60; answer 422. A 503 with &#x60;Retry-After: 1&#x60; means the results could not be fetched this time. It is not billed, so retry.
      * @param q Search query (supports Google operators) (required)
      * @param gl Country code (optional, default to us)
      * @param hl Language code (optional, default to en)
@@ -3523,7 +3523,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
+     * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It changes nothing here: Light links are always the result&#39;s own URL. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3533,8 +3533,8 @@ public class GoogleApi {
      * @param lon Longitude; supply together with lat. (optional)
      * @param radius Location accuracy in meters; requires lat/lon or a named city with a known center. (optional)
      * @param colorScheme Google color scheme. (optional)
-     * @param tbm Google search type. Use output&#x3D;html for verticals; dedicated APIs provide parsed vertical results. (optional)
-     * @param udm Google result filter: web or 14 for web, 18 for forums. Other verticals require output&#x3D;html. (optional)
+     * @param tbm Not supported on Light: any value answers 422. Light returns web results only; use &#x60;GET /v1/google/search&#x60; or a dedicated API for other search types. (optional)
+     * @param udm Only 14 or web (web results) is accepted; any other value answers 422. (optional)
      * @param noCache Ignored: responses are never cached. (optional, default to false)
      * @param asDt Site restriction mode: i includes, e excludes as_sitesearch. (optional)
      * @param asEpq Exact phrase. (optional)
@@ -3547,15 +3547,15 @@ public class GoogleApi {
      * @param asQdr Time range, such as d, w, m or y1. (optional)
      * @param asRq Related URL; availability depends on Google. (optional)
      * @param asSitesearch Restrict results to a site. (optional)
-     * @param device Device target. (optional)
-     * @param userAgent Custom User-Agent. (optional)
+     * @param device Accepted and echoed in &#x60;search_metadata.requested_device&#x60;. Does not change Light results. (optional)
+     * @param userAgent Accepted; &#x60;search_metadata.custom_user_agent&#x60; says whether it was sent. Does not change Light results. (optional)
      * @param cr Country restrict. (optional)
-     * @param ludocid Place CID. (optional)
-     * @param lsig Map view ID. (optional)
-     * @param kgmid Knowledge Graph entity ID. (optional)
+     * @param ludocid Place CID. Not supported on Light: answers 422. (optional)
+     * @param lsig Map view ID. Not supported on Light: answers 422. (optional)
+     * @param kgmid Knowledge Graph entity ID. Not supported on Light: answers 422. (optional)
      * @param si Cached Google parameters. (optional)
-     * @param ibp Layout control. (optional)
-     * @param uds Google filter string. (optional)
+     * @param ibp Layout control. Not supported on Light: answers 422. (optional)
+     * @param uds Google filter string. Not supported on Light: answers 422. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3581,7 +3581,7 @@ public class GoogleApi {
 
     /**
      * Google Light web search
-     * Organic results and related searches only. Costs 10 credits per successful uncached request, compared with 20 credits for regular Google Search. Light always skips rich SERP blocks; mode and ai_overview cannot enable them.
+     * Google web results only: organic results, each with the result&#39;s own URL.  Costs 10 credits per successful request, compared with 20 credits for Google Search. Failed requests are not billed. A typical response takes about 1 second.  The JSON has &#x60;search_parameters&#x60;, &#x60;search_metadata&#x60;, &#x60;search_information&#x60; (&#x60;query_displayed&#x60;, &#x60;url&#x60;), &#x60;organic_results&#x60; and &#x60;pagination&#x60; (&#x60;current&#x60;). Each organic result has &#x60;position&#x60;, &#x60;title&#x60;, &#x60;link&#x60;, &#x60;displayed_link&#x60;, &#x60;snippet&#x60;, &#x60;rank&#x60; and &#x60;page_rank&#x60;. Fields without a value are left out, never null, so a result can lack &#x60;displayed_link&#x60; or &#x60;snippet&#x60;. &#x60;organic_results&#x60; is &#x60;[]&#x60; when Google has no results for the query.  &#x60;link&#x60; is always the result&#39;s own URL. Light results have no &#x60;link_token&#x60;, so they never need &#x60;POST /v1/google/resolve&#x60;.  &#x60;num&#x60; (1-100), &#x60;start&#x60;, &#x60;site:&#x60; and &#x60;inurl:&#x60;, location (&#x60;location&#x60;, &#x60;uule&#x60;, or &#x60;lat&#x60;/&#x60;lon&#x60;/&#x60;radius&#x60;), &#x60;gl&#x60;, &#x60;hl&#x60;, &#x60;safe&#x60;, &#x60;tbs&#x60;, &#x60;lr&#x60;, &#x60;cr&#x60;, &#x60;nfpr&#x60;, &#x60;filter&#x60; and the &#x60;as_*&#x60; parameters all apply. &#x60;device&#x60; and &#x60;user_agent&#x60; are echoed in &#x60;search_metadata&#x60; but do not change the results. &#x60;output&#x3D;html&#x60; returns Google&#39;s results page HTML instead of JSON.  Light has no ads, Knowledge Graph, AI Overview, People Also Ask, local results, news, videos or related searches: use &#x60;GET /v1/google/search&#x60; for those. &#x60;tbm&#x60;, &#x60;udm&#x60; other than &#x60;14&#x60; or &#x60;web&#x60;, &#x60;ludocid&#x60;, &#x60;lsig&#x60;, &#x60;kgmid&#x60;, &#x60;ibp&#x60; and &#x60;uds&#x60; answer 422. A 503 with &#x60;Retry-After: 1&#x60; means the results could not be fetched this time. It is not billed, so retry.
      * @param q Search query (supports Google operators) (required)
      * @param gl Country code (optional, default to us)
      * @param hl Language code (optional, default to en)
@@ -3595,7 +3595,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
+     * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It changes nothing here: Light links are always the result&#39;s own URL. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3605,8 +3605,8 @@ public class GoogleApi {
      * @param lon Longitude; supply together with lat. (optional)
      * @param radius Location accuracy in meters; requires lat/lon or a named city with a known center. (optional)
      * @param colorScheme Google color scheme. (optional)
-     * @param tbm Google search type. Use output&#x3D;html for verticals; dedicated APIs provide parsed vertical results. (optional)
-     * @param udm Google result filter: web or 14 for web, 18 for forums. Other verticals require output&#x3D;html. (optional)
+     * @param tbm Not supported on Light: any value answers 422. Light returns web results only; use &#x60;GET /v1/google/search&#x60; or a dedicated API for other search types. (optional)
+     * @param udm Only 14 or web (web results) is accepted; any other value answers 422. (optional)
      * @param noCache Ignored: responses are never cached. (optional, default to false)
      * @param asDt Site restriction mode: i includes, e excludes as_sitesearch. (optional)
      * @param asEpq Exact phrase. (optional)
@@ -3619,15 +3619,15 @@ public class GoogleApi {
      * @param asQdr Time range, such as d, w, m or y1. (optional)
      * @param asRq Related URL; availability depends on Google. (optional)
      * @param asSitesearch Restrict results to a site. (optional)
-     * @param device Device target. (optional)
-     * @param userAgent Custom User-Agent. (optional)
+     * @param device Accepted and echoed in &#x60;search_metadata.requested_device&#x60;. Does not change Light results. (optional)
+     * @param userAgent Accepted; &#x60;search_metadata.custom_user_agent&#x60; says whether it was sent. Does not change Light results. (optional)
      * @param cr Country restrict. (optional)
-     * @param ludocid Place CID. (optional)
-     * @param lsig Map view ID. (optional)
-     * @param kgmid Knowledge Graph entity ID. (optional)
+     * @param ludocid Place CID. Not supported on Light: answers 422. (optional)
+     * @param lsig Map view ID. Not supported on Light: answers 422. (optional)
+     * @param kgmid Knowledge Graph entity ID. Not supported on Light: answers 422. (optional)
      * @param si Cached Google parameters. (optional)
-     * @param ibp Layout control. (optional)
-     * @param uds Google filter string. (optional)
+     * @param ibp Layout control. Not supported on Light: answers 422. (optional)
+     * @param uds Google filter string. Not supported on Light: answers 422. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -3654,7 +3654,7 @@ public class GoogleApi {
 
     /**
      * Google Light web search (asynchronously)
-     * Organic results and related searches only. Costs 10 credits per successful uncached request, compared with 20 credits for regular Google Search. Light always skips rich SERP blocks; mode and ai_overview cannot enable them.
+     * Google web results only: organic results, each with the result&#39;s own URL.  Costs 10 credits per successful request, compared with 20 credits for Google Search. Failed requests are not billed. A typical response takes about 1 second.  The JSON has &#x60;search_parameters&#x60;, &#x60;search_metadata&#x60;, &#x60;search_information&#x60; (&#x60;query_displayed&#x60;, &#x60;url&#x60;), &#x60;organic_results&#x60; and &#x60;pagination&#x60; (&#x60;current&#x60;). Each organic result has &#x60;position&#x60;, &#x60;title&#x60;, &#x60;link&#x60;, &#x60;displayed_link&#x60;, &#x60;snippet&#x60;, &#x60;rank&#x60; and &#x60;page_rank&#x60;. Fields without a value are left out, never null, so a result can lack &#x60;displayed_link&#x60; or &#x60;snippet&#x60;. &#x60;organic_results&#x60; is &#x60;[]&#x60; when Google has no results for the query.  &#x60;link&#x60; is always the result&#39;s own URL. Light results have no &#x60;link_token&#x60;, so they never need &#x60;POST /v1/google/resolve&#x60;.  &#x60;num&#x60; (1-100), &#x60;start&#x60;, &#x60;site:&#x60; and &#x60;inurl:&#x60;, location (&#x60;location&#x60;, &#x60;uule&#x60;, or &#x60;lat&#x60;/&#x60;lon&#x60;/&#x60;radius&#x60;), &#x60;gl&#x60;, &#x60;hl&#x60;, &#x60;safe&#x60;, &#x60;tbs&#x60;, &#x60;lr&#x60;, &#x60;cr&#x60;, &#x60;nfpr&#x60;, &#x60;filter&#x60; and the &#x60;as_*&#x60; parameters all apply. &#x60;device&#x60; and &#x60;user_agent&#x60; are echoed in &#x60;search_metadata&#x60; but do not change the results. &#x60;output&#x3D;html&#x60; returns Google&#39;s results page HTML instead of JSON.  Light has no ads, Knowledge Graph, AI Overview, People Also Ask, local results, news, videos or related searches: use &#x60;GET /v1/google/search&#x60; for those. &#x60;tbm&#x60;, &#x60;udm&#x60; other than &#x60;14&#x60; or &#x60;web&#x60;, &#x60;ludocid&#x60;, &#x60;lsig&#x60;, &#x60;kgmid&#x60;, &#x60;ibp&#x60; and &#x60;uds&#x60; answer 422. A 503 with &#x60;Retry-After: 1&#x60; means the results could not be fetched this time. It is not billed, so retry.
      * @param q Search query (supports Google operators) (required)
      * @param gl Country code (optional, default to us)
      * @param hl Language code (optional, default to en)
@@ -3668,7 +3668,7 @@ public class GoogleApi {
      * @param safe Safe search: off or active (optional, default to off)
      * @param filter  (optional)
      * @param nfpr Disable auto-correction (optional, default to 0)
-     * @param requireResolvedLinks Require direct organic result URLs: Google redirect links are resolved before the response is sent. JSON only. Returns HTTP 503 (not billed) when the links cannot all be resolved in time; retry, or leave it off and resolve them later with &#x60;POST /v1/google/resolve&#x60;. (optional, default to false)
+     * @param requireResolvedLinks Accepted for compatibility with &#x60;GET /v1/google/search&#x60;. It changes nothing here: Light links are always the result&#39;s own URL. (optional, default to false)
      * @param output  (optional, default to json)
      * @param oq Original query sent to Google. Defaults to q; an empty string omits it. (optional)
      * @param sourceid Google source identifier. Defaults to chrome; an empty string omits it. (optional)
@@ -3678,8 +3678,8 @@ public class GoogleApi {
      * @param lon Longitude; supply together with lat. (optional)
      * @param radius Location accuracy in meters; requires lat/lon or a named city with a known center. (optional)
      * @param colorScheme Google color scheme. (optional)
-     * @param tbm Google search type. Use output&#x3D;html for verticals; dedicated APIs provide parsed vertical results. (optional)
-     * @param udm Google result filter: web or 14 for web, 18 for forums. Other verticals require output&#x3D;html. (optional)
+     * @param tbm Not supported on Light: any value answers 422. Light returns web results only; use &#x60;GET /v1/google/search&#x60; or a dedicated API for other search types. (optional)
+     * @param udm Only 14 or web (web results) is accepted; any other value answers 422. (optional)
      * @param noCache Ignored: responses are never cached. (optional, default to false)
      * @param asDt Site restriction mode: i includes, e excludes as_sitesearch. (optional)
      * @param asEpq Exact phrase. (optional)
@@ -3692,15 +3692,15 @@ public class GoogleApi {
      * @param asQdr Time range, such as d, w, m or y1. (optional)
      * @param asRq Related URL; availability depends on Google. (optional)
      * @param asSitesearch Restrict results to a site. (optional)
-     * @param device Device target. (optional)
-     * @param userAgent Custom User-Agent. (optional)
+     * @param device Accepted and echoed in &#x60;search_metadata.requested_device&#x60;. Does not change Light results. (optional)
+     * @param userAgent Accepted; &#x60;search_metadata.custom_user_agent&#x60; says whether it was sent. Does not change Light results. (optional)
      * @param cr Country restrict. (optional)
-     * @param ludocid Place CID. (optional)
-     * @param lsig Map view ID. (optional)
-     * @param kgmid Knowledge Graph entity ID. (optional)
+     * @param ludocid Place CID. Not supported on Light: answers 422. (optional)
+     * @param lsig Map view ID. Not supported on Light: answers 422. (optional)
+     * @param kgmid Knowledge Graph entity ID. Not supported on Light: answers 422. (optional)
      * @param si Cached Google parameters. (optional)
-     * @param ibp Layout control. (optional)
-     * @param uds Google filter string. (optional)
+     * @param ibp Layout control. Not supported on Light: answers 422. (optional)
+     * @param uds Google filter string. Not supported on Light: answers 422. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -4998,7 +4998,7 @@ public class GoogleApi {
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
-     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -5151,7 +5151,7 @@ public class GoogleApi {
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
-     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -5184,7 +5184,7 @@ public class GoogleApi {
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
-     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -5218,7 +5218,7 @@ public class GoogleApi {
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
-     * @param currency Accepted; rates are returned as Google shows them (no conversion) (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
@@ -6857,7 +6857,7 @@ public class GoogleApi {
 
     /**
      * Resolve
-     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; and &#x60;GET /v1/google/light/search&#x60; give every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
+     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; gives every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call. &#x60;GET /v1/google/light/search&#x60; results always carry their own URL and never need this endpoint.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
      * @param googleResolveRequest  (required)
      * @return GoogleResolveResponse
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -6877,7 +6877,7 @@ public class GoogleApi {
 
     /**
      * Resolve
-     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; and &#x60;GET /v1/google/light/search&#x60; give every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
+     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; gives every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call. &#x60;GET /v1/google/light/search&#x60; results always carry their own URL and never need this endpoint.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
      * @param googleResolveRequest  (required)
      * @return ApiResponse&lt;GoogleResolveResponse&gt;
      * @throws ApiException If fail to call the API, e.g. server error or cannot deserialize the response body
@@ -6898,7 +6898,7 @@ public class GoogleApi {
 
     /**
      * Resolve (asynchronously)
-     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; and &#x60;GET /v1/google/light/search&#x60; give every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
+     * Get the URLs of search results whose &#x60;link&#x60; is still a Google redirect. Costs 0 credits.  Google hides a result&#39;s URL behind a redirect (&#x60;https://www.google.com/goto?url&#x3D;...&#x60;) and paces how fast a result page&#39;s links can be followed. &#x60;GET /v1/google/search&#x60; gives every organic result whose &#x60;link&#x60; is still such a redirect a &#x60;link_token&#x60; and &#x60;retry_after_seconds&#x60; (0 means it can be resolved right away). Both are null on a result whose &#x60;link&#x60; is already the real URL. Send the results that have a &#x60;link_token&#x60; here, 1 to 25 per call. &#x60;GET /v1/google/light/search&#x60; results always carry their own URL and never need this endpoint.  Each row comes back in the order sent, in one of three states:  - Resolved: &#x60;link&#x60; is the result&#39;s own URL and there is no &#x60;link_token&#x60;. - Not ready: &#x60;link_token&#x60; is the token to send next time (it can differ from the one   sent) and &#x60;retry_after_seconds&#x60; is how long to wait, at least 1. - Failed: &#x60;link_token&#x60; and &#x60;error&#x60;. Do not send this token again.  The top-level &#x60;retry_after_seconds&#x60; is the smallest wait among the rows that are not ready, or null. Wait that long, then send the rows that are not ready again. A token sent early is not an error: its row comes back not ready with the wait that is left.  Typical timing: calling again after each &#x60;retry_after_seconds&#x60;, all ten links of a result page are known 45 to 70 seconds after the search. Once the result page is about 160 seconds old, one call returns every remaining link.  An invalid body answers 422. The async request forms do not apply to this endpoint.
      * @param googleResolveRequest  (required)
      * @param _callback The callback to be executed when the API call finishes
      * @return The request call
@@ -7504,6 +7504,7 @@ public class GoogleApi {
      * @param gl  (optional, default to us)
      * @param hl  (optional, default to en)
      * @param start  (optional, default to 0)
+     * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7523,7 +7524,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchGoogleMapsPlacesCall(String q, String ll, String gl, String hl, Integer start, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleSearchGoogleMapsPlacesCall(String q, String ll, String gl, String hl, Integer start, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -7566,6 +7567,10 @@ public class GoogleApi {
 
         if (start != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("start", start));
+        }
+
+        if (page != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("page", page));
         }
 
         if (async != null) {
@@ -7619,13 +7624,13 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleSearchGoogleMapsPlacesValidateBeforeCall(String q, String ll, String gl, String hl, Integer start, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleSearchGoogleMapsPlacesValidateBeforeCall(String q, String ll, String gl, String hl, Integer start, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'q' is set
         if (q == null) {
             throw new ApiException("Missing the required parameter 'q' when calling googleSearchGoogleMapsPlaces(Async)");
         }
 
-        return googleSearchGoogleMapsPlacesCall(q, ll, gl, hl, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleSearchGoogleMapsPlacesCall(q, ll, gl, hl, start, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
@@ -7637,6 +7642,7 @@ public class GoogleApi {
      * @param gl  (optional, default to us)
      * @param hl  (optional, default to en)
      * @param start  (optional, default to 0)
+     * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7655,8 +7661,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleSearchGoogleMapsPlaces(String q, String ll, String gl, String hl, Integer start, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleSearchGoogleMapsPlacesWithHttpInfo(q, ll, gl, hl, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleSearchGoogleMapsPlaces(String q, String ll, String gl, String hl, Integer start, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleSearchGoogleMapsPlacesWithHttpInfo(q, ll, gl, hl, start, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
@@ -7668,6 +7674,7 @@ public class GoogleApi {
      * @param gl  (optional, default to us)
      * @param hl  (optional, default to en)
      * @param start  (optional, default to 0)
+     * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7686,8 +7693,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleSearchGoogleMapsPlacesWithHttpInfo(String q, String ll, String gl, String hl, Integer start, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleSearchGoogleMapsPlacesValidateBeforeCall(q, ll, gl, hl, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleSearchGoogleMapsPlacesWithHttpInfo(String q, String ll, String gl, String hl, Integer start, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleSearchGoogleMapsPlacesValidateBeforeCall(q, ll, gl, hl, start, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
@@ -7700,6 +7707,7 @@ public class GoogleApi {
      * @param gl  (optional, default to us)
      * @param hl  (optional, default to en)
      * @param start  (optional, default to 0)
+     * @param page 1-based page of 20 places (page 2 is start&#x3D;20); wins over start. pagination.next is the next page&#39;s number, null on the last page. (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -7719,9 +7727,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchGoogleMapsPlacesAsync(String q, String ll, String gl, String hl, Integer start, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleSearchGoogleMapsPlacesAsync(String q, String ll, String gl, String hl, Integer start, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleSearchGoogleMapsPlacesValidateBeforeCall(q, ll, gl, hl, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleSearchGoogleMapsPlacesValidateBeforeCall(q, ll, gl, hl, start, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
@@ -8436,9 +8444,13 @@ public class GoogleApi {
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
      * @param children  (optional, default to 0)
-     * @param currency  (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
+     * @param sortBy Order of the results, as Google Hotels&#39; Sort by menu: relevance (default), lowest price, highest rating, most reviewed (optional)
+     * @param minPrice Lowest nightly rate to keep, in whole units of &#x60;currency&#x60; (optional)
+     * @param maxPrice Highest nightly rate to keep, in whole units of &#x60;currency&#x60;; not below min_price (optional)
+     * @param hotelClass Star classes to keep, 2 to 5: one (&#x60;4&#x60;) or a comma-separated list (&#x60;4,5&#x60;) (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8458,7 +8470,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchHotelsCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleSearchHotelsCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String sortBy, Integer minPrice, Integer maxPrice, String hotelClass, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8515,6 +8527,22 @@ public class GoogleApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("hl", hl));
         }
 
+        if (sortBy != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("sort_by", sortBy));
+        }
+
+        if (minPrice != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("min_price", minPrice));
+        }
+
+        if (maxPrice != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("max_price", maxPrice));
+        }
+
+        if (hotelClass != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("hotel_class", hotelClass));
+        }
+
         if (async != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("async", async));
         }
@@ -8566,7 +8594,7 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleSearchHotelsValidateBeforeCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleSearchHotelsValidateBeforeCall(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String sortBy, Integer minPrice, Integer maxPrice, String hotelClass, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'q' is set
         if (q == null) {
             throw new ApiException("Missing the required parameter 'q' when calling googleSearchHotels(Async)");
@@ -8582,21 +8610,25 @@ public class GoogleApi {
             throw new ApiException("Missing the required parameter 'checkOut' when calling googleSearchHotels(Async)");
         }
 
-        return googleSearchHotelsCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleSearchHotelsCall(q, checkIn, checkOut, adults, children, currency, gl, hl, sortBy, minPrice, maxPrice, hotelClass, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
     /**
      * Search hotels
-     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. &#x60;sort_by&#x60;, &#x60;min_price&#x60;/&#x60;max_price&#x60; and &#x60;hotel_class&#x60; filter and order the list the way Google Hotels&#39; own filters do; rates come in &#x60;currency&#x60;. A value Google cannot apply is a 422.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
      * @param children  (optional, default to 0)
-     * @param currency  (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
+     * @param sortBy Order of the results, as Google Hotels&#39; Sort by menu: relevance (default), lowest price, highest rating, most reviewed (optional)
+     * @param minPrice Lowest nightly rate to keep, in whole units of &#x60;currency&#x60; (optional)
+     * @param maxPrice Highest nightly rate to keep, in whole units of &#x60;currency&#x60;; not below min_price (optional)
+     * @param hotelClass Star classes to keep, 2 to 5: one (&#x60;4&#x60;) or a comma-separated list (&#x60;4,5&#x60;) (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8615,22 +8647,26 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleSearchHotels(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleSearchHotelsWithHttpInfo(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleSearchHotels(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String sortBy, Integer minPrice, Integer maxPrice, String hotelClass, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleSearchHotelsWithHttpInfo(q, checkIn, checkOut, adults, children, currency, gl, hl, sortBy, minPrice, maxPrice, hotelClass, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
     /**
      * Search hotels
-     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. &#x60;sort_by&#x60;, &#x60;min_price&#x60;/&#x60;max_price&#x60; and &#x60;hotel_class&#x60; filter and order the list the way Google Hotels&#39; own filters do; rates come in &#x60;currency&#x60;. A value Google cannot apply is a 422.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
      * @param children  (optional, default to 0)
-     * @param currency  (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
+     * @param sortBy Order of the results, as Google Hotels&#39; Sort by menu: relevance (default), lowest price, highest rating, most reviewed (optional)
+     * @param minPrice Lowest nightly rate to keep, in whole units of &#x60;currency&#x60; (optional)
+     * @param maxPrice Highest nightly rate to keep, in whole units of &#x60;currency&#x60;; not below min_price (optional)
+     * @param hotelClass Star classes to keep, 2 to 5: one (&#x60;4&#x60;) or a comma-separated list (&#x60;4,5&#x60;) (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8649,23 +8685,27 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleSearchHotelsWithHttpInfo(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleSearchHotelsWithHttpInfo(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String sortBy, Integer minPrice, Integer maxPrice, String hotelClass, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, sortBy, minPrice, maxPrice, hotelClass, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
 
     /**
      * Search hotels (asynchronously)
-     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. Price and star-class filters are not applied.
+     * Hotels for a place or hotel name and dates, with &#x60;suggested_stay&#x60; when Google suggests other dates. &#x60;sort_by&#x60;, &#x60;min_price&#x60;/&#x60;max_price&#x60; and &#x60;hotel_class&#x60; filter and order the list the way Google Hotels&#39; own filters do; rates come in &#x60;currency&#x60;. A value Google cannot apply is a 422.
      * @param q Location or hotel name (required)
      * @param checkIn YYYY-MM-DD (required)
      * @param checkOut YYYY-MM-DD (required)
      * @param adults  (optional, default to 2)
      * @param children  (optional, default to 0)
-     * @param currency  (optional, default to USD)
+     * @param currency ISO 4217 code the rates are given in, any currency Google Hotels offers (USD, EUR, GBP, JPY, ...); another code is a 422 (optional, default to USD)
      * @param gl  (optional, default to us)
      * @param hl Language code (optional, default to en)
+     * @param sortBy Order of the results, as Google Hotels&#39; Sort by menu: relevance (default), lowest price, highest rating, most reviewed (optional)
+     * @param minPrice Lowest nightly rate to keep, in whole units of &#x60;currency&#x60; (optional)
+     * @param maxPrice Highest nightly rate to keep, in whole units of &#x60;currency&#x60;; not below min_price (optional)
+     * @param hotelClass Star classes to keep, 2 to 5: one (&#x60;4&#x60;) or a comma-separated list (&#x60;4,5&#x60;) (optional)
      * @param prefer &#x60;respond-async[, wait&#x3D;N]&#x60; (RFC 7240): run the call async. If it has not finished after &#x60;wait&#x60; seconds (0-120, default 25) the answer is &#x60;202&#x60; with a &#x60;request_id&#x60;; poll &#x60;GET /v1/requests/{request_id}&#x60;. Its &#x60;wait&#x3D;&#x60; wins over &#x60;async_wait&#x60;; without one, &#x60;async_wait&#x60; sets the wait. (optional)
      * @param xCallbackURL An &#x60;https&#x60; URL that receives the signed &#x60;request.completed&#x60; webhook when the call finishes. Implies async: on its own (no &#x60;Prefer&#x60;, &#x60;async&#x60; or &#x60;async_wait&#x60;) the answer is an immediate &#x60;202&#x60;; with &#x60;Prefer: respond-async&#x60; or &#x60;async&#x3D;true&#x60; the call still waits 25 s unless a wait is given. Wins over &#x60;callback_url&#x60;. (optional)
      * @param idempotencyKey 1-200 visible ASCII characters, per account, kept as long as the result (about 15 minutes). The same key on the same call returns that call&#39;s current state (&#x60;Idempotent-Replayed: true&#x60;) without running or billing it again; on a different call it is &#x60;409 idempotency_key_reused&#x60;. Applies to async calls only; on a synchronous call it is ignored. Wins over &#x60;idempotency_key&#x60;. (optional)
@@ -8685,9 +8725,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchHotelsAsync(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleSearchHotelsAsync(String q, String checkIn, String checkOut, Integer adults, Integer children, String currency, String gl, String hl, String sortBy, Integer minPrice, Integer maxPrice, String hotelClass, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleSearchHotelsValidateBeforeCall(q, checkIn, checkOut, adults, children, currency, gl, hl, sortBy, minPrice, maxPrice, hotelClass, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
