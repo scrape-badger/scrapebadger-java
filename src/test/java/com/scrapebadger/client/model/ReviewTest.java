@@ -13,7 +13,16 @@
 
 package com.scrapebadger.client.model;
 
-import java.util.Map;
+import com.google.gson.TypeAdapter;
+import com.google.gson.annotations.JsonAdapter;
+import com.google.gson.annotations.SerializedName;
+import com.google.gson.stream.JsonReader;
+import com.google.gson.stream.JsonWriter;
+import com.scrapebadger.client.model.Consumer;
+import com.scrapebadger.client.model.Reply;
+import java.io.IOException;
+import java.util.Arrays;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -29,6 +38,134 @@ public class ReviewTest {
     @Test
     public void testReview() {
         // TODO: test Review
+    }
+
+    /**
+     * Test the property 'id'
+     */
+    @Test
+    public void idTest() {
+        // TODO: test id
+    }
+
+    /**
+     * Test the property 'url'
+     */
+    @Test
+    public void urlTest() {
+        // TODO: test url
+    }
+
+    /**
+     * Test the property 'title'
+     */
+    @Test
+    public void titleTest() {
+        // TODO: test title
+    }
+
+    /**
+     * Test the property 'text'
+     */
+    @Test
+    public void textTest() {
+        // TODO: test text
+    }
+
+    /**
+     * Test the property 'rating'
+     */
+    @Test
+    public void ratingTest() {
+        // TODO: test rating
+    }
+
+    /**
+     * Test the property 'language'
+     */
+    @Test
+    public void languageTest() {
+        // TODO: test language
+    }
+
+    /**
+     * Test the property 'publishedAt'
+     */
+    @Test
+    public void publishedAtTest() {
+        // TODO: test publishedAt
+    }
+
+    /**
+     * Test the property 'experiencedAt'
+     */
+    @Test
+    public void experiencedAtTest() {
+        // TODO: test experiencedAt
+    }
+
+    /**
+     * Test the property 'updatedAt'
+     */
+    @Test
+    public void updatedAtTest() {
+        // TODO: test updatedAt
+    }
+
+    /**
+     * Test the property 'likes'
+     */
+    @Test
+    public void likesTest() {
+        // TODO: test likes
+    }
+
+    /**
+     * Test the property 'source'
+     */
+    @Test
+    public void sourceTest() {
+        // TODO: test source
+    }
+
+    /**
+     * Test the property 'isVerified'
+     */
+    @Test
+    public void isVerifiedTest() {
+        // TODO: test isVerified
+    }
+
+    /**
+     * Test the property 'verificationLevel'
+     */
+    @Test
+    public void verificationLevelTest() {
+        // TODO: test verificationLevel
+    }
+
+    /**
+     * Test the property 'verificationSource'
+     */
+    @Test
+    public void verificationSourceTest() {
+        // TODO: test verificationSource
+    }
+
+    /**
+     * Test the property 'consumer'
+     */
+    @Test
+    public void consumerTest() {
+        // TODO: test consumer
+    }
+
+    /**
+     * Test the property 'reply'
+     */
+    @Test
+    public void replyTest() {
+        // TODO: test reply
     }
 
 }

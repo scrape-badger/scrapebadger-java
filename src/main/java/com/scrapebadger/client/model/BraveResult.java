@@ -31,8 +31,8 @@ import com.scrapebadger.client.model.DisplayUrl;
 import com.scrapebadger.client.model.FamilyFriendly;
 import com.scrapebadger.client.model.Faq;
 import com.scrapebadger.client.model.IsLive;
-import com.scrapebadger.client.model.Language;
-import com.scrapebadger.client.model.Location;
+import com.scrapebadger.client.model.Language1;
+import com.scrapebadger.client.model.Location1;
 import com.scrapebadger.client.model.MetaUrl;
 import com.scrapebadger.client.model.Organization;
 import com.scrapebadger.client.model.PageAge;
@@ -48,7 +48,7 @@ import com.scrapebadger.client.model.PublishedUtc;
 import com.scrapebadger.client.model.Qa;
 import com.scrapebadger.client.model.Rating;
 import com.scrapebadger.client.model.Recipe;
-import com.scrapebadger.client.model.Review;
+import com.scrapebadger.client.model.Review1;
 import com.scrapebadger.client.model.SiteName;
 import com.scrapebadger.client.model.Snippet;
 import com.scrapebadger.client.model.Software;
@@ -130,7 +130,7 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_LANGUAGE = "language";
   @SerializedName(SERIALIZED_NAME_LANGUAGE)
   @javax.annotation.Nullable
-  private Language language;
+  private Language1 language;
 
   public static final String SERIALIZED_NAME_TYPE = "type";
   @SerializedName(SERIALIZED_NAME_TYPE)
@@ -220,7 +220,7 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
   @javax.annotation.Nullable
-  private Location location;
+  private Location1 location;
 
   public static final String SERIALIZED_NAME_PRODUCT = "product";
   @SerializedName(SERIALIZED_NAME_PRODUCT)
@@ -245,7 +245,7 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_REVIEW = "review";
   @SerializedName(SERIALIZED_NAME_REVIEW)
   @javax.annotation.Nullable
-  private Review review;
+  private Review1 review;
 
   public static final String SERIALIZED_NAME_SOFTWARE = "software";
   @SerializedName(SERIALIZED_NAME_SOFTWARE)
@@ -438,7 +438,7 @@ public class BraveResult {
   }
 
 
-  public BraveResult language(@javax.annotation.Nullable Language language) {
+  public BraveResult language(@javax.annotation.Nullable Language1 language) {
     this.language = language;
     return this;
   }
@@ -448,11 +448,11 @@ public class BraveResult {
    * @return language
    */
   @javax.annotation.Nullable
-  public Language getLanguage() {
+  public Language1 getLanguage() {
     return language;
   }
 
-  public void setLanguage(@javax.annotation.Nullable Language language) {
+  public void setLanguage(@javax.annotation.Nullable Language1 language) {
     this.language = language;
   }
 
@@ -788,7 +788,7 @@ public class BraveResult {
   }
 
 
-  public BraveResult location(@javax.annotation.Nullable Location location) {
+  public BraveResult location(@javax.annotation.Nullable Location1 location) {
     this.location = location;
     return this;
   }
@@ -798,11 +798,11 @@ public class BraveResult {
    * @return location
    */
   @javax.annotation.Nullable
-  public Location getLocation() {
+  public Location1 getLocation() {
     return location;
   }
 
-  public void setLocation(@javax.annotation.Nullable Location location) {
+  public void setLocation(@javax.annotation.Nullable Location1 location) {
     this.location = location;
   }
 
@@ -883,7 +883,7 @@ public class BraveResult {
   }
 
 
-  public BraveResult review(@javax.annotation.Nullable Review review) {
+  public BraveResult review(@javax.annotation.Nullable Review1 review) {
     this.review = review;
     return this;
   }
@@ -893,11 +893,11 @@ public class BraveResult {
    * @return review
    */
   @javax.annotation.Nullable
-  public Review getReview() {
+  public Review1 getReview() {
     return review;
   }
 
-  public void setReview(@javax.annotation.Nullable Review review) {
+  public void setReview(@javax.annotation.Nullable Review1 review) {
     this.review = review;
   }
 
@@ -1389,7 +1389,7 @@ public class BraveResult {
       }
       // validate the optional field `language`
       if (jsonObj.get("language") != null && !jsonObj.get("language").isJsonNull()) {
-        Language.validateJsonElement(jsonObj.get("language"));
+        Language1.validateJsonElement(jsonObj.get("language"));
       }
       // validate the optional field `type`
       if (jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) {
@@ -1461,7 +1461,7 @@ public class BraveResult {
       }
       // validate the optional field `location`
       if (jsonObj.get("location") != null && !jsonObj.get("location").isJsonNull()) {
-        Location.validateJsonElement(jsonObj.get("location"));
+        Location1.validateJsonElement(jsonObj.get("location"));
       }
       // validate the optional field `product`
       if (jsonObj.get("product") != null && !jsonObj.get("product").isJsonNull()) {
@@ -1481,7 +1481,7 @@ public class BraveResult {
       }
       // validate the optional field `review`
       if (jsonObj.get("review") != null && !jsonObj.get("review").isJsonNull()) {
-        Review.validateJsonElement(jsonObj.get("review"));
+        Review1.validateJsonElement(jsonObj.get("review"));
       }
       // validate the optional field `software`
       if (jsonObj.get("software") != null && !jsonObj.get("software").isJsonNull()) {

@@ -14,254 +14,739 @@
 package com.scrapebadger.client.model;
 
 import java.util.Objects;
-import java.util.Map;
-
-
-
-import java.io.IOException;
-import java.lang.reflect.Type;
-import java.util.logging.Level;
-import java.util.logging.Logger;
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.HashSet;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
-import com.google.gson.Gson;
-import com.google.gson.GsonBuilder;
-import com.google.gson.JsonParseException;
 import com.google.gson.TypeAdapter;
-import com.google.gson.TypeAdapterFactory;
-import com.google.gson.reflect.TypeToken;
-import com.google.gson.JsonPrimitive;
 import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import com.scrapebadger.client.model.Consumer;
+import com.scrapebadger.client.model.Reply;
+import java.io.IOException;
+import java.util.Arrays;
+import org.openapitools.jackson.nullable.JsonNullable;
+
+import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
+import com.google.gson.JsonArray;
 import com.google.gson.JsonDeserializationContext;
 import com.google.gson.JsonDeserializer;
-import com.google.gson.JsonSerializationContext;
-import com.google.gson.JsonSerializer;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
-import com.google.gson.JsonArray;
 import com.google.gson.JsonParseException;
+import com.google.gson.TypeAdapterFactory;
+import com.google.gson.reflect.TypeToken;
+import com.google.gson.TypeAdapter;
+import com.google.gson.stream.JsonReader;
+import com.google.gson.stream.JsonWriter;
+import java.io.IOException;
+
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
 import com.scrapebadger.client.JSON;
 
+/**
+ * Review
+ */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.10.0")
-public class Review extends AbstractOpenApiSchema {
-    private static final Logger log = Logger.getLogger(Review.class.getName());
+public class Review {
+  public static final String SERIALIZED_NAME_ID = "id";
+  @SerializedName(SERIALIZED_NAME_ID)
+  @javax.annotation.Nonnull
+  private String id;
 
-    public static class CustomTypeAdapterFactory implements TypeAdapterFactory {
-        @SuppressWarnings("unchecked")
-        @Override
-        public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> type) {
-            if (!Review.class.isAssignableFrom(type.getRawType())) {
-                return null; // this class only serializes 'Review' and its subtypes
-            }
-            final TypeAdapter<JsonElement> elementAdapter = gson.getAdapter(JsonElement.class);
-            final TypeAdapter<Map<String, Object>> adapterMap<String, Object> = gson.getDelegateAdapter(this, TypeToken.get(Map<String, Object>.class));
-            final TypeAdapter<Object> adapterObject = gson.getDelegateAdapter(this, TypeToken.get(Object.class));
+  public static final String SERIALIZED_NAME_URL = "url";
+  @SerializedName(SERIALIZED_NAME_URL)
+  @javax.annotation.Nonnull
+  private String url;
 
-            return (TypeAdapter<T>) new TypeAdapter<Review>() {
-                @Override
-                public void write(JsonWriter out, Review value) throws IOException {
-                    if (value == null || value.getActualInstance() == null) {
-                        elementAdapter.write(out, null);
-                        return;
-                    }
+  public static final String SERIALIZED_NAME_TITLE = "title";
+  @SerializedName(SERIALIZED_NAME_TITLE)
+  @javax.annotation.Nullable
+  private String title;
 
-                    // check if the actual instance is of the type `Map<String, Object>`
-                    if (value.getActualInstance() instanceof Map<String, Object>) {
-                        JsonPrimitive primitive = adapterMapStringObject.toJsonTree((Map<String, Object>)value.getActualInstance()).getAsJsonPrimitive();
-                        elementAdapter.write(out, primitive);
-                        return;
-                    }
-                    // check if the actual instance is of the type `Object`
-                    if (value.getActualInstance() instanceof Object) {
-                        JsonPrimitive primitive = adapterObject.toJsonTree((Object)value.getActualInstance()).getAsJsonPrimitive();
-                        elementAdapter.write(out, primitive);
-                        return;
-                    }
-                    throw new IOException("Failed to serialize as the type doesn't match anyOf schemas: Map<String, Object>, Object");
-                }
+  public static final String SERIALIZED_NAME_TEXT = "text";
+  @SerializedName(SERIALIZED_NAME_TEXT)
+  @javax.annotation.Nonnull
+  private String text;
 
-                @Override
-                public Review read(JsonReader in) throws IOException {
-                    Object deserialized = null;
-                    JsonElement jsonElement = elementAdapter.read(in);
+  public static final String SERIALIZED_NAME_RATING = "rating";
+  @SerializedName(SERIALIZED_NAME_RATING)
+  @javax.annotation.Nonnull
+  private Integer rating;
 
-                    ArrayList<String> errorMessages = new ArrayList<>();
-                    TypeAdapter actualAdapter = elementAdapter;
+  public static final String SERIALIZED_NAME_LANGUAGE = "language";
+  @SerializedName(SERIALIZED_NAME_LANGUAGE)
+  @javax.annotation.Nullable
+  private String language;
 
-                    // deserialize Map<String, Object>
-                    try {
-                        // validate the JSON object to see if any exception is thrown
-                        if (!jsonElement.getAsJsonPrimitive().isNumber()) {
-                            throw new IllegalArgumentException(String.format("Expected json element to be of type Number in the JSON string but got `%s`", jsonElement.toString()));
-                        }
-                        actualAdapter = adapterMapStringObject;
-                        Review ret = new Review();
-                        ret.setActualInstance(actualAdapter.fromJsonTree(jsonElement));
-                        return ret;
-                    } catch (Exception e) {
-                        // deserialization failed, continue
-                        errorMessages.add(String.format("Deserialization for Map<String, Object> failed with `%s`.", e.getMessage()));
-                        log.log(Level.FINER, "Input data does not match schema 'Map<String, Object>'", e);
-                    }
-                    // deserialize Object
-                    try {
-                        // validate the JSON object to see if any exception is thrown
-                        if (!jsonElement.getAsJsonPrimitive().isNumber()) {
-                            throw new IllegalArgumentException(String.format("Expected json element to be of type Number in the JSON string but got `%s`", jsonElement.toString()));
-                        }
-                        actualAdapter = adapterObject;
-                        Review ret = new Review();
-                        ret.setActualInstance(actualAdapter.fromJsonTree(jsonElement));
-                        return ret;
-                    } catch (Exception e) {
-                        // deserialization failed, continue
-                        errorMessages.add(String.format("Deserialization for Object failed with `%s`.", e.getMessage()));
-                        log.log(Level.FINER, "Input data does not match schema 'Object'", e);
-                    }
+  public static final String SERIALIZED_NAME_PUBLISHED_AT = "published_at";
+  @SerializedName(SERIALIZED_NAME_PUBLISHED_AT)
+  @javax.annotation.Nullable
+  private String publishedAt;
 
-                    throw new IOException(String.format("Failed deserialization for Review: no class matches result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
-                }
-            }.nullSafe();
+  public static final String SERIALIZED_NAME_EXPERIENCED_AT = "experienced_at";
+  @SerializedName(SERIALIZED_NAME_EXPERIENCED_AT)
+  @javax.annotation.Nullable
+  private String experiencedAt;
+
+  public static final String SERIALIZED_NAME_UPDATED_AT = "updated_at";
+  @SerializedName(SERIALIZED_NAME_UPDATED_AT)
+  @javax.annotation.Nullable
+  private String updatedAt;
+
+  public static final String SERIALIZED_NAME_LIKES = "likes";
+  @SerializedName(SERIALIZED_NAME_LIKES)
+  @javax.annotation.Nonnull
+  private Integer likes;
+
+  public static final String SERIALIZED_NAME_SOURCE = "source";
+  @SerializedName(SERIALIZED_NAME_SOURCE)
+  @javax.annotation.Nullable
+  private String source;
+
+  public static final String SERIALIZED_NAME_IS_VERIFIED = "is_verified";
+  @SerializedName(SERIALIZED_NAME_IS_VERIFIED)
+  @javax.annotation.Nonnull
+  private Boolean isVerified;
+
+  public static final String SERIALIZED_NAME_VERIFICATION_LEVEL = "verification_level";
+  @SerializedName(SERIALIZED_NAME_VERIFICATION_LEVEL)
+  @javax.annotation.Nullable
+  private String verificationLevel;
+
+  public static final String SERIALIZED_NAME_VERIFICATION_SOURCE = "verification_source";
+  @SerializedName(SERIALIZED_NAME_VERIFICATION_SOURCE)
+  @javax.annotation.Nullable
+  private String verificationSource;
+
+  public static final String SERIALIZED_NAME_CONSUMER = "consumer";
+  @SerializedName(SERIALIZED_NAME_CONSUMER)
+  @javax.annotation.Nonnull
+  private Consumer consumer;
+
+  public static final String SERIALIZED_NAME_REPLY = "reply";
+  @SerializedName(SERIALIZED_NAME_REPLY)
+  @javax.annotation.Nullable
+  private Reply reply;
+
+  public Review() {
+  }
+
+  public Review id(@javax.annotation.Nonnull String id) {
+    this.id = id;
+    return this;
+  }
+
+  /**
+   * Get id
+   * @return id
+   */
+  @javax.annotation.Nonnull
+  public String getId() {
+    return id;
+  }
+
+  public void setId(@javax.annotation.Nonnull String id) {
+    this.id = id;
+  }
+
+
+  public Review url(@javax.annotation.Nonnull String url) {
+    this.url = url;
+    return this;
+  }
+
+  /**
+   * Get url
+   * @return url
+   */
+  @javax.annotation.Nonnull
+  public String getUrl() {
+    return url;
+  }
+
+  public void setUrl(@javax.annotation.Nonnull String url) {
+    this.url = url;
+  }
+
+
+  public Review title(@javax.annotation.Nullable String title) {
+    this.title = title;
+    return this;
+  }
+
+  /**
+   * Get title
+   * @return title
+   */
+  @javax.annotation.Nullable
+  public String getTitle() {
+    return title;
+  }
+
+  public void setTitle(@javax.annotation.Nullable String title) {
+    this.title = title;
+  }
+
+
+  public Review text(@javax.annotation.Nonnull String text) {
+    this.text = text;
+    return this;
+  }
+
+  /**
+   * Get text
+   * @return text
+   */
+  @javax.annotation.Nonnull
+  public String getText() {
+    return text;
+  }
+
+  public void setText(@javax.annotation.Nonnull String text) {
+    this.text = text;
+  }
+
+
+  public Review rating(@javax.annotation.Nonnull Integer rating) {
+    this.rating = rating;
+    return this;
+  }
+
+  /**
+   * Get rating
+   * minimum: 1
+   * maximum: 5
+   * @return rating
+   */
+  @javax.annotation.Nonnull
+  public Integer getRating() {
+    return rating;
+  }
+
+  public void setRating(@javax.annotation.Nonnull Integer rating) {
+    this.rating = rating;
+  }
+
+
+  public Review language(@javax.annotation.Nullable String language) {
+    this.language = language;
+    return this;
+  }
+
+  /**
+   * Get language
+   * @return language
+   */
+  @javax.annotation.Nullable
+  public String getLanguage() {
+    return language;
+  }
+
+  public void setLanguage(@javax.annotation.Nullable String language) {
+    this.language = language;
+  }
+
+
+  public Review publishedAt(@javax.annotation.Nullable String publishedAt) {
+    this.publishedAt = publishedAt;
+    return this;
+  }
+
+  /**
+   * Get publishedAt
+   * @return publishedAt
+   */
+  @javax.annotation.Nullable
+  public String getPublishedAt() {
+    return publishedAt;
+  }
+
+  public void setPublishedAt(@javax.annotation.Nullable String publishedAt) {
+    this.publishedAt = publishedAt;
+  }
+
+
+  public Review experiencedAt(@javax.annotation.Nullable String experiencedAt) {
+    this.experiencedAt = experiencedAt;
+    return this;
+  }
+
+  /**
+   * Get experiencedAt
+   * @return experiencedAt
+   */
+  @javax.annotation.Nullable
+  public String getExperiencedAt() {
+    return experiencedAt;
+  }
+
+  public void setExperiencedAt(@javax.annotation.Nullable String experiencedAt) {
+    this.experiencedAt = experiencedAt;
+  }
+
+
+  public Review updatedAt(@javax.annotation.Nullable String updatedAt) {
+    this.updatedAt = updatedAt;
+    return this;
+  }
+
+  /**
+   * Get updatedAt
+   * @return updatedAt
+   */
+  @javax.annotation.Nullable
+  public String getUpdatedAt() {
+    return updatedAt;
+  }
+
+  public void setUpdatedAt(@javax.annotation.Nullable String updatedAt) {
+    this.updatedAt = updatedAt;
+  }
+
+
+  public Review likes(@javax.annotation.Nonnull Integer likes) {
+    this.likes = likes;
+    return this;
+  }
+
+  /**
+   * Get likes
+   * @return likes
+   */
+  @javax.annotation.Nonnull
+  public Integer getLikes() {
+    return likes;
+  }
+
+  public void setLikes(@javax.annotation.Nonnull Integer likes) {
+    this.likes = likes;
+  }
+
+
+  public Review source(@javax.annotation.Nullable String source) {
+    this.source = source;
+    return this;
+  }
+
+  /**
+   * Get source
+   * @return source
+   */
+  @javax.annotation.Nullable
+  public String getSource() {
+    return source;
+  }
+
+  public void setSource(@javax.annotation.Nullable String source) {
+    this.source = source;
+  }
+
+
+  public Review isVerified(@javax.annotation.Nonnull Boolean isVerified) {
+    this.isVerified = isVerified;
+    return this;
+  }
+
+  /**
+   * Get isVerified
+   * @return isVerified
+   */
+  @javax.annotation.Nonnull
+  public Boolean getIsVerified() {
+    return isVerified;
+  }
+
+  public void setIsVerified(@javax.annotation.Nonnull Boolean isVerified) {
+    this.isVerified = isVerified;
+  }
+
+
+  public Review verificationLevel(@javax.annotation.Nullable String verificationLevel) {
+    this.verificationLevel = verificationLevel;
+    return this;
+  }
+
+  /**
+   * Get verificationLevel
+   * @return verificationLevel
+   */
+  @javax.annotation.Nullable
+  public String getVerificationLevel() {
+    return verificationLevel;
+  }
+
+  public void setVerificationLevel(@javax.annotation.Nullable String verificationLevel) {
+    this.verificationLevel = verificationLevel;
+  }
+
+
+  public Review verificationSource(@javax.annotation.Nullable String verificationSource) {
+    this.verificationSource = verificationSource;
+    return this;
+  }
+
+  /**
+   * Get verificationSource
+   * @return verificationSource
+   */
+  @javax.annotation.Nullable
+  public String getVerificationSource() {
+    return verificationSource;
+  }
+
+  public void setVerificationSource(@javax.annotation.Nullable String verificationSource) {
+    this.verificationSource = verificationSource;
+  }
+
+
+  public Review consumer(@javax.annotation.Nonnull Consumer consumer) {
+    this.consumer = consumer;
+    return this;
+  }
+
+  /**
+   * Get consumer
+   * @return consumer
+   */
+  @javax.annotation.Nonnull
+  public Consumer getConsumer() {
+    return consumer;
+  }
+
+  public void setConsumer(@javax.annotation.Nonnull Consumer consumer) {
+    this.consumer = consumer;
+  }
+
+
+  public Review reply(@javax.annotation.Nullable Reply reply) {
+    this.reply = reply;
+    return this;
+  }
+
+  /**
+   * Get reply
+   * @return reply
+   */
+  @javax.annotation.Nullable
+  public Reply getReply() {
+    return reply;
+  }
+
+  public void setReply(@javax.annotation.Nullable Reply reply) {
+    this.reply = reply;
+  }
+
+  /**
+   * A container for additional, undeclared properties.
+   * This is a holder for any undeclared properties as specified with
+   * the 'additionalProperties' keyword in the OAS document.
+   */
+  private Map<String, Object> additionalProperties;
+
+  /**
+   * Set the additional (undeclared) property with the specified name and value.
+   * If the property does not already exist, create it otherwise replace it.
+   *
+   * @param key name of the property
+   * @param value value of the property
+   * @return the Review instance itself
+   */
+  public Review putAdditionalProperty(String key, Object value) {
+    if (this.additionalProperties == null) {
+        this.additionalProperties = new HashMap<String, Object>();
+    }
+    this.additionalProperties.put(key, value);
+    return this;
+  }
+
+  /**
+   * Return the additional (undeclared) property.
+   *
+   * @return a map of objects
+   */
+  public Map<String, Object> getAdditionalProperties() {
+    return additionalProperties;
+  }
+
+  /**
+   * Return the additional (undeclared) property with the specified name.
+   *
+   * @param key name of the property
+   * @return an object
+   */
+  public Object getAdditionalProperty(String key) {
+    if (this.additionalProperties == null) {
+        return null;
+    }
+    return this.additionalProperties.get(key);
+  }
+
+
+  @Override
+  public boolean equals(Object o) {
+    if (this == o) {
+      return true;
+    }
+    if (o == null || getClass() != o.getClass()) {
+      return false;
+    }
+    Review review = (Review) o;
+    return Objects.equals(this.id, review.id) &&
+        Objects.equals(this.url, review.url) &&
+        Objects.equals(this.title, review.title) &&
+        Objects.equals(this.text, review.text) &&
+        Objects.equals(this.rating, review.rating) &&
+        Objects.equals(this.language, review.language) &&
+        Objects.equals(this.publishedAt, review.publishedAt) &&
+        Objects.equals(this.experiencedAt, review.experiencedAt) &&
+        Objects.equals(this.updatedAt, review.updatedAt) &&
+        Objects.equals(this.likes, review.likes) &&
+        Objects.equals(this.source, review.source) &&
+        Objects.equals(this.isVerified, review.isVerified) &&
+        Objects.equals(this.verificationLevel, review.verificationLevel) &&
+        Objects.equals(this.verificationSource, review.verificationSource) &&
+        Objects.equals(this.consumer, review.consumer) &&
+        Objects.equals(this.reply, review.reply)&&
+        Objects.equals(this.additionalProperties, review.additionalProperties);
+  }
+
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
+  @Override
+  public int hashCode() {
+    return Objects.hash(id, url, title, text, rating, language, publishedAt, experiencedAt, updatedAt, likes, source, isVerified, verificationLevel, verificationSource, consumer, reply, additionalProperties);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
+  }
+
+  @Override
+  public String toString() {
+    StringBuilder sb = new StringBuilder();
+    sb.append("class Review {\n");
+    sb.append("    id: ").append(toIndentedString(id)).append("\n");
+    sb.append("    url: ").append(toIndentedString(url)).append("\n");
+    sb.append("    title: ").append(toIndentedString(title)).append("\n");
+    sb.append("    text: ").append(toIndentedString(text)).append("\n");
+    sb.append("    rating: ").append(toIndentedString(rating)).append("\n");
+    sb.append("    language: ").append(toIndentedString(language)).append("\n");
+    sb.append("    publishedAt: ").append(toIndentedString(publishedAt)).append("\n");
+    sb.append("    experiencedAt: ").append(toIndentedString(experiencedAt)).append("\n");
+    sb.append("    updatedAt: ").append(toIndentedString(updatedAt)).append("\n");
+    sb.append("    likes: ").append(toIndentedString(likes)).append("\n");
+    sb.append("    source: ").append(toIndentedString(source)).append("\n");
+    sb.append("    isVerified: ").append(toIndentedString(isVerified)).append("\n");
+    sb.append("    verificationLevel: ").append(toIndentedString(verificationLevel)).append("\n");
+    sb.append("    verificationSource: ").append(toIndentedString(verificationSource)).append("\n");
+    sb.append("    consumer: ").append(toIndentedString(consumer)).append("\n");
+    sb.append("    reply: ").append(toIndentedString(reply)).append("\n");
+    sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
+    sb.append("}");
+    return sb.toString();
+  }
+
+  /**
+   * Convert the given object to string with each line indented by 4 spaces
+   * (except the first line).
+   */
+  private String toIndentedString(Object o) {
+    if (o == null) {
+      return "null";
+    }
+    return o.toString().replace("\n", "\n    ");
+  }
+
+
+  public static HashSet<String> openapiFields;
+  public static HashSet<String> openapiRequiredFields;
+
+  static {
+    // a set of all properties/fields (JSON key names)
+    openapiFields = new HashSet<String>();
+    openapiFields.add("id");
+    openapiFields.add("url");
+    openapiFields.add("title");
+    openapiFields.add("text");
+    openapiFields.add("rating");
+    openapiFields.add("language");
+    openapiFields.add("published_at");
+    openapiFields.add("experienced_at");
+    openapiFields.add("updated_at");
+    openapiFields.add("likes");
+    openapiFields.add("source");
+    openapiFields.add("is_verified");
+    openapiFields.add("verification_level");
+    openapiFields.add("verification_source");
+    openapiFields.add("consumer");
+    openapiFields.add("reply");
+
+    // a set of required properties/fields (JSON key names)
+    openapiRequiredFields = new HashSet<String>();
+    openapiRequiredFields.add("id");
+    openapiRequiredFields.add("url");
+    openapiRequiredFields.add("text");
+    openapiRequiredFields.add("rating");
+    openapiRequiredFields.add("likes");
+    openapiRequiredFields.add("is_verified");
+    openapiRequiredFields.add("consumer");
+  }
+
+  /**
+   * Validates the JSON Element and throws an exception if issues found
+   *
+   * @param jsonElement JSON Element
+   * @throws IOException if the JSON Element is invalid with respect to Review
+   */
+  public static void validateJsonElement(JsonElement jsonElement) throws IOException {
+      if (jsonElement == null) {
+        if (!Review.openapiRequiredFields.isEmpty()) { // has required fields but JSON element is null
+          throw new IllegalArgumentException(String.format("The required field(s) %s in Review is not found in the empty JSON string", Review.openapiRequiredFields.toString()));
         }
-    }
+      }
 
-    // store a list of schema names defined in anyOf
-    public static final Map<String, Class<?>> schemas = new HashMap<String, Class<?>>();
-
-    public Review() {
-        super("anyOf", Boolean.FALSE);
-    }
-
-    public Review(Object o) {
-        super("anyOf", Boolean.FALSE);
-        setActualInstance(o);
-    }
-
-    static {
-        schemas.put("Map<String, Object>", Map.class);
-        schemas.put("Object", Object.class);
-    }
-
-    @Override
-    public Map<String, Class<?>> getSchemas() {
-        return Review.schemas;
-    }
-
-    /**
-     * Set the instance that matches the anyOf child schema, check
-     * the instance parameter is valid against the anyOf child schemas:
-     * Map<String, Object>, Object
-     *
-     * It could be an instance of the 'anyOf' schemas.
-     */
-    @Override
-    public void setActualInstance(Object instance) {
-        if (instance instanceof Map<String, Object>) {
-            super.setActualInstance(instance);
-            return;
+      // check to make sure all required properties/fields are present in the JSON string
+      for (String requiredField : Review.openapiRequiredFields) {
+        if (jsonElement.getAsJsonObject().get(requiredField) == null) {
+          throw new IllegalArgumentException(String.format("The required field `%s` is not found in the JSON string: %s", requiredField, jsonElement.toString()));
         }
+      }
+        JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if (!jsonObj.get("id").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("id").toString()));
+      }
+      if (!jsonObj.get("url").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("url").toString()));
+      }
+      if ((jsonObj.get("title") != null && !jsonObj.get("title").isJsonNull()) && !jsonObj.get("title").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `title` to be a primitive type in the JSON string but got `%s`", jsonObj.get("title").toString()));
+      }
+      if (!jsonObj.get("text").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `text` to be a primitive type in the JSON string but got `%s`", jsonObj.get("text").toString()));
+      }
+      if ((jsonObj.get("language") != null && !jsonObj.get("language").isJsonNull()) && !jsonObj.get("language").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `language` to be a primitive type in the JSON string but got `%s`", jsonObj.get("language").toString()));
+      }
+      if ((jsonObj.get("published_at") != null && !jsonObj.get("published_at").isJsonNull()) && !jsonObj.get("published_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `published_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("published_at").toString()));
+      }
+      if ((jsonObj.get("experienced_at") != null && !jsonObj.get("experienced_at").isJsonNull()) && !jsonObj.get("experienced_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `experienced_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("experienced_at").toString()));
+      }
+      if ((jsonObj.get("updated_at") != null && !jsonObj.get("updated_at").isJsonNull()) && !jsonObj.get("updated_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `updated_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("updated_at").toString()));
+      }
+      if ((jsonObj.get("source") != null && !jsonObj.get("source").isJsonNull()) && !jsonObj.get("source").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `source` to be a primitive type in the JSON string but got `%s`", jsonObj.get("source").toString()));
+      }
+      if ((jsonObj.get("verification_level") != null && !jsonObj.get("verification_level").isJsonNull()) && !jsonObj.get("verification_level").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `verification_level` to be a primitive type in the JSON string but got `%s`", jsonObj.get("verification_level").toString()));
+      }
+      if ((jsonObj.get("verification_source") != null && !jsonObj.get("verification_source").isJsonNull()) && !jsonObj.get("verification_source").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `verification_source` to be a primitive type in the JSON string but got `%s`", jsonObj.get("verification_source").toString()));
+      }
+  }
 
-        if (instance instanceof Object) {
-            super.setActualInstance(instance);
-            return;
-        }
-
-        throw new RuntimeException("Invalid instance type. Must be Map<String, Object>, Object");
-    }
-
-    /**
-     * Get the actual instance, which can be the following:
-     * Map<String, Object>, Object
-     *
-     * @return The actual instance (Map<String, Object>, Object)
-     */
+  public static class CustomTypeAdapterFactory implements TypeAdapterFactory {
     @SuppressWarnings("unchecked")
     @Override
-    public Object getActualInstance() {
-        return super.getActualInstance();
-    }
+    public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> type) {
+       if (!Review.class.isAssignableFrom(type.getRawType())) {
+         return null; // this class only serializes 'Review' and its subtypes
+       }
+       final TypeAdapter<JsonElement> elementAdapter = gson.getAdapter(JsonElement.class);
+       final TypeAdapter<Review> thisAdapter
+                        = gson.getDelegateAdapter(this, TypeToken.get(Review.class));
 
-    /**
-     * Get the actual instance of `Map<String, Object>`. If the actual instance is not `Map<String, Object>`,
-     * the ClassCastException will be thrown.
-     *
-     * @return The actual instance of `Map<String, Object>`
-     * @throws ClassCastException if the instance is not `Map<String, Object>`
-     */
-    public Map<String, Object> getMapStringObject() throws ClassCastException {
-        return (Map<String, Object>)super.getActualInstance();
-    }
+       return (TypeAdapter<T>) new TypeAdapter<Review>() {
+           @Override
+           public void write(JsonWriter out, Review value) throws IOException {
+             JsonObject obj = thisAdapter.toJsonTree(value).getAsJsonObject();
+             obj.remove("additionalProperties");
+             // serialize additional properties
+             if (value.getAdditionalProperties() != null) {
+               for (Map.Entry<String, Object> entry : value.getAdditionalProperties().entrySet()) {
+                 if (entry.getValue() instanceof String)
+                   obj.addProperty(entry.getKey(), (String) entry.getValue());
+                 else if (entry.getValue() instanceof Number)
+                   obj.addProperty(entry.getKey(), (Number) entry.getValue());
+                 else if (entry.getValue() instanceof Boolean)
+                   obj.addProperty(entry.getKey(), (Boolean) entry.getValue());
+                 else if (entry.getValue() instanceof Character)
+                   obj.addProperty(entry.getKey(), (Character) entry.getValue());
+                 else {
+                   JsonElement jsonElement = gson.toJsonTree(entry.getValue());
+                   if (jsonElement.isJsonArray()) {
+                     obj.add(entry.getKey(), jsonElement.getAsJsonArray());
+                   } else {
+                     obj.add(entry.getKey(), jsonElement.getAsJsonObject());
+                   }
+                 }
+               }
+             }
+             elementAdapter.write(out, obj);
+           }
 
-    /**
-     * Get the actual instance of `Object`. If the actual instance is not `Object`,
-     * the ClassCastException will be thrown.
-     *
-     * @return The actual instance of `Object`
-     * @throws ClassCastException if the instance is not `Object`
-     */
-    public Object getObject() throws ClassCastException {
-        return (Object)super.getActualInstance();
-    }
+           @Override
+           public Review read(JsonReader in) throws IOException {
+             JsonElement jsonElement = elementAdapter.read(in);
+             validateJsonElement(jsonElement);
+             JsonObject jsonObj = jsonElement.getAsJsonObject();
+             // store additional fields in the deserialized instance
+             Review instance = thisAdapter.fromJsonTree(jsonObj);
+             for (Map.Entry<String, JsonElement> entry : jsonObj.entrySet()) {
+               if (!openapiFields.contains(entry.getKey())) {
+                 if (entry.getValue().isJsonPrimitive()) { // primitive type
+                   if (entry.getValue().getAsJsonPrimitive().isString())
+                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsString());
+                   else if (entry.getValue().getAsJsonPrimitive().isNumber())
+                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsNumber());
+                   else if (entry.getValue().getAsJsonPrimitive().isBoolean())
+                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
+                   else
+                     throw new IllegalArgumentException(String.format("The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
+                 } else if (entry.getValue().isJsonArray()) {
+                     instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
+                 } else { // JSON object
+                     instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), HashMap.class));
+                 }
+               }
+             }
+             return instance;
+           }
 
-    /**
-     * Validates the JSON Element and throws an exception if issues found
-     *
-     * @param jsonElement JSON Element
-     * @throws IOException if the JSON Element is invalid with respect to Review
-     */
-    public static void validateJsonElement(JsonElement jsonElement) throws IOException {
-        // validate anyOf schemas one by one
-        ArrayList<String> errorMessages = new ArrayList<>();
-        // validate the json string with Map<String, Object>
-        try {
-            if (!jsonElement.getAsJsonPrimitive().isNumber()) {
-                throw new IllegalArgumentException(String.format("Expected json element to be of type Number in the JSON string but got `%s`", jsonElement.toString()));
-            }
-            return;
-        } catch (Exception e) {
-            errorMessages.add(String.format("Deserialization for Map<String, Object> failed with `%s`.", e.getMessage()));
-            // continue to the next one
-        }
-        // validate the json string with Object
-        try {
-            if (!jsonElement.getAsJsonPrimitive().isNumber()) {
-                throw new IllegalArgumentException(String.format("Expected json element to be of type Number in the JSON string but got `%s`", jsonElement.toString()));
-            }
-            return;
-        } catch (Exception e) {
-            errorMessages.add(String.format("Deserialization for Object failed with `%s`.", e.getMessage()));
-            // continue to the next one
-        }
-        throw new IOException(String.format("The JSON string is invalid for Review with anyOf schemas: Map<String, Object>, Object. no class match the result, expected at least 1. Detailed failure message for anyOf schemas: %s. JSON: %s", errorMessages, jsonElement.toString()));
+       }.nullSafe();
     }
+  }
 
-    /**
-     * Create an instance of Review given an JSON string
-     *
-     * @param jsonString JSON string
-     * @return An instance of Review
-     * @throws IOException if the JSON string is invalid with respect to Review
-     */
-    public static Review fromJson(String jsonString) throws IOException {
-        return JSON.getGson().fromJson(jsonString, Review.class);
-    }
+  /**
+   * Create an instance of Review given an JSON string
+   *
+   * @param jsonString JSON string
+   * @return An instance of Review
+   * @throws IOException if the JSON string is invalid with respect to Review
+   */
+  public static Review fromJson(String jsonString) throws IOException {
+    return JSON.getGson().fromJson(jsonString, Review.class);
+  }
 
-    /**
-     * Convert an instance of Review to an JSON string
-     *
-     * @return JSON string
-     */
-    public String toJson() {
-        return JSON.getGson().toJson(this);
-    }
+  /**
+   * Convert an instance of Review to an JSON string
+   *
+   * @return JSON string
+   */
+  public String toJson() {
+    return JSON.getGson().toJson(this);
+  }
 }
 

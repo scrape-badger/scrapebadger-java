@@ -7,6 +7,9 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**code** | **String** |  |  |
+|**name** | **String** |  |  |
+|**reviewCount** | **Integer** |  |  |
 
 
 
