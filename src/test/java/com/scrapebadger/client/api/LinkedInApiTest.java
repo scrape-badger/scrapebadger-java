@@ -145,28 +145,6 @@ public class LinkedInApiTest {
     }
 
     /**
-     * Get full profile
-     *
-     * Full member profile: paginated positions and the richer sections a public profile does not show. A separate, higher tier than the public profile, never a fallback for it.
-     *
-     * @throws ApiException if the Api call fails
-     */
-    @Test
-    public void linkedinGetFullProfileThroughTheAuthenticatedProjectionTest() throws ApiException {
-        String publicId = null;
-        String country = null;
-        String prefer = null;
-        URI xCallbackURL = null;
-        String idempotencyKey = null;
-        Boolean async = null;
-        Integer asyncWait = null;
-        URI callbackUrl = null;
-        String idempotencyKey2 = null;
-        Object response = api.linkedinGetFullProfileThroughTheAuthenticatedProjection(publicId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
-        // TODO: test validations
-    }
-
-    /**
      * Get job detail
      *
      * Full detail for one public job posting. &#x60;apply_url&#x60; is null when the posting&#39;s external apply link is not public.
