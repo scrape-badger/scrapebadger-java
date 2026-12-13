@@ -20,7 +20,9 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
+import java.math.BigDecimal;
 import java.util.Arrays;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -50,6 +52,21 @@ import com.scrapebadger.client.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.10.0")
 public class AllegroSuggestion {
+  public static final String SERIALIZED_NAME_COMPLETION_TEXT = "completion_text";
+  @SerializedName(SERIALIZED_NAME_COMPLETION_TEXT)
+  @javax.annotation.Nullable
+  private String completionText = "";
+
+  public static final String SERIALIZED_NAME_IMAGE_SIZE = "image_size";
+  @SerializedName(SERIALIZED_NAME_IMAGE_SIZE)
+  @javax.annotation.Nullable
+  private String imageSize = "";
+
+  public static final String SERIALIZED_NAME_IMAGE_ASPECT = "image_aspect";
+  @SerializedName(SERIALIZED_NAME_IMAGE_ASPECT)
+  @javax.annotation.Nullable
+  private BigDecimal imageAspect;
+
   public static final String SERIALIZED_NAME_GROUP_TYPE = "group_type";
   @SerializedName(SERIALIZED_NAME_GROUP_TYPE)
   @javax.annotation.Nonnull
@@ -87,6 +104,63 @@ public class AllegroSuggestion {
 
   public AllegroSuggestion() {
   }
+
+  public AllegroSuggestion completionText(@javax.annotation.Nullable String completionText) {
+    this.completionText = completionText;
+    return this;
+  }
+
+  /**
+   * Get completionText
+   * @return completionText
+   */
+  @javax.annotation.Nullable
+  public String getCompletionText() {
+    return completionText;
+  }
+
+  public void setCompletionText(@javax.annotation.Nullable String completionText) {
+    this.completionText = completionText;
+  }
+
+
+  public AllegroSuggestion imageSize(@javax.annotation.Nullable String imageSize) {
+    this.imageSize = imageSize;
+    return this;
+  }
+
+  /**
+   * Get imageSize
+   * @return imageSize
+   */
+  @javax.annotation.Nullable
+  public String getImageSize() {
+    return imageSize;
+  }
+
+  public void setImageSize(@javax.annotation.Nullable String imageSize) {
+    this.imageSize = imageSize;
+  }
+
+
+  public AllegroSuggestion imageAspect(@javax.annotation.Nullable BigDecimal imageAspect) {
+    this.imageAspect = imageAspect;
+    return this;
+  }
+
+  /**
+   * Get imageAspect
+   * @return imageAspect
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getImageAspect() {
+    return imageAspect;
+  }
+
+  public void setImageAspect(@javax.annotation.Nullable BigDecimal imageAspect) {
+    this.imageAspect = imageAspect;
+  }
+
 
   public AllegroSuggestion groupType(@javax.annotation.Nonnull String groupType) {
     this.groupType = groupType;
@@ -231,7 +305,10 @@ public class AllegroSuggestion {
       return false;
     }
     AllegroSuggestion allegroSuggestion = (AllegroSuggestion) o;
-    return Objects.equals(this.groupType, allegroSuggestion.groupType) &&
+    return Objects.equals(this.completionText, allegroSuggestion.completionText) &&
+        Objects.equals(this.imageSize, allegroSuggestion.imageSize) &&
+        Objects.equals(this.imageAspect, allegroSuggestion.imageAspect) &&
+        Objects.equals(this.groupType, allegroSuggestion.groupType) &&
         Objects.equals(this.displayType, allegroSuggestion.displayType) &&
         Objects.equals(this.query, allegroSuggestion.query) &&
         Objects.equals(this.label, allegroSuggestion.label) &&
@@ -240,15 +317,29 @@ public class AllegroSuggestion {
         Objects.equals(this.url, allegroSuggestion.url);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(groupType, displayType, query, label, image, type, url);
+    return Objects.hash(completionText, imageSize, imageAspect, groupType, displayType, query, label, image, type, url);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class AllegroSuggestion {\n");
+    sb.append("    completionText: ").append(toIndentedString(completionText)).append("\n");
+    sb.append("    imageSize: ").append(toIndentedString(imageSize)).append("\n");
+    sb.append("    imageAspect: ").append(toIndentedString(imageAspect)).append("\n");
     sb.append("    groupType: ").append(toIndentedString(groupType)).append("\n");
     sb.append("    displayType: ").append(toIndentedString(displayType)).append("\n");
     sb.append("    query: ").append(toIndentedString(query)).append("\n");
@@ -278,6 +369,9 @@ public class AllegroSuggestion {
   static {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
+    openapiFields.add("completion_text");
+    openapiFields.add("image_size");
+    openapiFields.add("image_aspect");
     openapiFields.add("group_type");
     openapiFields.add("display_type");
     openapiFields.add("query");
@@ -325,6 +419,12 @@ public class AllegroSuggestion {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if ((jsonObj.get("completion_text") != null && !jsonObj.get("completion_text").isJsonNull()) && !jsonObj.get("completion_text").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `completion_text` to be a primitive type in the JSON string but got `%s`", jsonObj.get("completion_text").toString()));
+      }
+      if ((jsonObj.get("image_size") != null && !jsonObj.get("image_size").isJsonNull()) && !jsonObj.get("image_size").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `image_size` to be a primitive type in the JSON string but got `%s`", jsonObj.get("image_size").toString()));
+      }
       if (!jsonObj.get("group_type").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `group_type` to be a primitive type in the JSON string but got `%s`", jsonObj.get("group_type").toString()));
       }

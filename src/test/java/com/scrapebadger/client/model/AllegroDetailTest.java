@@ -20,6 +20,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroBreadcrumb;
 import com.scrapebadger.client.model.AllegroFeature;
+import com.scrapebadger.client.model.AllegroGalleryImage;
 import com.scrapebadger.client.model.AllegroRatingBucket;
 import com.scrapebadger.client.model.AllegroReview;
 import com.scrapebadger.client.model.AllegroShippingOption;
@@ -30,6 +31,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -141,6 +143,70 @@ public class AllegroDetailTest {
     @Test
     public void parametersTest() {
         // TODO: test parameters
+    }
+
+    /**
+     * Test the property 'productName'
+     */
+    @Test
+    public void productNameTest() {
+        // TODO: test productName
+    }
+
+    /**
+     * Test the property 'sellerLogo'
+     */
+    @Test
+    public void sellerLogoTest() {
+        // TODO: test sellerLogo
+    }
+
+    /**
+     * Test the property 'pharmacy'
+     */
+    @Test
+    public void pharmacyTest() {
+        // TODO: test pharmacy
+    }
+
+    /**
+     * Test the property 'auction'
+     */
+    @Test
+    public void auctionTest() {
+        // TODO: test auction
+    }
+
+    /**
+     * Test the property 'categoryId'
+     */
+    @Test
+    public void categoryIdTest() {
+        // TODO: test categoryId
+    }
+
+    /**
+     * Test the property 'categoryName'
+     */
+    @Test
+    public void categoryNameTest() {
+        // TODO: test categoryName
+    }
+
+    /**
+     * Test the property 'shippingCountry'
+     */
+    @Test
+    public void shippingCountryTest() {
+        // TODO: test shippingCountry
+    }
+
+    /**
+     * Test the property 'gallery'
+     */
+    @Test
+    public void galleryTest() {
+        // TODO: test gallery
     }
 
     /**

@@ -26,6 +26,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -114,6 +115,41 @@ public class AllegroItem {
   @SerializedName(SERIALIZED_NAME_PARAMETERS)
   @javax.annotation.Nonnull
   private Map<String, List<String>> parameters = new HashMap<>();
+
+  public static final String SERIALIZED_NAME_LARGE_IMAGE = "large_image";
+  @SerializedName(SERIALIZED_NAME_LARGE_IMAGE)
+  @javax.annotation.Nullable
+  private String largeImage = "";
+
+  public static final String SERIALIZED_NAME_BUNDLE_LABEL = "bundle_label";
+  @SerializedName(SERIALIZED_NAME_BUNDLE_LABEL)
+  @javax.annotation.Nullable
+  private String bundleLabel = "";
+
+  public static final String SERIALIZED_NAME_VARIANTS_LABEL = "variants_label";
+  @SerializedName(SERIALIZED_NAME_VARIANTS_LABEL)
+  @javax.annotation.Nullable
+  private String variantsLabel = "";
+
+  public static final String SERIALIZED_NAME_DISPATCH_LABELS = "dispatch_labels";
+  @SerializedName(SERIALIZED_NAME_DISPATCH_LABELS)
+  @javax.annotation.Nullable
+  private List<String> dispatchLabels = new ArrayList<>();
+
+  public static final String SERIALIZED_NAME_SMART_LABELS = "smart_labels";
+  @SerializedName(SERIALIZED_NAME_SMART_LABELS)
+  @javax.annotation.Nullable
+  private List<String> smartLabels = new ArrayList<>();
+
+  public static final String SERIALIZED_NAME_ENERGY_LABEL_ICON = "energy_label_icon";
+  @SerializedName(SERIALIZED_NAME_ENERGY_LABEL_ICON)
+  @javax.annotation.Nullable
+  private String energyLabelIcon = "";
+
+  public static final String SERIALIZED_NAME_PROMOTION_EMPHASIZED = "promotion_emphasized";
+  @SerializedName(SERIALIZED_NAME_PROMOTION_EMPHASIZED)
+  @javax.annotation.Nullable
+  private Boolean promotionEmphasized;
 
   public static final String SERIALIZED_NAME_PRODUCT_NAME = "product_name";
   @SerializedName(SERIALIZED_NAME_PRODUCT_NAME)
@@ -506,6 +542,155 @@ public class AllegroItem {
 
   public void setParameters(@javax.annotation.Nonnull Map<String, List<String>> parameters) {
     this.parameters = parameters;
+  }
+
+
+  public AllegroItem largeImage(@javax.annotation.Nullable String largeImage) {
+    this.largeImage = largeImage;
+    return this;
+  }
+
+  /**
+   * Get largeImage
+   * @return largeImage
+   */
+  @javax.annotation.Nullable
+  public String getLargeImage() {
+    return largeImage;
+  }
+
+  public void setLargeImage(@javax.annotation.Nullable String largeImage) {
+    this.largeImage = largeImage;
+  }
+
+
+  public AllegroItem bundleLabel(@javax.annotation.Nullable String bundleLabel) {
+    this.bundleLabel = bundleLabel;
+    return this;
+  }
+
+  /**
+   * Get bundleLabel
+   * @return bundleLabel
+   */
+  @javax.annotation.Nullable
+  public String getBundleLabel() {
+    return bundleLabel;
+  }
+
+  public void setBundleLabel(@javax.annotation.Nullable String bundleLabel) {
+    this.bundleLabel = bundleLabel;
+  }
+
+
+  public AllegroItem variantsLabel(@javax.annotation.Nullable String variantsLabel) {
+    this.variantsLabel = variantsLabel;
+    return this;
+  }
+
+  /**
+   * Get variantsLabel
+   * @return variantsLabel
+   */
+  @javax.annotation.Nullable
+  public String getVariantsLabel() {
+    return variantsLabel;
+  }
+
+  public void setVariantsLabel(@javax.annotation.Nullable String variantsLabel) {
+    this.variantsLabel = variantsLabel;
+  }
+
+
+  public AllegroItem dispatchLabels(@javax.annotation.Nullable List<String> dispatchLabels) {
+    this.dispatchLabels = dispatchLabels;
+    return this;
+  }
+
+  public AllegroItem addDispatchLabelsItem(String dispatchLabelsItem) {
+    if (this.dispatchLabels == null) {
+      this.dispatchLabels = new ArrayList<>();
+    }
+    this.dispatchLabels.add(dispatchLabelsItem);
+    return this;
+  }
+
+  /**
+   * Get dispatchLabels
+   * @return dispatchLabels
+   */
+  @javax.annotation.Nullable
+  public List<String> getDispatchLabels() {
+    return dispatchLabels;
+  }
+
+  public void setDispatchLabels(@javax.annotation.Nullable List<String> dispatchLabels) {
+    this.dispatchLabels = dispatchLabels;
+  }
+
+
+  public AllegroItem smartLabels(@javax.annotation.Nullable List<String> smartLabels) {
+    this.smartLabels = smartLabels;
+    return this;
+  }
+
+  public AllegroItem addSmartLabelsItem(String smartLabelsItem) {
+    if (this.smartLabels == null) {
+      this.smartLabels = new ArrayList<>();
+    }
+    this.smartLabels.add(smartLabelsItem);
+    return this;
+  }
+
+  /**
+   * Get smartLabels
+   * @return smartLabels
+   */
+  @javax.annotation.Nullable
+  public List<String> getSmartLabels() {
+    return smartLabels;
+  }
+
+  public void setSmartLabels(@javax.annotation.Nullable List<String> smartLabels) {
+    this.smartLabels = smartLabels;
+  }
+
+
+  public AllegroItem energyLabelIcon(@javax.annotation.Nullable String energyLabelIcon) {
+    this.energyLabelIcon = energyLabelIcon;
+    return this;
+  }
+
+  /**
+   * Get energyLabelIcon
+   * @return energyLabelIcon
+   */
+  @javax.annotation.Nullable
+  public String getEnergyLabelIcon() {
+    return energyLabelIcon;
+  }
+
+  public void setEnergyLabelIcon(@javax.annotation.Nullable String energyLabelIcon) {
+    this.energyLabelIcon = energyLabelIcon;
+  }
+
+
+  public AllegroItem promotionEmphasized(@javax.annotation.Nullable Boolean promotionEmphasized) {
+    this.promotionEmphasized = promotionEmphasized;
+    return this;
+  }
+
+  /**
+   * Get promotionEmphasized
+   * @return promotionEmphasized
+   */
+  @javax.annotation.Nullable
+  public Boolean getPromotionEmphasized() {
+    return promotionEmphasized;
+  }
+
+  public void setPromotionEmphasized(@javax.annotation.Nullable Boolean promotionEmphasized) {
+    this.promotionEmphasized = promotionEmphasized;
   }
 
 
@@ -1152,6 +1337,13 @@ public class AllegroItem {
         Objects.equals(this.rating, allegroItem.rating) &&
         Objects.equals(this.ratingCount, allegroItem.ratingCount) &&
         Objects.equals(this.parameters, allegroItem.parameters) &&
+        Objects.equals(this.largeImage, allegroItem.largeImage) &&
+        Objects.equals(this.bundleLabel, allegroItem.bundleLabel) &&
+        Objects.equals(this.variantsLabel, allegroItem.variantsLabel) &&
+        Objects.equals(this.dispatchLabels, allegroItem.dispatchLabels) &&
+        Objects.equals(this.smartLabels, allegroItem.smartLabels) &&
+        Objects.equals(this.energyLabelIcon, allegroItem.energyLabelIcon) &&
+        Objects.equals(this.promotionEmphasized, allegroItem.promotionEmphasized) &&
         Objects.equals(this.productName, allegroItem.productName) &&
         Objects.equals(this.representativeOfferId, allegroItem.representativeOfferId) &&
         Objects.equals(this.productUrl, allegroItem.productUrl) &&
@@ -1185,9 +1377,20 @@ public class AllegroItem {
         Objects.equals(this.promoted, allegroItem.promoted);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, productName, representativeOfferId, productUrl, productSlug, sellerTitle, sellerBrand, sellerLogo, navigationTree, unitPrices, badges, popularityTooltip, position, images, company, sellerUrl, positiveFeedbackPercent, categoryId, categoryPath, navigationCategoryId, freeDelivery, freeReturn, bestPriceGuarantee, featured, image, shipping, priceWithDelivery, delivery, popularity, offerCount, sponsored, promoted);
+    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, largeImage, bundleLabel, variantsLabel, dispatchLabels, smartLabels, energyLabelIcon, promotionEmphasized, productName, representativeOfferId, productUrl, productSlug, sellerTitle, sellerBrand, sellerLogo, navigationTree, unitPrices, badges, popularityTooltip, position, images, company, sellerUrl, positiveFeedbackPercent, categoryId, categoryPath, navigationCategoryId, freeDelivery, freeReturn, bestPriceGuarantee, featured, image, shipping, priceWithDelivery, delivery, popularity, offerCount, sponsored, promoted);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -1206,6 +1409,13 @@ public class AllegroItem {
     sb.append("    rating: ").append(toIndentedString(rating)).append("\n");
     sb.append("    ratingCount: ").append(toIndentedString(ratingCount)).append("\n");
     sb.append("    parameters: ").append(toIndentedString(parameters)).append("\n");
+    sb.append("    largeImage: ").append(toIndentedString(largeImage)).append("\n");
+    sb.append("    bundleLabel: ").append(toIndentedString(bundleLabel)).append("\n");
+    sb.append("    variantsLabel: ").append(toIndentedString(variantsLabel)).append("\n");
+    sb.append("    dispatchLabels: ").append(toIndentedString(dispatchLabels)).append("\n");
+    sb.append("    smartLabels: ").append(toIndentedString(smartLabels)).append("\n");
+    sb.append("    energyLabelIcon: ").append(toIndentedString(energyLabelIcon)).append("\n");
+    sb.append("    promotionEmphasized: ").append(toIndentedString(promotionEmphasized)).append("\n");
     sb.append("    productName: ").append(toIndentedString(productName)).append("\n");
     sb.append("    representativeOfferId: ").append(toIndentedString(representativeOfferId)).append("\n");
     sb.append("    productUrl: ").append(toIndentedString(productUrl)).append("\n");
@@ -1271,6 +1481,13 @@ public class AllegroItem {
     openapiFields.add("rating");
     openapiFields.add("rating_count");
     openapiFields.add("parameters");
+    openapiFields.add("large_image");
+    openapiFields.add("bundle_label");
+    openapiFields.add("variants_label");
+    openapiFields.add("dispatch_labels");
+    openapiFields.add("smart_labels");
+    openapiFields.add("energy_label_icon");
+    openapiFields.add("promotion_emphasized");
     openapiFields.add("product_name");
     openapiFields.add("representative_offer_id");
     openapiFields.add("product_url");
@@ -1401,6 +1618,26 @@ public class AllegroItem {
       }
       if (!jsonObj.get("seller_id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `seller_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("seller_id").toString()));
+      }
+      if ((jsonObj.get("large_image") != null && !jsonObj.get("large_image").isJsonNull()) && !jsonObj.get("large_image").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `large_image` to be a primitive type in the JSON string but got `%s`", jsonObj.get("large_image").toString()));
+      }
+      if ((jsonObj.get("bundle_label") != null && !jsonObj.get("bundle_label").isJsonNull()) && !jsonObj.get("bundle_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `bundle_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("bundle_label").toString()));
+      }
+      if ((jsonObj.get("variants_label") != null && !jsonObj.get("variants_label").isJsonNull()) && !jsonObj.get("variants_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `variants_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("variants_label").toString()));
+      }
+      // ensure the optional json data is an array if present
+      if (jsonObj.get("dispatch_labels") != null && !jsonObj.get("dispatch_labels").isJsonNull() && !jsonObj.get("dispatch_labels").isJsonArray()) {
+        throw new IllegalArgumentException(String.format("Expected the field `dispatch_labels` to be an array in the JSON string but got `%s`", jsonObj.get("dispatch_labels").toString()));
+      }
+      // ensure the optional json data is an array if present
+      if (jsonObj.get("smart_labels") != null && !jsonObj.get("smart_labels").isJsonNull() && !jsonObj.get("smart_labels").isJsonArray()) {
+        throw new IllegalArgumentException(String.format("Expected the field `smart_labels` to be an array in the JSON string but got `%s`", jsonObj.get("smart_labels").toString()));
+      }
+      if ((jsonObj.get("energy_label_icon") != null && !jsonObj.get("energy_label_icon").isJsonNull()) && !jsonObj.get("energy_label_icon").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `energy_label_icon` to be a primitive type in the JSON string but got `%s`", jsonObj.get("energy_label_icon").toString()));
       }
       if (!jsonObj.get("product_name").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `product_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("product_name").toString()));

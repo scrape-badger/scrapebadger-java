@@ -23,6 +23,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -70,6 +71,22 @@ public class AllegroOpinionTest {
     @Test
     public void publishedUtcTest() {
         // TODO: test publishedUtc
+    }
+
+    /**
+     * Test the property 'helpfulPercent'
+     */
+    @Test
+    public void helpfulPercentTest() {
+        // TODO: test helpfulPercent
+    }
+
+    /**
+     * Test the property 'unhelpfulPercent'
+     */
+    @Test
+    public void unhelpfulPercentTest() {
+        // TODO: test unhelpfulPercent
     }
 
     /**

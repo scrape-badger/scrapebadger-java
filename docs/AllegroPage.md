@@ -7,6 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**suggestedCategoryPath** | [**List&lt;AllegroCategoryNode&gt;**](AllegroCategoryNode.md) | Localized suggested category hierarchy, from root to leaf. |  [optional] |
 |**searchPhrase** | **String** |  |  |
 |**order** | **String** |  |  |
 |**availableCount** | **Integer** |  |  |

@@ -25,6 +25,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -136,6 +137,62 @@ public class AllegroItemTest {
     @Test
     public void parametersTest() {
         // TODO: test parameters
+    }
+
+    /**
+     * Test the property 'largeImage'
+     */
+    @Test
+    public void largeImageTest() {
+        // TODO: test largeImage
+    }
+
+    /**
+     * Test the property 'bundleLabel'
+     */
+    @Test
+    public void bundleLabelTest() {
+        // TODO: test bundleLabel
+    }
+
+    /**
+     * Test the property 'variantsLabel'
+     */
+    @Test
+    public void variantsLabelTest() {
+        // TODO: test variantsLabel
+    }
+
+    /**
+     * Test the property 'dispatchLabels'
+     */
+    @Test
+    public void dispatchLabelsTest() {
+        // TODO: test dispatchLabels
+    }
+
+    /**
+     * Test the property 'smartLabels'
+     */
+    @Test
+    public void smartLabelsTest() {
+        // TODO: test smartLabels
+    }
+
+    /**
+     * Test the property 'energyLabelIcon'
+     */
+    @Test
+    public void energyLabelIconTest() {
+        // TODO: test energyLabelIcon
+    }
+
+    /**
+     * Test the property 'promotionEmphasized'
+     */
+    @Test
+    public void promotionEmphasizedTest() {
+        // TODO: test promotionEmphasized
     }
 
     /**

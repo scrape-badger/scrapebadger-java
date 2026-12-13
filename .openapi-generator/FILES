@@ -17,8 +17,10 @@ docs/AirbnbApi.md
 docs/AliExpressApi.md
 docs/AllegroApi.md
 docs/AllegroBreadcrumb.md
+docs/AllegroCategoryNode.md
 docs/AllegroDetail.md
 docs/AllegroFeature.md
+docs/AllegroGalleryImage.md
 docs/AllegroItem.md
 docs/AllegroOpinion.md
 docs/AllegroOpinions.md
@@ -396,8 +398,10 @@ src/main/java/com/scrapebadger/client/model/Address.java
 src/main/java/com/scrapebadger/client/model/Age.java
 src/main/java/com/scrapebadger/client/model/AgentTrialInfo.java
 src/main/java/com/scrapebadger/client/model/AllegroBreadcrumb.java
+src/main/java/com/scrapebadger/client/model/AllegroCategoryNode.java
 src/main/java/com/scrapebadger/client/model/AllegroDetail.java
 src/main/java/com/scrapebadger/client/model/AllegroFeature.java
+src/main/java/com/scrapebadger/client/model/AllegroGalleryImage.java
 src/main/java/com/scrapebadger/client/model/AllegroItem.java
 src/main/java/com/scrapebadger/client/model/AllegroOpinion.java
 src/main/java/com/scrapebadger/client/model/AllegroOpinions.java
@@ -694,8 +698,10 @@ src/test/java/com/scrapebadger/client/model/AddressTest.java
 src/test/java/com/scrapebadger/client/model/AgeTest.java
 src/test/java/com/scrapebadger/client/model/AgentTrialInfoTest.java
 src/test/java/com/scrapebadger/client/model/AllegroBreadcrumbTest.java
+src/test/java/com/scrapebadger/client/model/AllegroCategoryNodeTest.java
 src/test/java/com/scrapebadger/client/model/AllegroDetailTest.java
 src/test/java/com/scrapebadger/client/model/AllegroFeatureTest.java
+src/test/java/com/scrapebadger/client/model/AllegroGalleryImageTest.java
 src/test/java/com/scrapebadger/client/model/AllegroItemTest.java
 src/test/java/com/scrapebadger/client/model/AllegroOpinionTest.java
 src/test/java/com/scrapebadger/client/model/AllegroOpinionsTest.java

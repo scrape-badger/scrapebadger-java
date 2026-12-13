@@ -21,6 +21,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroBreadcrumb;
 import com.scrapebadger.client.model.AllegroFeature;
+import com.scrapebadger.client.model.AllegroGalleryImage;
 import com.scrapebadger.client.model.AllegroRatingBucket;
 import com.scrapebadger.client.model.AllegroReview;
 import com.scrapebadger.client.model.AllegroShippingOption;
@@ -31,6 +32,7 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -119,6 +121,46 @@ public class AllegroDetail {
   @SerializedName(SERIALIZED_NAME_PARAMETERS)
   @javax.annotation.Nonnull
   private Map<String, List<String>> parameters = new HashMap<>();
+
+  public static final String SERIALIZED_NAME_PRODUCT_NAME = "product_name";
+  @SerializedName(SERIALIZED_NAME_PRODUCT_NAME)
+  @javax.annotation.Nullable
+  private String productName = "";
+
+  public static final String SERIALIZED_NAME_SELLER_LOGO = "seller_logo";
+  @SerializedName(SERIALIZED_NAME_SELLER_LOGO)
+  @javax.annotation.Nullable
+  private String sellerLogo = "";
+
+  public static final String SERIALIZED_NAME_PHARMACY = "pharmacy";
+  @SerializedName(SERIALIZED_NAME_PHARMACY)
+  @javax.annotation.Nullable
+  private Boolean pharmacy;
+
+  public static final String SERIALIZED_NAME_AUCTION = "auction";
+  @SerializedName(SERIALIZED_NAME_AUCTION)
+  @javax.annotation.Nullable
+  private Boolean auction;
+
+  public static final String SERIALIZED_NAME_CATEGORY_ID = "category_id";
+  @SerializedName(SERIALIZED_NAME_CATEGORY_ID)
+  @javax.annotation.Nullable
+  private String categoryId = "";
+
+  public static final String SERIALIZED_NAME_CATEGORY_NAME = "category_name";
+  @SerializedName(SERIALIZED_NAME_CATEGORY_NAME)
+  @javax.annotation.Nullable
+  private String categoryName = "";
+
+  public static final String SERIALIZED_NAME_SHIPPING_COUNTRY = "shipping_country";
+  @SerializedName(SERIALIZED_NAME_SHIPPING_COUNTRY)
+  @javax.annotation.Nullable
+  private String shippingCountry = "";
+
+  public static final String SERIALIZED_NAME_GALLERY = "gallery";
+  @SerializedName(SERIALIZED_NAME_GALLERY)
+  @javax.annotation.Nullable
+  private List<AllegroGalleryImage> gallery = new ArrayList<>();
 
   public static final String SERIALIZED_NAME_SHIPPING_OPTIONS = "shipping_options";
   @SerializedName(SERIALIZED_NAME_SHIPPING_OPTIONS)
@@ -511,6 +553,166 @@ public class AllegroDetail {
 
   public void setParameters(@javax.annotation.Nonnull Map<String, List<String>> parameters) {
     this.parameters = parameters;
+  }
+
+
+  public AllegroDetail productName(@javax.annotation.Nullable String productName) {
+    this.productName = productName;
+    return this;
+  }
+
+  /**
+   * Get productName
+   * @return productName
+   */
+  @javax.annotation.Nullable
+  public String getProductName() {
+    return productName;
+  }
+
+  public void setProductName(@javax.annotation.Nullable String productName) {
+    this.productName = productName;
+  }
+
+
+  public AllegroDetail sellerLogo(@javax.annotation.Nullable String sellerLogo) {
+    this.sellerLogo = sellerLogo;
+    return this;
+  }
+
+  /**
+   * Get sellerLogo
+   * @return sellerLogo
+   */
+  @javax.annotation.Nullable
+  public String getSellerLogo() {
+    return sellerLogo;
+  }
+
+  public void setSellerLogo(@javax.annotation.Nullable String sellerLogo) {
+    this.sellerLogo = sellerLogo;
+  }
+
+
+  public AllegroDetail pharmacy(@javax.annotation.Nullable Boolean pharmacy) {
+    this.pharmacy = pharmacy;
+    return this;
+  }
+
+  /**
+   * Get pharmacy
+   * @return pharmacy
+   */
+  @javax.annotation.Nullable
+  public Boolean getPharmacy() {
+    return pharmacy;
+  }
+
+  public void setPharmacy(@javax.annotation.Nullable Boolean pharmacy) {
+    this.pharmacy = pharmacy;
+  }
+
+
+  public AllegroDetail auction(@javax.annotation.Nullable Boolean auction) {
+    this.auction = auction;
+    return this;
+  }
+
+  /**
+   * Get auction
+   * @return auction
+   */
+  @javax.annotation.Nullable
+  public Boolean getAuction() {
+    return auction;
+  }
+
+  public void setAuction(@javax.annotation.Nullable Boolean auction) {
+    this.auction = auction;
+  }
+
+
+  public AllegroDetail categoryId(@javax.annotation.Nullable String categoryId) {
+    this.categoryId = categoryId;
+    return this;
+  }
+
+  /**
+   * Get categoryId
+   * @return categoryId
+   */
+  @javax.annotation.Nullable
+  public String getCategoryId() {
+    return categoryId;
+  }
+
+  public void setCategoryId(@javax.annotation.Nullable String categoryId) {
+    this.categoryId = categoryId;
+  }
+
+
+  public AllegroDetail categoryName(@javax.annotation.Nullable String categoryName) {
+    this.categoryName = categoryName;
+    return this;
+  }
+
+  /**
+   * Get categoryName
+   * @return categoryName
+   */
+  @javax.annotation.Nullable
+  public String getCategoryName() {
+    return categoryName;
+  }
+
+  public void setCategoryName(@javax.annotation.Nullable String categoryName) {
+    this.categoryName = categoryName;
+  }
+
+
+  public AllegroDetail shippingCountry(@javax.annotation.Nullable String shippingCountry) {
+    this.shippingCountry = shippingCountry;
+    return this;
+  }
+
+  /**
+   * Get shippingCountry
+   * @return shippingCountry
+   */
+  @javax.annotation.Nullable
+  public String getShippingCountry() {
+    return shippingCountry;
+  }
+
+  public void setShippingCountry(@javax.annotation.Nullable String shippingCountry) {
+    this.shippingCountry = shippingCountry;
+  }
+
+
+  public AllegroDetail gallery(@javax.annotation.Nullable List<AllegroGalleryImage> gallery) {
+    this.gallery = gallery;
+    return this;
+  }
+
+  public AllegroDetail addGalleryItem(AllegroGalleryImage galleryItem) {
+    if (this.gallery == null) {
+      this.gallery = new ArrayList<>();
+    }
+    this.gallery.add(galleryItem);
+    return this;
+  }
+
+  /**
+   * Get gallery
+   * @return gallery
+   */
+  @javax.annotation.Nullable
+  public List<AllegroGalleryImage> getGallery() {
+    return gallery;
+  }
+
+  public void setGallery(@javax.annotation.Nullable List<AllegroGalleryImage> gallery) {
+    this.gallery = gallery;
   }
 
 
@@ -1181,6 +1383,14 @@ public class AllegroDetail {
         Objects.equals(this.rating, allegroDetail.rating) &&
         Objects.equals(this.ratingCount, allegroDetail.ratingCount) &&
         Objects.equals(this.parameters, allegroDetail.parameters) &&
+        Objects.equals(this.productName, allegroDetail.productName) &&
+        Objects.equals(this.sellerLogo, allegroDetail.sellerLogo) &&
+        Objects.equals(this.pharmacy, allegroDetail.pharmacy) &&
+        Objects.equals(this.auction, allegroDetail.auction) &&
+        Objects.equals(this.categoryId, allegroDetail.categoryId) &&
+        Objects.equals(this.categoryName, allegroDetail.categoryName) &&
+        Objects.equals(this.shippingCountry, allegroDetail.shippingCountry) &&
+        Objects.equals(this.gallery, allegroDetail.gallery) &&
         Objects.equals(this.shippingOptions, allegroDetail.shippingOptions) &&
         Objects.equals(this.returnPolicyUrl, allegroDetail.returnPolicyUrl) &&
         Objects.equals(this.returnPolicyCategory, allegroDetail.returnPolicyCategory) &&
@@ -1214,9 +1424,20 @@ public class AllegroDetail {
         Objects.equals(this.reviews, allegroDetail.reviews);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, shippingOptions, returnPolicyUrl, returnPolicyCategory, returnMethods, popularity, popularityTooltip, stockLabel, stockType, stockHidden, purchaseLimit, verifiedInternationalSeller, ratingLabel, reviewCount, deletedRatingCount, ratingDistribution, features, breadcrumbs, deliveryCostLabel, sellerUrl, privateSeller, market, gtin, brand, description, images, condition, availability, stock, returnDays, sellerRating, reviews);
+    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, productName, sellerLogo, pharmacy, auction, categoryId, categoryName, shippingCountry, gallery, shippingOptions, returnPolicyUrl, returnPolicyCategory, returnMethods, popularity, popularityTooltip, stockLabel, stockType, stockHidden, purchaseLimit, verifiedInternationalSeller, ratingLabel, reviewCount, deletedRatingCount, ratingDistribution, features, breadcrumbs, deliveryCostLabel, sellerUrl, privateSeller, market, gtin, brand, description, images, condition, availability, stock, returnDays, sellerRating, reviews);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -1235,6 +1456,14 @@ public class AllegroDetail {
     sb.append("    rating: ").append(toIndentedString(rating)).append("\n");
     sb.append("    ratingCount: ").append(toIndentedString(ratingCount)).append("\n");
     sb.append("    parameters: ").append(toIndentedString(parameters)).append("\n");
+    sb.append("    productName: ").append(toIndentedString(productName)).append("\n");
+    sb.append("    sellerLogo: ").append(toIndentedString(sellerLogo)).append("\n");
+    sb.append("    pharmacy: ").append(toIndentedString(pharmacy)).append("\n");
+    sb.append("    auction: ").append(toIndentedString(auction)).append("\n");
+    sb.append("    categoryId: ").append(toIndentedString(categoryId)).append("\n");
+    sb.append("    categoryName: ").append(toIndentedString(categoryName)).append("\n");
+    sb.append("    shippingCountry: ").append(toIndentedString(shippingCountry)).append("\n");
+    sb.append("    gallery: ").append(toIndentedString(gallery)).append("\n");
     sb.append("    shippingOptions: ").append(toIndentedString(shippingOptions)).append("\n");
     sb.append("    returnPolicyUrl: ").append(toIndentedString(returnPolicyUrl)).append("\n");
     sb.append("    returnPolicyCategory: ").append(toIndentedString(returnPolicyCategory)).append("\n");
@@ -1300,6 +1529,14 @@ public class AllegroDetail {
     openapiFields.add("rating");
     openapiFields.add("rating_count");
     openapiFields.add("parameters");
+    openapiFields.add("product_name");
+    openapiFields.add("seller_logo");
+    openapiFields.add("pharmacy");
+    openapiFields.add("auction");
+    openapiFields.add("category_id");
+    openapiFields.add("category_name");
+    openapiFields.add("shipping_country");
+    openapiFields.add("gallery");
     openapiFields.add("shipping_options");
     openapiFields.add("return_policy_url");
     openapiFields.add("return_policy_category");
@@ -1430,6 +1667,35 @@ public class AllegroDetail {
       }
       if (!jsonObj.get("seller_id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `seller_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("seller_id").toString()));
+      }
+      if ((jsonObj.get("product_name") != null && !jsonObj.get("product_name").isJsonNull()) && !jsonObj.get("product_name").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `product_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("product_name").toString()));
+      }
+      if ((jsonObj.get("seller_logo") != null && !jsonObj.get("seller_logo").isJsonNull()) && !jsonObj.get("seller_logo").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `seller_logo` to be a primitive type in the JSON string but got `%s`", jsonObj.get("seller_logo").toString()));
+      }
+      if ((jsonObj.get("category_id") != null && !jsonObj.get("category_id").isJsonNull()) && !jsonObj.get("category_id").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `category_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("category_id").toString()));
+      }
+      if ((jsonObj.get("category_name") != null && !jsonObj.get("category_name").isJsonNull()) && !jsonObj.get("category_name").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `category_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("category_name").toString()));
+      }
+      if ((jsonObj.get("shipping_country") != null && !jsonObj.get("shipping_country").isJsonNull()) && !jsonObj.get("shipping_country").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `shipping_country` to be a primitive type in the JSON string but got `%s`", jsonObj.get("shipping_country").toString()));
+      }
+      if (jsonObj.get("gallery") != null && !jsonObj.get("gallery").isJsonNull()) {
+        JsonArray jsonArraygallery = jsonObj.getAsJsonArray("gallery");
+        if (jsonArraygallery != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("gallery").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `gallery` to be an array in the JSON string but got `%s`", jsonObj.get("gallery").toString()));
+          }
+
+          // validate the optional field `gallery` (array)
+          for (int i = 0; i < jsonArraygallery.size(); i++) {
+            AllegroGalleryImage.validateJsonElement(jsonArraygallery.get(i));
+          };
+        }
       }
       // ensure the json data is an array
       if (!jsonObj.get("shipping_options").isJsonArray()) {

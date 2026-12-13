@@ -11,6 +11,8 @@
 |**body** | **String** |  |  |
 |**publishedAt** | **String** |  |  |
 |**publishedUtc** | **BigDecimal** |  |  |
+|**helpfulPercent** | **BigDecimal** |  |  [optional] |
+|**unhelpfulPercent** | **BigDecimal** |  |  [optional] |
 |**flags** | **List&lt;String&gt;** |  |  |
 |**translatedBody** | **String** |  |  |
 |**translatedPros** | **String** |  |  |

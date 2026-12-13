@@ -19,6 +19,13 @@
 |**rating** | **BigDecimal** |  |  |
 |**ratingCount** | **Integer** |  |  |
 |**parameters** | **Map&lt;String, List&lt;String&gt;&gt;** |  |  |
+|**largeImage** | **String** |  |  [optional] |
+|**bundleLabel** | **String** |  |  [optional] |
+|**variantsLabel** | **String** |  |  [optional] |
+|**dispatchLabels** | **List&lt;String&gt;** |  |  [optional] |
+|**smartLabels** | **List&lt;String&gt;** |  |  [optional] |
+|**energyLabelIcon** | **String** |  |  [optional] |
+|**promotionEmphasized** | **Boolean** |  |  [optional] |
 |**productName** | **String** |  |  |
 |**representativeOfferId** | **String** |  |  |
 |**productUrl** | **String** |  |  |

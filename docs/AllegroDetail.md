@@ -19,6 +19,14 @@
 |**rating** | **BigDecimal** |  |  |
 |**ratingCount** | **Integer** |  |  |
 |**parameters** | **Map&lt;String, List&lt;String&gt;&gt;** |  |  |
+|**productName** | **String** |  |  [optional] |
+|**sellerLogo** | **String** |  |  [optional] |
+|**pharmacy** | **Boolean** |  |  [optional] |
+|**auction** | **Boolean** |  |  [optional] |
+|**categoryId** | **String** |  |  [optional] |
+|**categoryName** | **String** |  |  [optional] |
+|**shippingCountry** | **String** |  |  [optional] |
+|**gallery** | [**List&lt;AllegroGalleryImage&gt;**](AllegroGalleryImage.md) |  |  [optional] |
 |**shippingOptions** | [**List&lt;AllegroShippingOption&gt;**](AllegroShippingOption.md) |  |  |
 |**returnPolicyUrl** | **String** |  |  |
 |**returnPolicyCategory** | **String** |  |  |

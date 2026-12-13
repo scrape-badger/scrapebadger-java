@@ -19,6 +19,7 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import com.scrapebadger.client.model.AllegroCategoryNode;
 import com.scrapebadger.client.model.AllegroItem;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -53,6 +54,11 @@ import com.scrapebadger.client.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.10.0")
 public class AllegroPage {
+  public static final String SERIALIZED_NAME_SUGGESTED_CATEGORY_PATH = "suggested_category_path";
+  @SerializedName(SERIALIZED_NAME_SUGGESTED_CATEGORY_PATH)
+  @javax.annotation.Nullable
+  private List<AllegroCategoryNode> suggestedCategoryPath = new ArrayList<>();
+
   public static final String SERIALIZED_NAME_SEARCH_PHRASE = "search_phrase";
   @SerializedName(SERIALIZED_NAME_SEARCH_PHRASE)
   @javax.annotation.Nonnull
@@ -120,6 +126,33 @@ public class AllegroPage {
 
   public AllegroPage() {
   }
+
+  public AllegroPage suggestedCategoryPath(@javax.annotation.Nullable List<AllegroCategoryNode> suggestedCategoryPath) {
+    this.suggestedCategoryPath = suggestedCategoryPath;
+    return this;
+  }
+
+  public AllegroPage addSuggestedCategoryPathItem(AllegroCategoryNode suggestedCategoryPathItem) {
+    if (this.suggestedCategoryPath == null) {
+      this.suggestedCategoryPath = new ArrayList<>();
+    }
+    this.suggestedCategoryPath.add(suggestedCategoryPathItem);
+    return this;
+  }
+
+  /**
+   * Localized suggested category hierarchy, from root to leaf.
+   * @return suggestedCategoryPath
+   */
+  @javax.annotation.Nullable
+  public List<AllegroCategoryNode> getSuggestedCategoryPath() {
+    return suggestedCategoryPath;
+  }
+
+  public void setSuggestedCategoryPath(@javax.annotation.Nullable List<AllegroCategoryNode> suggestedCategoryPath) {
+    this.suggestedCategoryPath = suggestedCategoryPath;
+  }
+
 
   public AllegroPage searchPhrase(@javax.annotation.Nonnull String searchPhrase) {
     this.searchPhrase = searchPhrase;
@@ -386,7 +419,8 @@ public class AllegroPage {
       return false;
     }
     AllegroPage allegroPage = (AllegroPage) o;
-    return Objects.equals(this.searchPhrase, allegroPage.searchPhrase) &&
+    return Objects.equals(this.suggestedCategoryPath, allegroPage.suggestedCategoryPath) &&
+        Objects.equals(this.searchPhrase, allegroPage.searchPhrase) &&
         Objects.equals(this.order, allegroPage.order) &&
         Objects.equals(this.availableCount, allegroPage.availableCount) &&
         Objects.equals(this.productsCount, allegroPage.productsCount) &&
@@ -403,13 +437,14 @@ public class AllegroPage {
 
   @Override
   public int hashCode() {
-    return Objects.hash(searchPhrase, order, availableCount, productsCount, appliedFiltersCount, productsListing, resultSetTooLarge, market, page, totalResults, totalPages, nextPage, items);
+    return Objects.hash(suggestedCategoryPath, searchPhrase, order, availableCount, productsCount, appliedFiltersCount, productsListing, resultSetTooLarge, market, page, totalResults, totalPages, nextPage, items);
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class AllegroPage {\n");
+    sb.append("    suggestedCategoryPath: ").append(toIndentedString(suggestedCategoryPath)).append("\n");
     sb.append("    searchPhrase: ").append(toIndentedString(searchPhrase)).append("\n");
     sb.append("    order: ").append(toIndentedString(order)).append("\n");
     sb.append("    availableCount: ").append(toIndentedString(availableCount)).append("\n");
@@ -445,6 +480,7 @@ public class AllegroPage {
   static {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
+    openapiFields.add("suggested_category_path");
     openapiFields.add("search_phrase");
     openapiFields.add("order");
     openapiFields.add("available_count");
@@ -504,6 +540,20 @@ public class AllegroPage {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if (jsonObj.get("suggested_category_path") != null && !jsonObj.get("suggested_category_path").isJsonNull()) {
+        JsonArray jsonArraysuggestedCategoryPath = jsonObj.getAsJsonArray("suggested_category_path");
+        if (jsonArraysuggestedCategoryPath != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("suggested_category_path").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `suggested_category_path` to be an array in the JSON string but got `%s`", jsonObj.get("suggested_category_path").toString()));
+          }
+
+          // validate the optional field `suggested_category_path` (array)
+          for (int i = 0; i < jsonArraysuggestedCategoryPath.size(); i++) {
+            AllegroCategoryNode.validateJsonElement(jsonArraysuggestedCategoryPath.get(i));
+          };
+        }
+      }
       if (!jsonObj.get("search_phrase").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `search_phrase` to be a primitive type in the JSON string but got `%s`", jsonObj.get("search_phrase").toString()));
       }

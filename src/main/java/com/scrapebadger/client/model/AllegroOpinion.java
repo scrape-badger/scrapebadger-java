@@ -24,6 +24,7 @@ import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -72,6 +73,16 @@ public class AllegroOpinion {
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nonnull
   private BigDecimal publishedUtc;
+
+  public static final String SERIALIZED_NAME_HELPFUL_PERCENT = "helpful_percent";
+  @SerializedName(SERIALIZED_NAME_HELPFUL_PERCENT)
+  @javax.annotation.Nullable
+  private BigDecimal helpfulPercent;
+
+  public static final String SERIALIZED_NAME_UNHELPFUL_PERCENT = "unhelpful_percent";
+  @SerializedName(SERIALIZED_NAME_UNHELPFUL_PERCENT)
+  @javax.annotation.Nullable
+  private BigDecimal unhelpfulPercent;
 
   public static final String SERIALIZED_NAME_FLAGS = "flags";
   @SerializedName(SERIALIZED_NAME_FLAGS)
@@ -214,6 +225,44 @@ public class AllegroOpinion {
 
   public void setPublishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
     this.publishedUtc = publishedUtc;
+  }
+
+
+  public AllegroOpinion helpfulPercent(@javax.annotation.Nullable BigDecimal helpfulPercent) {
+    this.helpfulPercent = helpfulPercent;
+    return this;
+  }
+
+  /**
+   * Get helpfulPercent
+   * @return helpfulPercent
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getHelpfulPercent() {
+    return helpfulPercent;
+  }
+
+  public void setHelpfulPercent(@javax.annotation.Nullable BigDecimal helpfulPercent) {
+    this.helpfulPercent = helpfulPercent;
+  }
+
+
+  public AllegroOpinion unhelpfulPercent(@javax.annotation.Nullable BigDecimal unhelpfulPercent) {
+    this.unhelpfulPercent = unhelpfulPercent;
+    return this;
+  }
+
+  /**
+   * Get unhelpfulPercent
+   * @return unhelpfulPercent
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getUnhelpfulPercent() {
+    return unhelpfulPercent;
+  }
+
+  public void setUnhelpfulPercent(@javax.annotation.Nullable BigDecimal unhelpfulPercent) {
+    this.unhelpfulPercent = unhelpfulPercent;
   }
 
 
@@ -486,6 +535,8 @@ public class AllegroOpinion {
         Objects.equals(this.body, allegroOpinion.body) &&
         Objects.equals(this.publishedAt, allegroOpinion.publishedAt) &&
         Objects.equals(this.publishedUtc, allegroOpinion.publishedUtc) &&
+        Objects.equals(this.helpfulPercent, allegroOpinion.helpfulPercent) &&
+        Objects.equals(this.unhelpfulPercent, allegroOpinion.unhelpfulPercent) &&
         Objects.equals(this.flags, allegroOpinion.flags) &&
         Objects.equals(this.translatedBody, allegroOpinion.translatedBody) &&
         Objects.equals(this.translatedPros, allegroOpinion.translatedPros) &&
@@ -501,9 +552,20 @@ public class AllegroOpinion {
         Objects.equals(this.unhelpful, allegroOpinion.unhelpful);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(rating, body, publishedAt, publishedUtc, flags, translatedBody, translatedPros, translatedCons, id, ratingPercent, pros, cons, language, source, seller, helpful, unhelpful);
+    return Objects.hash(rating, body, publishedAt, publishedUtc, helpfulPercent, unhelpfulPercent, flags, translatedBody, translatedPros, translatedCons, id, ratingPercent, pros, cons, language, source, seller, helpful, unhelpful);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -514,6 +576,8 @@ public class AllegroOpinion {
     sb.append("    body: ").append(toIndentedString(body)).append("\n");
     sb.append("    publishedAt: ").append(toIndentedString(publishedAt)).append("\n");
     sb.append("    publishedUtc: ").append(toIndentedString(publishedUtc)).append("\n");
+    sb.append("    helpfulPercent: ").append(toIndentedString(helpfulPercent)).append("\n");
+    sb.append("    unhelpfulPercent: ").append(toIndentedString(unhelpfulPercent)).append("\n");
     sb.append("    flags: ").append(toIndentedString(flags)).append("\n");
     sb.append("    translatedBody: ").append(toIndentedString(translatedBody)).append("\n");
     sb.append("    translatedPros: ").append(toIndentedString(translatedPros)).append("\n");
@@ -553,6 +617,8 @@ public class AllegroOpinion {
     openapiFields.add("body");
     openapiFields.add("published_at");
     openapiFields.add("published_utc");
+    openapiFields.add("helpful_percent");
+    openapiFields.add("unhelpful_percent");
     openapiFields.add("flags");
     openapiFields.add("translated_body");
     openapiFields.add("translated_pros");
