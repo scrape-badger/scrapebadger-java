@@ -19,11 +19,13 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroRatedOffer;
+import com.scrapebadger.client.model.AllegroSellerReply;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -39,6 +41,62 @@ public class AllegroRatingTest {
     @Test
     public void testAllegroRating() {
         // TODO: test AllegroRating
+    }
+
+    /**
+     * Test the property 'translatedComment'
+     */
+    @Test
+    public void translatedCommentTest() {
+        // TODO: test translatedComment
+    }
+
+    /**
+     * Test the property 'translationLanguage'
+     */
+    @Test
+    public void translationLanguageTest() {
+        // TODO: test translationLanguage
+    }
+
+    /**
+     * Test the property 'sellerReply'
+     */
+    @Test
+    public void sellerReplyTest() {
+        // TODO: test sellerReply
+    }
+
+    /**
+     * Test the property 'editedAt'
+     */
+    @Test
+    public void editedAtTest() {
+        // TODO: test editedAt
+    }
+
+    /**
+     * Test the property 'editedUtc'
+     */
+    @Test
+    public void editedUtcTest() {
+        // TODO: test editedUtc
+    }
+
+    /**
+     * Test the property 'exclusionCode'
+     */
+    @Test
+    public void exclusionCodeTest() {
+        // TODO: test exclusionCode
+    }
+
+    /**
+     * Test the property 'exclusionDescription'
+     */
+    @Test
+    public void exclusionDescriptionTest() {
+        // TODO: test exclusionDescription
     }
 
     /**

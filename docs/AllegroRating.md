@@ -7,6 +7,13 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**translatedComment** | **String** |  |  [optional] |
+|**translationLanguage** | **String** |  |  [optional] |
+|**sellerReply** | [**AllegroSellerReply**](AllegroSellerReply.md) |  |  [optional] |
+|**editedAt** | **String** |  |  [optional] |
+|**editedUtc** | **BigDecimal** |  |  [optional] |
+|**exclusionCode** | **String** |  |  [optional] |
+|**exclusionDescription** | **String** |  |  [optional] |
 |**id** | **String** |  |  |
 |**recommended** | **Boolean** |  |  |
 |**comment** | **String** |  |  |

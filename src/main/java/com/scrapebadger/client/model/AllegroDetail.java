@@ -122,6 +122,151 @@ public class AllegroDetail {
   @javax.annotation.Nonnull
   private Map<String, List<String>> parameters = new HashMap<>();
 
+  public static final String SERIALIZED_NAME_OFFER_STATUS = "offer_status";
+  @SerializedName(SERIALIZED_NAME_OFFER_STATUS)
+  @javax.annotation.Nullable
+  private String offerStatus = "";
+
+  public static final String SERIALIZED_NAME_ORIGINAL_TITLE = "original_title";
+  @SerializedName(SERIALIZED_NAME_ORIGINAL_TITLE)
+  @javax.annotation.Nullable
+  private String originalTitle = "";
+
+  public static final String SERIALIZED_NAME_BUY_NOW = "buy_now";
+  @SerializedName(SERIALIZED_NAME_BUY_NOW)
+  @javax.annotation.Nullable
+  private Boolean buyNow;
+
+  public static final String SERIALIZED_NAME_BUYER_COUNT = "buyer_count";
+  @SerializedName(SERIALIZED_NAME_BUYER_COUNT)
+  @javax.annotation.Nullable
+  private Integer buyerCount;
+
+  public static final String SERIALIZED_NAME_OFFER_COUNT = "offer_count";
+  @SerializedName(SERIALIZED_NAME_OFFER_COUNT)
+  @javax.annotation.Nullable
+  private Integer offerCount;
+
+  public static final String SERIALIZED_NAME_PRODUCT_OFFERS_URL = "product_offers_url";
+  @SerializedName(SERIALIZED_NAME_PRODUCT_OFFERS_URL)
+  @javax.annotation.Nullable
+  private String productOffersUrl = "";
+
+  public static final String SERIALIZED_NAME_DISPATCH_COUNTRY = "dispatch_country";
+  @SerializedName(SERIALIZED_NAME_DISPATCH_COUNTRY)
+  @javax.annotation.Nullable
+  private String dispatchCountry = "";
+
+  public static final String SERIALIZED_NAME_DISPATCH_COUNTRY_NAME = "dispatch_country_name";
+  @SerializedName(SERIALIZED_NAME_DISPATCH_COUNTRY_NAME)
+  @javax.annotation.Nullable
+  private String dispatchCountryName = "";
+
+  public static final String SERIALIZED_NAME_FOREIGN_DISPATCH = "foreign_dispatch";
+  @SerializedName(SERIALIZED_NAME_FOREIGN_DISPATCH)
+  @javax.annotation.Nullable
+  private Boolean foreignDispatch;
+
+  public static final String SERIALIZED_NAME_HANDLING_TIME_LABEL = "handling_time_label";
+  @SerializedName(SERIALIZED_NAME_HANDLING_TIME_LABEL)
+  @javax.annotation.Nullable
+  private String handlingTimeLabel = "";
+
+  public static final String SERIALIZED_NAME_CHEAPEST_DELIVERY_PRICE = "cheapest_delivery_price";
+  @SerializedName(SERIALIZED_NAME_CHEAPEST_DELIVERY_PRICE)
+  @javax.annotation.Nullable
+  private String cheapestDeliveryPrice;
+
+  public static final String SERIALIZED_NAME_PRICE_WITH_DELIVERY_LABEL = "price_with_delivery_label";
+  @SerializedName(SERIALIZED_NAME_PRICE_WITH_DELIVERY_LABEL)
+  @javax.annotation.Nullable
+  private String priceWithDeliveryLabel = "";
+
+  public static final String SERIALIZED_NAME_WARRANTY_PERIOD_LABEL = "warranty_period_label";
+  @SerializedName(SERIALIZED_NAME_WARRANTY_PERIOD_LABEL)
+  @javax.annotation.Nullable
+  private String warrantyPeriodLabel = "";
+
+  public static final String SERIALIZED_NAME_WARRANTY_TYPE_LABEL = "warranty_type_label";
+  @SerializedName(SERIALIZED_NAME_WARRANTY_TYPE_LABEL)
+  @javax.annotation.Nullable
+  private String warrantyTypeLabel = "";
+
+  public static final String SERIALIZED_NAME_IMPLIED_WARRANTY_PERIOD_LABEL = "implied_warranty_period_label";
+  @SerializedName(SERIALIZED_NAME_IMPLIED_WARRANTY_PERIOD_LABEL)
+  @javax.annotation.Nullable
+  private String impliedWarrantyPeriodLabel = "";
+
+  public static final String SERIALIZED_NAME_BUSINESS_IMPLIED_WARRANTY_PERIOD_LABEL = "business_implied_warranty_period_label";
+  @SerializedName(SERIALIZED_NAME_BUSINESS_IMPLIED_WARRANTY_PERIOD_LABEL)
+  @javax.annotation.Nullable
+  private String businessImpliedWarrantyPeriodLabel = "";
+
+  public static final String SERIALIZED_NAME_WITHDRAWAL_PERIOD_LABEL = "withdrawal_period_label";
+  @SerializedName(SERIALIZED_NAME_WITHDRAWAL_PERIOD_LABEL)
+  @javax.annotation.Nullable
+  private String withdrawalPeriodLabel = "";
+
+  public static final String SERIALIZED_NAME_RETURN_COST_LABEL = "return_cost_label";
+  @SerializedName(SERIALIZED_NAME_RETURN_COST_LABEL)
+  @javax.annotation.Nullable
+  private String returnCostLabel = "";
+
+  public static final String SERIALIZED_NAME_SELLER_COMPANY_VERIFIED = "seller_company_verified";
+  @SerializedName(SERIALIZED_NAME_SELLER_COMPANY_VERIFIED)
+  @javax.annotation.Nullable
+  private Boolean sellerCompanyVerified;
+
+  public static final String SERIALIZED_NAME_SELLER_POSITIVE_COUNT_LAST_YEAR = "seller_positive_count_last_year";
+  @SerializedName(SERIALIZED_NAME_SELLER_POSITIVE_COUNT_LAST_YEAR)
+  @javax.annotation.Nullable
+  private Integer sellerPositiveCountLastYear;
+
+  public static final String SERIALIZED_NAME_SELLER_NEGATIVE_COUNT_LAST_YEAR = "seller_negative_count_last_year";
+  @SerializedName(SERIALIZED_NAME_SELLER_NEGATIVE_COUNT_LAST_YEAR)
+  @javax.annotation.Nullable
+  private Integer sellerNegativeCountLastYear;
+
+  public static final String SERIALIZED_NAME_SELLER_POSITIVE_PERCENT_LAST_YEAR = "seller_positive_percent_last_year";
+  @SerializedName(SERIALIZED_NAME_SELLER_POSITIVE_PERCENT_LAST_YEAR)
+  @javax.annotation.Nullable
+  private BigDecimal sellerPositivePercentLastYear;
+
+  public static final String SERIALIZED_NAME_SELLER_NEGATIVE_PERCENT_LAST_YEAR = "seller_negative_percent_last_year";
+  @SerializedName(SERIALIZED_NAME_SELLER_NEGATIVE_PERCENT_LAST_YEAR)
+  @javax.annotation.Nullable
+  private BigDecimal sellerNegativePercentLastYear;
+
+  public static final String SERIALIZED_NAME_STARTED_AT = "started_at";
+  @SerializedName(SERIALIZED_NAME_STARTED_AT)
+  @javax.annotation.Nullable
+  private String startedAt;
+
+  public static final String SERIALIZED_NAME_STARTED_UTC = "started_utc";
+  @SerializedName(SERIALIZED_NAME_STARTED_UTC)
+  @javax.annotation.Nullable
+  private BigDecimal startedUtc;
+
+  public static final String SERIALIZED_NAME_ENDING_AT = "ending_at";
+  @SerializedName(SERIALIZED_NAME_ENDING_AT)
+  @javax.annotation.Nullable
+  private String endingAt;
+
+  public static final String SERIALIZED_NAME_ENDING_UTC = "ending_utc";
+  @SerializedName(SERIALIZED_NAME_ENDING_UTC)
+  @javax.annotation.Nullable
+  private BigDecimal endingUtc;
+
+  public static final String SERIALIZED_NAME_ENDED_AT = "ended_at";
+  @SerializedName(SERIALIZED_NAME_ENDED_AT)
+  @javax.annotation.Nullable
+  private String endedAt;
+
+  public static final String SERIALIZED_NAME_ENDED_UTC = "ended_utc";
+  @SerializedName(SERIALIZED_NAME_ENDED_UTC)
+  @javax.annotation.Nullable
+  private BigDecimal endedUtc;
+
   public static final String SERIALIZED_NAME_PRODUCT_NAME = "product_name";
   @SerializedName(SERIALIZED_NAME_PRODUCT_NAME)
   @javax.annotation.Nullable
@@ -553,6 +698,557 @@ public class AllegroDetail {
 
   public void setParameters(@javax.annotation.Nonnull Map<String, List<String>> parameters) {
     this.parameters = parameters;
+  }
+
+
+  public AllegroDetail offerStatus(@javax.annotation.Nullable String offerStatus) {
+    this.offerStatus = offerStatus;
+    return this;
+  }
+
+  /**
+   * Get offerStatus
+   * @return offerStatus
+   */
+  @javax.annotation.Nullable
+  public String getOfferStatus() {
+    return offerStatus;
+  }
+
+  public void setOfferStatus(@javax.annotation.Nullable String offerStatus) {
+    this.offerStatus = offerStatus;
+  }
+
+
+  public AllegroDetail originalTitle(@javax.annotation.Nullable String originalTitle) {
+    this.originalTitle = originalTitle;
+    return this;
+  }
+
+  /**
+   * Get originalTitle
+   * @return originalTitle
+   */
+  @javax.annotation.Nullable
+  public String getOriginalTitle() {
+    return originalTitle;
+  }
+
+  public void setOriginalTitle(@javax.annotation.Nullable String originalTitle) {
+    this.originalTitle = originalTitle;
+  }
+
+
+  public AllegroDetail buyNow(@javax.annotation.Nullable Boolean buyNow) {
+    this.buyNow = buyNow;
+    return this;
+  }
+
+  /**
+   * Get buyNow
+   * @return buyNow
+   */
+  @javax.annotation.Nullable
+  public Boolean getBuyNow() {
+    return buyNow;
+  }
+
+  public void setBuyNow(@javax.annotation.Nullable Boolean buyNow) {
+    this.buyNow = buyNow;
+  }
+
+
+  public AllegroDetail buyerCount(@javax.annotation.Nullable Integer buyerCount) {
+    this.buyerCount = buyerCount;
+    return this;
+  }
+
+  /**
+   * Get buyerCount
+   * @return buyerCount
+   */
+  @javax.annotation.Nullable
+  public Integer getBuyerCount() {
+    return buyerCount;
+  }
+
+  public void setBuyerCount(@javax.annotation.Nullable Integer buyerCount) {
+    this.buyerCount = buyerCount;
+  }
+
+
+  public AllegroDetail offerCount(@javax.annotation.Nullable Integer offerCount) {
+    this.offerCount = offerCount;
+    return this;
+  }
+
+  /**
+   * Get offerCount
+   * @return offerCount
+   */
+  @javax.annotation.Nullable
+  public Integer getOfferCount() {
+    return offerCount;
+  }
+
+  public void setOfferCount(@javax.annotation.Nullable Integer offerCount) {
+    this.offerCount = offerCount;
+  }
+
+
+  public AllegroDetail productOffersUrl(@javax.annotation.Nullable String productOffersUrl) {
+    this.productOffersUrl = productOffersUrl;
+    return this;
+  }
+
+  /**
+   * Get productOffersUrl
+   * @return productOffersUrl
+   */
+  @javax.annotation.Nullable
+  public String getProductOffersUrl() {
+    return productOffersUrl;
+  }
+
+  public void setProductOffersUrl(@javax.annotation.Nullable String productOffersUrl) {
+    this.productOffersUrl = productOffersUrl;
+  }
+
+
+  public AllegroDetail dispatchCountry(@javax.annotation.Nullable String dispatchCountry) {
+    this.dispatchCountry = dispatchCountry;
+    return this;
+  }
+
+  /**
+   * Get dispatchCountry
+   * @return dispatchCountry
+   */
+  @javax.annotation.Nullable
+  public String getDispatchCountry() {
+    return dispatchCountry;
+  }
+
+  public void setDispatchCountry(@javax.annotation.Nullable String dispatchCountry) {
+    this.dispatchCountry = dispatchCountry;
+  }
+
+
+  public AllegroDetail dispatchCountryName(@javax.annotation.Nullable String dispatchCountryName) {
+    this.dispatchCountryName = dispatchCountryName;
+    return this;
+  }
+
+  /**
+   * Get dispatchCountryName
+   * @return dispatchCountryName
+   */
+  @javax.annotation.Nullable
+  public String getDispatchCountryName() {
+    return dispatchCountryName;
+  }
+
+  public void setDispatchCountryName(@javax.annotation.Nullable String dispatchCountryName) {
+    this.dispatchCountryName = dispatchCountryName;
+  }
+
+
+  public AllegroDetail foreignDispatch(@javax.annotation.Nullable Boolean foreignDispatch) {
+    this.foreignDispatch = foreignDispatch;
+    return this;
+  }
+
+  /**
+   * Get foreignDispatch
+   * @return foreignDispatch
+   */
+  @javax.annotation.Nullable
+  public Boolean getForeignDispatch() {
+    return foreignDispatch;
+  }
+
+  public void setForeignDispatch(@javax.annotation.Nullable Boolean foreignDispatch) {
+    this.foreignDispatch = foreignDispatch;
+  }
+
+
+  public AllegroDetail handlingTimeLabel(@javax.annotation.Nullable String handlingTimeLabel) {
+    this.handlingTimeLabel = handlingTimeLabel;
+    return this;
+  }
+
+  /**
+   * Get handlingTimeLabel
+   * @return handlingTimeLabel
+   */
+  @javax.annotation.Nullable
+  public String getHandlingTimeLabel() {
+    return handlingTimeLabel;
+  }
+
+  public void setHandlingTimeLabel(@javax.annotation.Nullable String handlingTimeLabel) {
+    this.handlingTimeLabel = handlingTimeLabel;
+  }
+
+
+  public AllegroDetail cheapestDeliveryPrice(@javax.annotation.Nullable String cheapestDeliveryPrice) {
+    this.cheapestDeliveryPrice = cheapestDeliveryPrice;
+    return this;
+  }
+
+  /**
+   * Get cheapestDeliveryPrice
+   * @return cheapestDeliveryPrice
+   */
+  @javax.annotation.Nullable
+  public String getCheapestDeliveryPrice() {
+    return cheapestDeliveryPrice;
+  }
+
+  public void setCheapestDeliveryPrice(@javax.annotation.Nullable String cheapestDeliveryPrice) {
+    this.cheapestDeliveryPrice = cheapestDeliveryPrice;
+  }
+
+
+  public AllegroDetail priceWithDeliveryLabel(@javax.annotation.Nullable String priceWithDeliveryLabel) {
+    this.priceWithDeliveryLabel = priceWithDeliveryLabel;
+    return this;
+  }
+
+  /**
+   * Get priceWithDeliveryLabel
+   * @return priceWithDeliveryLabel
+   */
+  @javax.annotation.Nullable
+  public String getPriceWithDeliveryLabel() {
+    return priceWithDeliveryLabel;
+  }
+
+  public void setPriceWithDeliveryLabel(@javax.annotation.Nullable String priceWithDeliveryLabel) {
+    this.priceWithDeliveryLabel = priceWithDeliveryLabel;
+  }
+
+
+  public AllegroDetail warrantyPeriodLabel(@javax.annotation.Nullable String warrantyPeriodLabel) {
+    this.warrantyPeriodLabel = warrantyPeriodLabel;
+    return this;
+  }
+
+  /**
+   * Get warrantyPeriodLabel
+   * @return warrantyPeriodLabel
+   */
+  @javax.annotation.Nullable
+  public String getWarrantyPeriodLabel() {
+    return warrantyPeriodLabel;
+  }
+
+  public void setWarrantyPeriodLabel(@javax.annotation.Nullable String warrantyPeriodLabel) {
+    this.warrantyPeriodLabel = warrantyPeriodLabel;
+  }
+
+
+  public AllegroDetail warrantyTypeLabel(@javax.annotation.Nullable String warrantyTypeLabel) {
+    this.warrantyTypeLabel = warrantyTypeLabel;
+    return this;
+  }
+
+  /**
+   * Get warrantyTypeLabel
+   * @return warrantyTypeLabel
+   */
+  @javax.annotation.Nullable
+  public String getWarrantyTypeLabel() {
+    return warrantyTypeLabel;
+  }
+
+  public void setWarrantyTypeLabel(@javax.annotation.Nullable String warrantyTypeLabel) {
+    this.warrantyTypeLabel = warrantyTypeLabel;
+  }
+
+
+  public AllegroDetail impliedWarrantyPeriodLabel(@javax.annotation.Nullable String impliedWarrantyPeriodLabel) {
+    this.impliedWarrantyPeriodLabel = impliedWarrantyPeriodLabel;
+    return this;
+  }
+
+  /**
+   * Get impliedWarrantyPeriodLabel
+   * @return impliedWarrantyPeriodLabel
+   */
+  @javax.annotation.Nullable
+  public String getImpliedWarrantyPeriodLabel() {
+    return impliedWarrantyPeriodLabel;
+  }
+
+  public void setImpliedWarrantyPeriodLabel(@javax.annotation.Nullable String impliedWarrantyPeriodLabel) {
+    this.impliedWarrantyPeriodLabel = impliedWarrantyPeriodLabel;
+  }
+
+
+  public AllegroDetail businessImpliedWarrantyPeriodLabel(@javax.annotation.Nullable String businessImpliedWarrantyPeriodLabel) {
+    this.businessImpliedWarrantyPeriodLabel = businessImpliedWarrantyPeriodLabel;
+    return this;
+  }
+
+  /**
+   * Get businessImpliedWarrantyPeriodLabel
+   * @return businessImpliedWarrantyPeriodLabel
+   */
+  @javax.annotation.Nullable
+  public String getBusinessImpliedWarrantyPeriodLabel() {
+    return businessImpliedWarrantyPeriodLabel;
+  }
+
+  public void setBusinessImpliedWarrantyPeriodLabel(@javax.annotation.Nullable String businessImpliedWarrantyPeriodLabel) {
+    this.businessImpliedWarrantyPeriodLabel = businessImpliedWarrantyPeriodLabel;
+  }
+
+
+  public AllegroDetail withdrawalPeriodLabel(@javax.annotation.Nullable String withdrawalPeriodLabel) {
+    this.withdrawalPeriodLabel = withdrawalPeriodLabel;
+    return this;
+  }
+
+  /**
+   * Get withdrawalPeriodLabel
+   * @return withdrawalPeriodLabel
+   */
+  @javax.annotation.Nullable
+  public String getWithdrawalPeriodLabel() {
+    return withdrawalPeriodLabel;
+  }
+
+  public void setWithdrawalPeriodLabel(@javax.annotation.Nullable String withdrawalPeriodLabel) {
+    this.withdrawalPeriodLabel = withdrawalPeriodLabel;
+  }
+
+
+  public AllegroDetail returnCostLabel(@javax.annotation.Nullable String returnCostLabel) {
+    this.returnCostLabel = returnCostLabel;
+    return this;
+  }
+
+  /**
+   * Get returnCostLabel
+   * @return returnCostLabel
+   */
+  @javax.annotation.Nullable
+  public String getReturnCostLabel() {
+    return returnCostLabel;
+  }
+
+  public void setReturnCostLabel(@javax.annotation.Nullable String returnCostLabel) {
+    this.returnCostLabel = returnCostLabel;
+  }
+
+
+  public AllegroDetail sellerCompanyVerified(@javax.annotation.Nullable Boolean sellerCompanyVerified) {
+    this.sellerCompanyVerified = sellerCompanyVerified;
+    return this;
+  }
+
+  /**
+   * Get sellerCompanyVerified
+   * @return sellerCompanyVerified
+   */
+  @javax.annotation.Nullable
+  public Boolean getSellerCompanyVerified() {
+    return sellerCompanyVerified;
+  }
+
+  public void setSellerCompanyVerified(@javax.annotation.Nullable Boolean sellerCompanyVerified) {
+    this.sellerCompanyVerified = sellerCompanyVerified;
+  }
+
+
+  public AllegroDetail sellerPositiveCountLastYear(@javax.annotation.Nullable Integer sellerPositiveCountLastYear) {
+    this.sellerPositiveCountLastYear = sellerPositiveCountLastYear;
+    return this;
+  }
+
+  /**
+   * Get sellerPositiveCountLastYear
+   * @return sellerPositiveCountLastYear
+   */
+  @javax.annotation.Nullable
+  public Integer getSellerPositiveCountLastYear() {
+    return sellerPositiveCountLastYear;
+  }
+
+  public void setSellerPositiveCountLastYear(@javax.annotation.Nullable Integer sellerPositiveCountLastYear) {
+    this.sellerPositiveCountLastYear = sellerPositiveCountLastYear;
+  }
+
+
+  public AllegroDetail sellerNegativeCountLastYear(@javax.annotation.Nullable Integer sellerNegativeCountLastYear) {
+    this.sellerNegativeCountLastYear = sellerNegativeCountLastYear;
+    return this;
+  }
+
+  /**
+   * Get sellerNegativeCountLastYear
+   * @return sellerNegativeCountLastYear
+   */
+  @javax.annotation.Nullable
+  public Integer getSellerNegativeCountLastYear() {
+    return sellerNegativeCountLastYear;
+  }
+
+  public void setSellerNegativeCountLastYear(@javax.annotation.Nullable Integer sellerNegativeCountLastYear) {
+    this.sellerNegativeCountLastYear = sellerNegativeCountLastYear;
+  }
+
+
+  public AllegroDetail sellerPositivePercentLastYear(@javax.annotation.Nullable BigDecimal sellerPositivePercentLastYear) {
+    this.sellerPositivePercentLastYear = sellerPositivePercentLastYear;
+    return this;
+  }
+
+  /**
+   * Get sellerPositivePercentLastYear
+   * @return sellerPositivePercentLastYear
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getSellerPositivePercentLastYear() {
+    return sellerPositivePercentLastYear;
+  }
+
+  public void setSellerPositivePercentLastYear(@javax.annotation.Nullable BigDecimal sellerPositivePercentLastYear) {
+    this.sellerPositivePercentLastYear = sellerPositivePercentLastYear;
+  }
+
+
+  public AllegroDetail sellerNegativePercentLastYear(@javax.annotation.Nullable BigDecimal sellerNegativePercentLastYear) {
+    this.sellerNegativePercentLastYear = sellerNegativePercentLastYear;
+    return this;
+  }
+
+  /**
+   * Get sellerNegativePercentLastYear
+   * @return sellerNegativePercentLastYear
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getSellerNegativePercentLastYear() {
+    return sellerNegativePercentLastYear;
+  }
+
+  public void setSellerNegativePercentLastYear(@javax.annotation.Nullable BigDecimal sellerNegativePercentLastYear) {
+    this.sellerNegativePercentLastYear = sellerNegativePercentLastYear;
+  }
+
+
+  public AllegroDetail startedAt(@javax.annotation.Nullable String startedAt) {
+    this.startedAt = startedAt;
+    return this;
+  }
+
+  /**
+   * Get startedAt
+   * @return startedAt
+   */
+  @javax.annotation.Nullable
+  public String getStartedAt() {
+    return startedAt;
+  }
+
+  public void setStartedAt(@javax.annotation.Nullable String startedAt) {
+    this.startedAt = startedAt;
+  }
+
+
+  public AllegroDetail startedUtc(@javax.annotation.Nullable BigDecimal startedUtc) {
+    this.startedUtc = startedUtc;
+    return this;
+  }
+
+  /**
+   * Get startedUtc
+   * @return startedUtc
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getStartedUtc() {
+    return startedUtc;
+  }
+
+  public void setStartedUtc(@javax.annotation.Nullable BigDecimal startedUtc) {
+    this.startedUtc = startedUtc;
+  }
+
+
+  public AllegroDetail endingAt(@javax.annotation.Nullable String endingAt) {
+    this.endingAt = endingAt;
+    return this;
+  }
+
+  /**
+   * Get endingAt
+   * @return endingAt
+   */
+  @javax.annotation.Nullable
+  public String getEndingAt() {
+    return endingAt;
+  }
+
+  public void setEndingAt(@javax.annotation.Nullable String endingAt) {
+    this.endingAt = endingAt;
+  }
+
+
+  public AllegroDetail endingUtc(@javax.annotation.Nullable BigDecimal endingUtc) {
+    this.endingUtc = endingUtc;
+    return this;
+  }
+
+  /**
+   * Get endingUtc
+   * @return endingUtc
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getEndingUtc() {
+    return endingUtc;
+  }
+
+  public void setEndingUtc(@javax.annotation.Nullable BigDecimal endingUtc) {
+    this.endingUtc = endingUtc;
+  }
+
+
+  public AllegroDetail endedAt(@javax.annotation.Nullable String endedAt) {
+    this.endedAt = endedAt;
+    return this;
+  }
+
+  /**
+   * Get endedAt
+   * @return endedAt
+   */
+  @javax.annotation.Nullable
+  public String getEndedAt() {
+    return endedAt;
+  }
+
+  public void setEndedAt(@javax.annotation.Nullable String endedAt) {
+    this.endedAt = endedAt;
+  }
+
+
+  public AllegroDetail endedUtc(@javax.annotation.Nullable BigDecimal endedUtc) {
+    this.endedUtc = endedUtc;
+    return this;
+  }
+
+  /**
+   * Get endedUtc
+   * @return endedUtc
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getEndedUtc() {
+    return endedUtc;
+  }
+
+  public void setEndedUtc(@javax.annotation.Nullable BigDecimal endedUtc) {
+    this.endedUtc = endedUtc;
   }
 
 
@@ -1383,6 +2079,35 @@ public class AllegroDetail {
         Objects.equals(this.rating, allegroDetail.rating) &&
         Objects.equals(this.ratingCount, allegroDetail.ratingCount) &&
         Objects.equals(this.parameters, allegroDetail.parameters) &&
+        Objects.equals(this.offerStatus, allegroDetail.offerStatus) &&
+        Objects.equals(this.originalTitle, allegroDetail.originalTitle) &&
+        Objects.equals(this.buyNow, allegroDetail.buyNow) &&
+        Objects.equals(this.buyerCount, allegroDetail.buyerCount) &&
+        Objects.equals(this.offerCount, allegroDetail.offerCount) &&
+        Objects.equals(this.productOffersUrl, allegroDetail.productOffersUrl) &&
+        Objects.equals(this.dispatchCountry, allegroDetail.dispatchCountry) &&
+        Objects.equals(this.dispatchCountryName, allegroDetail.dispatchCountryName) &&
+        Objects.equals(this.foreignDispatch, allegroDetail.foreignDispatch) &&
+        Objects.equals(this.handlingTimeLabel, allegroDetail.handlingTimeLabel) &&
+        Objects.equals(this.cheapestDeliveryPrice, allegroDetail.cheapestDeliveryPrice) &&
+        Objects.equals(this.priceWithDeliveryLabel, allegroDetail.priceWithDeliveryLabel) &&
+        Objects.equals(this.warrantyPeriodLabel, allegroDetail.warrantyPeriodLabel) &&
+        Objects.equals(this.warrantyTypeLabel, allegroDetail.warrantyTypeLabel) &&
+        Objects.equals(this.impliedWarrantyPeriodLabel, allegroDetail.impliedWarrantyPeriodLabel) &&
+        Objects.equals(this.businessImpliedWarrantyPeriodLabel, allegroDetail.businessImpliedWarrantyPeriodLabel) &&
+        Objects.equals(this.withdrawalPeriodLabel, allegroDetail.withdrawalPeriodLabel) &&
+        Objects.equals(this.returnCostLabel, allegroDetail.returnCostLabel) &&
+        Objects.equals(this.sellerCompanyVerified, allegroDetail.sellerCompanyVerified) &&
+        Objects.equals(this.sellerPositiveCountLastYear, allegroDetail.sellerPositiveCountLastYear) &&
+        Objects.equals(this.sellerNegativeCountLastYear, allegroDetail.sellerNegativeCountLastYear) &&
+        Objects.equals(this.sellerPositivePercentLastYear, allegroDetail.sellerPositivePercentLastYear) &&
+        Objects.equals(this.sellerNegativePercentLastYear, allegroDetail.sellerNegativePercentLastYear) &&
+        Objects.equals(this.startedAt, allegroDetail.startedAt) &&
+        Objects.equals(this.startedUtc, allegroDetail.startedUtc) &&
+        Objects.equals(this.endingAt, allegroDetail.endingAt) &&
+        Objects.equals(this.endingUtc, allegroDetail.endingUtc) &&
+        Objects.equals(this.endedAt, allegroDetail.endedAt) &&
+        Objects.equals(this.endedUtc, allegroDetail.endedUtc) &&
         Objects.equals(this.productName, allegroDetail.productName) &&
         Objects.equals(this.sellerLogo, allegroDetail.sellerLogo) &&
         Objects.equals(this.pharmacy, allegroDetail.pharmacy) &&
@@ -1430,7 +2155,7 @@ public class AllegroDetail {
 
   @Override
   public int hashCode() {
-    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, productName, sellerLogo, pharmacy, auction, categoryId, categoryName, shippingCountry, gallery, shippingOptions, returnPolicyUrl, returnPolicyCategory, returnMethods, popularity, popularityTooltip, stockLabel, stockType, stockHidden, purchaseLimit, verifiedInternationalSeller, ratingLabel, reviewCount, deletedRatingCount, ratingDistribution, features, breadcrumbs, deliveryCostLabel, sellerUrl, privateSeller, market, gtin, brand, description, images, condition, availability, stock, returnDays, sellerRating, reviews);
+    return Objects.hash(offerId, productId, title, url, price, currency, seller, sellerId, superSeller, rating, ratingCount, parameters, offerStatus, originalTitle, buyNow, buyerCount, offerCount, productOffersUrl, dispatchCountry, dispatchCountryName, foreignDispatch, handlingTimeLabel, cheapestDeliveryPrice, priceWithDeliveryLabel, warrantyPeriodLabel, warrantyTypeLabel, impliedWarrantyPeriodLabel, businessImpliedWarrantyPeriodLabel, withdrawalPeriodLabel, returnCostLabel, sellerCompanyVerified, sellerPositiveCountLastYear, sellerNegativeCountLastYear, sellerPositivePercentLastYear, sellerNegativePercentLastYear, startedAt, startedUtc, endingAt, endingUtc, endedAt, endedUtc, productName, sellerLogo, pharmacy, auction, categoryId, categoryName, shippingCountry, gallery, shippingOptions, returnPolicyUrl, returnPolicyCategory, returnMethods, popularity, popularityTooltip, stockLabel, stockType, stockHidden, purchaseLimit, verifiedInternationalSeller, ratingLabel, reviewCount, deletedRatingCount, ratingDistribution, features, breadcrumbs, deliveryCostLabel, sellerUrl, privateSeller, market, gtin, brand, description, images, condition, availability, stock, returnDays, sellerRating, reviews);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -1456,6 +2181,35 @@ public class AllegroDetail {
     sb.append("    rating: ").append(toIndentedString(rating)).append("\n");
     sb.append("    ratingCount: ").append(toIndentedString(ratingCount)).append("\n");
     sb.append("    parameters: ").append(toIndentedString(parameters)).append("\n");
+    sb.append("    offerStatus: ").append(toIndentedString(offerStatus)).append("\n");
+    sb.append("    originalTitle: ").append(toIndentedString(originalTitle)).append("\n");
+    sb.append("    buyNow: ").append(toIndentedString(buyNow)).append("\n");
+    sb.append("    buyerCount: ").append(toIndentedString(buyerCount)).append("\n");
+    sb.append("    offerCount: ").append(toIndentedString(offerCount)).append("\n");
+    sb.append("    productOffersUrl: ").append(toIndentedString(productOffersUrl)).append("\n");
+    sb.append("    dispatchCountry: ").append(toIndentedString(dispatchCountry)).append("\n");
+    sb.append("    dispatchCountryName: ").append(toIndentedString(dispatchCountryName)).append("\n");
+    sb.append("    foreignDispatch: ").append(toIndentedString(foreignDispatch)).append("\n");
+    sb.append("    handlingTimeLabel: ").append(toIndentedString(handlingTimeLabel)).append("\n");
+    sb.append("    cheapestDeliveryPrice: ").append(toIndentedString(cheapestDeliveryPrice)).append("\n");
+    sb.append("    priceWithDeliveryLabel: ").append(toIndentedString(priceWithDeliveryLabel)).append("\n");
+    sb.append("    warrantyPeriodLabel: ").append(toIndentedString(warrantyPeriodLabel)).append("\n");
+    sb.append("    warrantyTypeLabel: ").append(toIndentedString(warrantyTypeLabel)).append("\n");
+    sb.append("    impliedWarrantyPeriodLabel: ").append(toIndentedString(impliedWarrantyPeriodLabel)).append("\n");
+    sb.append("    businessImpliedWarrantyPeriodLabel: ").append(toIndentedString(businessImpliedWarrantyPeriodLabel)).append("\n");
+    sb.append("    withdrawalPeriodLabel: ").append(toIndentedString(withdrawalPeriodLabel)).append("\n");
+    sb.append("    returnCostLabel: ").append(toIndentedString(returnCostLabel)).append("\n");
+    sb.append("    sellerCompanyVerified: ").append(toIndentedString(sellerCompanyVerified)).append("\n");
+    sb.append("    sellerPositiveCountLastYear: ").append(toIndentedString(sellerPositiveCountLastYear)).append("\n");
+    sb.append("    sellerNegativeCountLastYear: ").append(toIndentedString(sellerNegativeCountLastYear)).append("\n");
+    sb.append("    sellerPositivePercentLastYear: ").append(toIndentedString(sellerPositivePercentLastYear)).append("\n");
+    sb.append("    sellerNegativePercentLastYear: ").append(toIndentedString(sellerNegativePercentLastYear)).append("\n");
+    sb.append("    startedAt: ").append(toIndentedString(startedAt)).append("\n");
+    sb.append("    startedUtc: ").append(toIndentedString(startedUtc)).append("\n");
+    sb.append("    endingAt: ").append(toIndentedString(endingAt)).append("\n");
+    sb.append("    endingUtc: ").append(toIndentedString(endingUtc)).append("\n");
+    sb.append("    endedAt: ").append(toIndentedString(endedAt)).append("\n");
+    sb.append("    endedUtc: ").append(toIndentedString(endedUtc)).append("\n");
     sb.append("    productName: ").append(toIndentedString(productName)).append("\n");
     sb.append("    sellerLogo: ").append(toIndentedString(sellerLogo)).append("\n");
     sb.append("    pharmacy: ").append(toIndentedString(pharmacy)).append("\n");
@@ -1529,6 +2283,35 @@ public class AllegroDetail {
     openapiFields.add("rating");
     openapiFields.add("rating_count");
     openapiFields.add("parameters");
+    openapiFields.add("offer_status");
+    openapiFields.add("original_title");
+    openapiFields.add("buy_now");
+    openapiFields.add("buyer_count");
+    openapiFields.add("offer_count");
+    openapiFields.add("product_offers_url");
+    openapiFields.add("dispatch_country");
+    openapiFields.add("dispatch_country_name");
+    openapiFields.add("foreign_dispatch");
+    openapiFields.add("handling_time_label");
+    openapiFields.add("cheapest_delivery_price");
+    openapiFields.add("price_with_delivery_label");
+    openapiFields.add("warranty_period_label");
+    openapiFields.add("warranty_type_label");
+    openapiFields.add("implied_warranty_period_label");
+    openapiFields.add("business_implied_warranty_period_label");
+    openapiFields.add("withdrawal_period_label");
+    openapiFields.add("return_cost_label");
+    openapiFields.add("seller_company_verified");
+    openapiFields.add("seller_positive_count_last_year");
+    openapiFields.add("seller_negative_count_last_year");
+    openapiFields.add("seller_positive_percent_last_year");
+    openapiFields.add("seller_negative_percent_last_year");
+    openapiFields.add("started_at");
+    openapiFields.add("started_utc");
+    openapiFields.add("ending_at");
+    openapiFields.add("ending_utc");
+    openapiFields.add("ended_at");
+    openapiFields.add("ended_utc");
     openapiFields.add("product_name");
     openapiFields.add("seller_logo");
     openapiFields.add("pharmacy");
@@ -1667,6 +2450,57 @@ public class AllegroDetail {
       }
       if (!jsonObj.get("seller_id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `seller_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("seller_id").toString()));
+      }
+      if ((jsonObj.get("offer_status") != null && !jsonObj.get("offer_status").isJsonNull()) && !jsonObj.get("offer_status").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `offer_status` to be a primitive type in the JSON string but got `%s`", jsonObj.get("offer_status").toString()));
+      }
+      if ((jsonObj.get("original_title") != null && !jsonObj.get("original_title").isJsonNull()) && !jsonObj.get("original_title").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `original_title` to be a primitive type in the JSON string but got `%s`", jsonObj.get("original_title").toString()));
+      }
+      if ((jsonObj.get("product_offers_url") != null && !jsonObj.get("product_offers_url").isJsonNull()) && !jsonObj.get("product_offers_url").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `product_offers_url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("product_offers_url").toString()));
+      }
+      if ((jsonObj.get("dispatch_country") != null && !jsonObj.get("dispatch_country").isJsonNull()) && !jsonObj.get("dispatch_country").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `dispatch_country` to be a primitive type in the JSON string but got `%s`", jsonObj.get("dispatch_country").toString()));
+      }
+      if ((jsonObj.get("dispatch_country_name") != null && !jsonObj.get("dispatch_country_name").isJsonNull()) && !jsonObj.get("dispatch_country_name").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `dispatch_country_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("dispatch_country_name").toString()));
+      }
+      if ((jsonObj.get("handling_time_label") != null && !jsonObj.get("handling_time_label").isJsonNull()) && !jsonObj.get("handling_time_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `handling_time_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("handling_time_label").toString()));
+      }
+      if ((jsonObj.get("cheapest_delivery_price") != null && !jsonObj.get("cheapest_delivery_price").isJsonNull()) && !jsonObj.get("cheapest_delivery_price").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `cheapest_delivery_price` to be a primitive type in the JSON string but got `%s`", jsonObj.get("cheapest_delivery_price").toString()));
+      }
+      if ((jsonObj.get("price_with_delivery_label") != null && !jsonObj.get("price_with_delivery_label").isJsonNull()) && !jsonObj.get("price_with_delivery_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `price_with_delivery_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("price_with_delivery_label").toString()));
+      }
+      if ((jsonObj.get("warranty_period_label") != null && !jsonObj.get("warranty_period_label").isJsonNull()) && !jsonObj.get("warranty_period_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `warranty_period_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("warranty_period_label").toString()));
+      }
+      if ((jsonObj.get("warranty_type_label") != null && !jsonObj.get("warranty_type_label").isJsonNull()) && !jsonObj.get("warranty_type_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `warranty_type_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("warranty_type_label").toString()));
+      }
+      if ((jsonObj.get("implied_warranty_period_label") != null && !jsonObj.get("implied_warranty_period_label").isJsonNull()) && !jsonObj.get("implied_warranty_period_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `implied_warranty_period_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("implied_warranty_period_label").toString()));
+      }
+      if ((jsonObj.get("business_implied_warranty_period_label") != null && !jsonObj.get("business_implied_warranty_period_label").isJsonNull()) && !jsonObj.get("business_implied_warranty_period_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `business_implied_warranty_period_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("business_implied_warranty_period_label").toString()));
+      }
+      if ((jsonObj.get("withdrawal_period_label") != null && !jsonObj.get("withdrawal_period_label").isJsonNull()) && !jsonObj.get("withdrawal_period_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `withdrawal_period_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("withdrawal_period_label").toString()));
+      }
+      if ((jsonObj.get("return_cost_label") != null && !jsonObj.get("return_cost_label").isJsonNull()) && !jsonObj.get("return_cost_label").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `return_cost_label` to be a primitive type in the JSON string but got `%s`", jsonObj.get("return_cost_label").toString()));
+      }
+      if ((jsonObj.get("started_at") != null && !jsonObj.get("started_at").isJsonNull()) && !jsonObj.get("started_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `started_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("started_at").toString()));
+      }
+      if ((jsonObj.get("ending_at") != null && !jsonObj.get("ending_at").isJsonNull()) && !jsonObj.get("ending_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `ending_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ending_at").toString()));
+      }
+      if ((jsonObj.get("ended_at") != null && !jsonObj.get("ended_at").isJsonNull()) && !jsonObj.get("ended_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `ended_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ended_at").toString()));
       }
       if ((jsonObj.get("product_name") != null && !jsonObj.get("product_name").isJsonNull()) && !jsonObj.get("product_name").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `product_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("product_name").toString()));

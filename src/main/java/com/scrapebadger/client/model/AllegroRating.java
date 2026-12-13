@@ -20,11 +20,13 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroRatedOffer;
+import com.scrapebadger.client.model.AllegroSellerReply;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -54,6 +56,41 @@ import com.scrapebadger.client.JSON;
  */
 @javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", comments = "Generator version: 7.10.0")
 public class AllegroRating {
+  public static final String SERIALIZED_NAME_TRANSLATED_COMMENT = "translated_comment";
+  @SerializedName(SERIALIZED_NAME_TRANSLATED_COMMENT)
+  @javax.annotation.Nullable
+  private String translatedComment = "";
+
+  public static final String SERIALIZED_NAME_TRANSLATION_LANGUAGE = "translation_language";
+  @SerializedName(SERIALIZED_NAME_TRANSLATION_LANGUAGE)
+  @javax.annotation.Nullable
+  private String translationLanguage = "";
+
+  public static final String SERIALIZED_NAME_SELLER_REPLY = "seller_reply";
+  @SerializedName(SERIALIZED_NAME_SELLER_REPLY)
+  @javax.annotation.Nullable
+  private AllegroSellerReply sellerReply;
+
+  public static final String SERIALIZED_NAME_EDITED_AT = "edited_at";
+  @SerializedName(SERIALIZED_NAME_EDITED_AT)
+  @javax.annotation.Nullable
+  private String editedAt;
+
+  public static final String SERIALIZED_NAME_EDITED_UTC = "edited_utc";
+  @SerializedName(SERIALIZED_NAME_EDITED_UTC)
+  @javax.annotation.Nullable
+  private BigDecimal editedUtc;
+
+  public static final String SERIALIZED_NAME_EXCLUSION_CODE = "exclusion_code";
+  @SerializedName(SERIALIZED_NAME_EXCLUSION_CODE)
+  @javax.annotation.Nullable
+  private String exclusionCode = "";
+
+  public static final String SERIALIZED_NAME_EXCLUSION_DESCRIPTION = "exclusion_description";
+  @SerializedName(SERIALIZED_NAME_EXCLUSION_DESCRIPTION)
+  @javax.annotation.Nullable
+  private String exclusionDescription = "";
+
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
@@ -116,6 +153,139 @@ public class AllegroRating {
 
   public AllegroRating() {
   }
+
+  public AllegroRating translatedComment(@javax.annotation.Nullable String translatedComment) {
+    this.translatedComment = translatedComment;
+    return this;
+  }
+
+  /**
+   * Get translatedComment
+   * @return translatedComment
+   */
+  @javax.annotation.Nullable
+  public String getTranslatedComment() {
+    return translatedComment;
+  }
+
+  public void setTranslatedComment(@javax.annotation.Nullable String translatedComment) {
+    this.translatedComment = translatedComment;
+  }
+
+
+  public AllegroRating translationLanguage(@javax.annotation.Nullable String translationLanguage) {
+    this.translationLanguage = translationLanguage;
+    return this;
+  }
+
+  /**
+   * Get translationLanguage
+   * @return translationLanguage
+   */
+  @javax.annotation.Nullable
+  public String getTranslationLanguage() {
+    return translationLanguage;
+  }
+
+  public void setTranslationLanguage(@javax.annotation.Nullable String translationLanguage) {
+    this.translationLanguage = translationLanguage;
+  }
+
+
+  public AllegroRating sellerReply(@javax.annotation.Nullable AllegroSellerReply sellerReply) {
+    this.sellerReply = sellerReply;
+    return this;
+  }
+
+  /**
+   * Get sellerReply
+   * @return sellerReply
+   */
+  @javax.annotation.Nullable
+  public AllegroSellerReply getSellerReply() {
+    return sellerReply;
+  }
+
+  public void setSellerReply(@javax.annotation.Nullable AllegroSellerReply sellerReply) {
+    this.sellerReply = sellerReply;
+  }
+
+
+  public AllegroRating editedAt(@javax.annotation.Nullable String editedAt) {
+    this.editedAt = editedAt;
+    return this;
+  }
+
+  /**
+   * Get editedAt
+   * @return editedAt
+   */
+  @javax.annotation.Nullable
+  public String getEditedAt() {
+    return editedAt;
+  }
+
+  public void setEditedAt(@javax.annotation.Nullable String editedAt) {
+    this.editedAt = editedAt;
+  }
+
+
+  public AllegroRating editedUtc(@javax.annotation.Nullable BigDecimal editedUtc) {
+    this.editedUtc = editedUtc;
+    return this;
+  }
+
+  /**
+   * Get editedUtc
+   * @return editedUtc
+   */
+  @javax.annotation.Nullable
+  public BigDecimal getEditedUtc() {
+    return editedUtc;
+  }
+
+  public void setEditedUtc(@javax.annotation.Nullable BigDecimal editedUtc) {
+    this.editedUtc = editedUtc;
+  }
+
+
+  public AllegroRating exclusionCode(@javax.annotation.Nullable String exclusionCode) {
+    this.exclusionCode = exclusionCode;
+    return this;
+  }
+
+  /**
+   * Get exclusionCode
+   * @return exclusionCode
+   */
+  @javax.annotation.Nullable
+  public String getExclusionCode() {
+    return exclusionCode;
+  }
+
+  public void setExclusionCode(@javax.annotation.Nullable String exclusionCode) {
+    this.exclusionCode = exclusionCode;
+  }
+
+
+  public AllegroRating exclusionDescription(@javax.annotation.Nullable String exclusionDescription) {
+    this.exclusionDescription = exclusionDescription;
+    return this;
+  }
+
+  /**
+   * Get exclusionDescription
+   * @return exclusionDescription
+   */
+  @javax.annotation.Nullable
+  public String getExclusionDescription() {
+    return exclusionDescription;
+  }
+
+  public void setExclusionDescription(@javax.annotation.Nullable String exclusionDescription) {
+    this.exclusionDescription = exclusionDescription;
+  }
+
 
   public AllegroRating id(@javax.annotation.Nonnull String id) {
     this.id = id;
@@ -371,7 +541,14 @@ public class AllegroRating {
       return false;
     }
     AllegroRating allegroRating = (AllegroRating) o;
-    return Objects.equals(this.id, allegroRating.id) &&
+    return Objects.equals(this.translatedComment, allegroRating.translatedComment) &&
+        Objects.equals(this.translationLanguage, allegroRating.translationLanguage) &&
+        Objects.equals(this.sellerReply, allegroRating.sellerReply) &&
+        Objects.equals(this.editedAt, allegroRating.editedAt) &&
+        Objects.equals(this.editedUtc, allegroRating.editedUtc) &&
+        Objects.equals(this.exclusionCode, allegroRating.exclusionCode) &&
+        Objects.equals(this.exclusionDescription, allegroRating.exclusionDescription) &&
+        Objects.equals(this.id, allegroRating.id) &&
         Objects.equals(this.recommended, allegroRating.recommended) &&
         Objects.equals(this.comment, allegroRating.comment) &&
         Objects.equals(this.language, allegroRating.language) &&
@@ -385,15 +562,33 @@ public class AllegroRating {
         Objects.equals(this.updatedUtc, allegroRating.updatedUtc);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(id, recommended, comment, language, ratedAgain, excluded, reasons, offers, createdAt, createdUtc, updatedAt, updatedUtc);
+    return Objects.hash(translatedComment, translationLanguage, sellerReply, editedAt, editedUtc, exclusionCode, exclusionDescription, id, recommended, comment, language, ratedAgain, excluded, reasons, offers, createdAt, createdUtc, updatedAt, updatedUtc);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class AllegroRating {\n");
+    sb.append("    translatedComment: ").append(toIndentedString(translatedComment)).append("\n");
+    sb.append("    translationLanguage: ").append(toIndentedString(translationLanguage)).append("\n");
+    sb.append("    sellerReply: ").append(toIndentedString(sellerReply)).append("\n");
+    sb.append("    editedAt: ").append(toIndentedString(editedAt)).append("\n");
+    sb.append("    editedUtc: ").append(toIndentedString(editedUtc)).append("\n");
+    sb.append("    exclusionCode: ").append(toIndentedString(exclusionCode)).append("\n");
+    sb.append("    exclusionDescription: ").append(toIndentedString(exclusionDescription)).append("\n");
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    recommended: ").append(toIndentedString(recommended)).append("\n");
     sb.append("    comment: ").append(toIndentedString(comment)).append("\n");
@@ -428,6 +623,13 @@ public class AllegroRating {
   static {
     // a set of all properties/fields (JSON key names)
     openapiFields = new HashSet<String>();
+    openapiFields.add("translated_comment");
+    openapiFields.add("translation_language");
+    openapiFields.add("seller_reply");
+    openapiFields.add("edited_at");
+    openapiFields.add("edited_utc");
+    openapiFields.add("exclusion_code");
+    openapiFields.add("exclusion_description");
     openapiFields.add("id");
     openapiFields.add("recommended");
     openapiFields.add("comment");
@@ -485,6 +687,25 @@ public class AllegroRating {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
+      if ((jsonObj.get("translated_comment") != null && !jsonObj.get("translated_comment").isJsonNull()) && !jsonObj.get("translated_comment").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `translated_comment` to be a primitive type in the JSON string but got `%s`", jsonObj.get("translated_comment").toString()));
+      }
+      if ((jsonObj.get("translation_language") != null && !jsonObj.get("translation_language").isJsonNull()) && !jsonObj.get("translation_language").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `translation_language` to be a primitive type in the JSON string but got `%s`", jsonObj.get("translation_language").toString()));
+      }
+      // validate the optional field `seller_reply`
+      if (jsonObj.get("seller_reply") != null && !jsonObj.get("seller_reply").isJsonNull()) {
+        AllegroSellerReply.validateJsonElement(jsonObj.get("seller_reply"));
+      }
+      if ((jsonObj.get("edited_at") != null && !jsonObj.get("edited_at").isJsonNull()) && !jsonObj.get("edited_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `edited_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("edited_at").toString()));
+      }
+      if ((jsonObj.get("exclusion_code") != null && !jsonObj.get("exclusion_code").isJsonNull()) && !jsonObj.get("exclusion_code").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `exclusion_code` to be a primitive type in the JSON string but got `%s`", jsonObj.get("exclusion_code").toString()));
+      }
+      if ((jsonObj.get("exclusion_description") != null && !jsonObj.get("exclusion_description").isJsonNull()) && !jsonObj.get("exclusion_description").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `exclusion_description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("exclusion_description").toString()));
+      }
       if (!jsonObj.get("id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("id").toString()));
       }

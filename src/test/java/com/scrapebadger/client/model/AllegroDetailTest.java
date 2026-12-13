@@ -146,6 +146,238 @@ public class AllegroDetailTest {
     }
 
     /**
+     * Test the property 'offerStatus'
+     */
+    @Test
+    public void offerStatusTest() {
+        // TODO: test offerStatus
+    }
+
+    /**
+     * Test the property 'originalTitle'
+     */
+    @Test
+    public void originalTitleTest() {
+        // TODO: test originalTitle
+    }
+
+    /**
+     * Test the property 'buyNow'
+     */
+    @Test
+    public void buyNowTest() {
+        // TODO: test buyNow
+    }
+
+    /**
+     * Test the property 'buyerCount'
+     */
+    @Test
+    public void buyerCountTest() {
+        // TODO: test buyerCount
+    }
+
+    /**
+     * Test the property 'offerCount'
+     */
+    @Test
+    public void offerCountTest() {
+        // TODO: test offerCount
+    }
+
+    /**
+     * Test the property 'productOffersUrl'
+     */
+    @Test
+    public void productOffersUrlTest() {
+        // TODO: test productOffersUrl
+    }
+
+    /**
+     * Test the property 'dispatchCountry'
+     */
+    @Test
+    public void dispatchCountryTest() {
+        // TODO: test dispatchCountry
+    }
+
+    /**
+     * Test the property 'dispatchCountryName'
+     */
+    @Test
+    public void dispatchCountryNameTest() {
+        // TODO: test dispatchCountryName
+    }
+
+    /**
+     * Test the property 'foreignDispatch'
+     */
+    @Test
+    public void foreignDispatchTest() {
+        // TODO: test foreignDispatch
+    }
+
+    /**
+     * Test the property 'handlingTimeLabel'
+     */
+    @Test
+    public void handlingTimeLabelTest() {
+        // TODO: test handlingTimeLabel
+    }
+
+    /**
+     * Test the property 'cheapestDeliveryPrice'
+     */
+    @Test
+    public void cheapestDeliveryPriceTest() {
+        // TODO: test cheapestDeliveryPrice
+    }
+
+    /**
+     * Test the property 'priceWithDeliveryLabel'
+     */
+    @Test
+    public void priceWithDeliveryLabelTest() {
+        // TODO: test priceWithDeliveryLabel
+    }
+
+    /**
+     * Test the property 'warrantyPeriodLabel'
+     */
+    @Test
+    public void warrantyPeriodLabelTest() {
+        // TODO: test warrantyPeriodLabel
+    }
+
+    /**
+     * Test the property 'warrantyTypeLabel'
+     */
+    @Test
+    public void warrantyTypeLabelTest() {
+        // TODO: test warrantyTypeLabel
+    }
+
+    /**
+     * Test the property 'impliedWarrantyPeriodLabel'
+     */
+    @Test
+    public void impliedWarrantyPeriodLabelTest() {
+        // TODO: test impliedWarrantyPeriodLabel
+    }
+
+    /**
+     * Test the property 'businessImpliedWarrantyPeriodLabel'
+     */
+    @Test
+    public void businessImpliedWarrantyPeriodLabelTest() {
+        // TODO: test businessImpliedWarrantyPeriodLabel
+    }
+
+    /**
+     * Test the property 'withdrawalPeriodLabel'
+     */
+    @Test
+    public void withdrawalPeriodLabelTest() {
+        // TODO: test withdrawalPeriodLabel
+    }
+
+    /**
+     * Test the property 'returnCostLabel'
+     */
+    @Test
+    public void returnCostLabelTest() {
+        // TODO: test returnCostLabel
+    }
+
+    /**
+     * Test the property 'sellerCompanyVerified'
+     */
+    @Test
+    public void sellerCompanyVerifiedTest() {
+        // TODO: test sellerCompanyVerified
+    }
+
+    /**
+     * Test the property 'sellerPositiveCountLastYear'
+     */
+    @Test
+    public void sellerPositiveCountLastYearTest() {
+        // TODO: test sellerPositiveCountLastYear
+    }
+
+    /**
+     * Test the property 'sellerNegativeCountLastYear'
+     */
+    @Test
+    public void sellerNegativeCountLastYearTest() {
+        // TODO: test sellerNegativeCountLastYear
+    }
+
+    /**
+     * Test the property 'sellerPositivePercentLastYear'
+     */
+    @Test
+    public void sellerPositivePercentLastYearTest() {
+        // TODO: test sellerPositivePercentLastYear
+    }
+
+    /**
+     * Test the property 'sellerNegativePercentLastYear'
+     */
+    @Test
+    public void sellerNegativePercentLastYearTest() {
+        // TODO: test sellerNegativePercentLastYear
+    }
+
+    /**
+     * Test the property 'startedAt'
+     */
+    @Test
+    public void startedAtTest() {
+        // TODO: test startedAt
+    }
+
+    /**
+     * Test the property 'startedUtc'
+     */
+    @Test
+    public void startedUtcTest() {
+        // TODO: test startedUtc
+    }
+
+    /**
+     * Test the property 'endingAt'
+     */
+    @Test
+    public void endingAtTest() {
+        // TODO: test endingAt
+    }
+
+    /**
+     * Test the property 'endingUtc'
+     */
+    @Test
+    public void endingUtcTest() {
+        // TODO: test endingUtc
+    }
+
+    /**
+     * Test the property 'endedAt'
+     */
+    @Test
+    public void endedAtTest() {
+        // TODO: test endedAt
+    }
+
+    /**
+     * Test the property 'endedUtc'
+     */
+    @Test
+    public void endedUtcTest() {
+        // TODO: test endedUtc
+    }
+
+    /**
      * Test the property 'productName'
      */
     @Test

@@ -33,6 +33,7 @@ docs/AllegroRatings.md
 docs/AllegroRepresentativeOffer.md
 docs/AllegroReview.md
 docs/AllegroReviews.md
+docs/AllegroSellerReply.md
 docs/AllegroSellerSummary.md
 docs/AllegroShippingOption.md
 docs/AllegroShop.md
@@ -416,6 +417,7 @@ src/main/java/com/scrapebadger/client/model/AllegroRatings.java
 src/main/java/com/scrapebadger/client/model/AllegroRepresentativeOffer.java
 src/main/java/com/scrapebadger/client/model/AllegroReview.java
 src/main/java/com/scrapebadger/client/model/AllegroReviews.java
+src/main/java/com/scrapebadger/client/model/AllegroSellerReply.java
 src/main/java/com/scrapebadger/client/model/AllegroSellerSummary.java
 src/main/java/com/scrapebadger/client/model/AllegroShippingOption.java
 src/main/java/com/scrapebadger/client/model/AllegroShop.java
@@ -718,6 +720,7 @@ src/test/java/com/scrapebadger/client/model/AllegroRatingsTest.java
 src/test/java/com/scrapebadger/client/model/AllegroRepresentativeOfferTest.java
 src/test/java/com/scrapebadger/client/model/AllegroReviewTest.java
 src/test/java/com/scrapebadger/client/model/AllegroReviewsTest.java
+src/test/java/com/scrapebadger/client/model/AllegroSellerReplyTest.java
 src/test/java/com/scrapebadger/client/model/AllegroSellerSummaryTest.java
 src/test/java/com/scrapebadger/client/model/AllegroShippingOptionTest.java
 src/test/java/com/scrapebadger/client/model/AllegroShopTabTest.java

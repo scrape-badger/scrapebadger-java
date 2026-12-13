@@ -19,6 +19,35 @@
 |**rating** | **BigDecimal** |  |  |
 |**ratingCount** | **Integer** |  |  |
 |**parameters** | **Map&lt;String, List&lt;String&gt;&gt;** |  |  |
+|**offerStatus** | **String** |  |  [optional] |
+|**originalTitle** | **String** |  |  [optional] |
+|**buyNow** | **Boolean** |  |  [optional] |
+|**buyerCount** | **Integer** |  |  [optional] |
+|**offerCount** | **Integer** |  |  [optional] |
+|**productOffersUrl** | **String** |  |  [optional] |
+|**dispatchCountry** | **String** |  |  [optional] |
+|**dispatchCountryName** | **String** |  |  [optional] |
+|**foreignDispatch** | **Boolean** |  |  [optional] |
+|**handlingTimeLabel** | **String** |  |  [optional] |
+|**cheapestDeliveryPrice** | **String** |  |  [optional] |
+|**priceWithDeliveryLabel** | **String** |  |  [optional] |
+|**warrantyPeriodLabel** | **String** |  |  [optional] |
+|**warrantyTypeLabel** | **String** |  |  [optional] |
+|**impliedWarrantyPeriodLabel** | **String** |  |  [optional] |
+|**businessImpliedWarrantyPeriodLabel** | **String** |  |  [optional] |
+|**withdrawalPeriodLabel** | **String** |  |  [optional] |
+|**returnCostLabel** | **String** |  |  [optional] |
+|**sellerCompanyVerified** | **Boolean** |  |  [optional] |
+|**sellerPositiveCountLastYear** | **Integer** |  |  [optional] |
+|**sellerNegativeCountLastYear** | **Integer** |  |  [optional] |
+|**sellerPositivePercentLastYear** | **BigDecimal** |  |  [optional] |
+|**sellerNegativePercentLastYear** | **BigDecimal** |  |  [optional] |
+|**startedAt** | **String** |  |  [optional] |
+|**startedUtc** | **BigDecimal** |  |  [optional] |
+|**endingAt** | **String** |  |  [optional] |
+|**endingUtc** | **BigDecimal** |  |  [optional] |
+|**endedAt** | **String** |  |  [optional] |
+|**endedUtc** | **BigDecimal** |  |  [optional] |
 |**productName** | **String** |  |  [optional] |
 |**sellerLogo** | **String** |  |  [optional] |
 |**pharmacy** | **Boolean** |  |  [optional] |
