@@ -18,6 +18,7 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import com.scrapebadger.client.model.AllegroFeatureMention;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -71,6 +72,14 @@ public class AllegroOpinionTest {
     @Test
     public void publishedUtcTest() {
         // TODO: test publishedUtc
+    }
+
+    /**
+     * Test the property 'featureMentions'
+     */
+    @Test
+    public void featureMentionsTest() {
+        // TODO: test featureMentions
     }
 
     /**

@@ -11,6 +11,7 @@
 |**body** | **String** |  |  |
 |**publishedAt** | **String** |  |  |
 |**publishedUtc** | **BigDecimal** |  |  |
+|**featureMentions** | [**List&lt;AllegroFeatureMention&gt;**](AllegroFeatureMention.md) |  |  [optional] |
 |**helpfulPercent** | **BigDecimal** |  |  [optional] |
 |**unhelpfulPercent** | **BigDecimal** |  |  [optional] |
 |**flags** | **List&lt;String&gt;** |  |  |

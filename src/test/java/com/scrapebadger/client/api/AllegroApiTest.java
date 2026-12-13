@@ -18,6 +18,7 @@ import com.scrapebadger.client.model.AllegroDetail;
 import com.scrapebadger.client.model.AllegroOpinions;
 import com.scrapebadger.client.model.AllegroPage;
 import com.scrapebadger.client.model.AllegroRatings;
+import com.scrapebadger.client.model.AllegroRepresentativeOffer;
 import com.scrapebadger.client.model.AllegroReviews;
 import com.scrapebadger.client.model.AllegroSellerSummary;
 import com.scrapebadger.client.model.AllegroShop;
@@ -138,6 +139,28 @@ public class AllegroApiTest {
     }
 
     /**
+     * Get representative offer
+     *
+     * Resolve the offer selected by Allegro for this product and market. 5 credits. A missing offer returns 404 at no charge.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void allegroGetRepresentativeOfferTest() throws ApiException {
+        String productId = null;
+        String market = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        AllegroRepresentativeOffer response = api.allegroGetRepresentativeOffer(productId, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get seller offers
      *
      * Browse the inventory of a seller by their Allegro login. 5 credits. Empty lists are free.
@@ -232,7 +255,7 @@ public class AllegroApiTest {
     /**
      * List product reviews
      *
-     * Page through product reviews by UUID with star filters, pros, cons and feature sentiment. 5 credits. Empty lists are free.
+     * Page through product reviews by UUID. Filter by rating or feature and sentiment. Sort by newest or most helpful. 5 credits. Empty lists are free.
      *
      * @throws ApiException if the Api call fails
      */
@@ -242,6 +265,9 @@ public class AllegroApiTest {
         String market = null;
         Integer page = null;
         Integer rating = null;
+        String sort = null;
+        String featureId = null;
+        String sentiment = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -249,7 +275,7 @@ public class AllegroApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        AllegroOpinions response = api.allegroListProductReviews(productId, market, page, rating, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        AllegroOpinions response = api.allegroListProductReviews(productId, market, page, rating, sort, featureId, sentiment, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

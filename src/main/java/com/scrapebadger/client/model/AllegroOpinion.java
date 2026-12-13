@@ -19,6 +19,7 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
+import com.scrapebadger.client.model.AllegroFeatureMention;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -73,6 +74,11 @@ public class AllegroOpinion {
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nonnull
   private BigDecimal publishedUtc;
+
+  public static final String SERIALIZED_NAME_FEATURE_MENTIONS = "feature_mentions";
+  @SerializedName(SERIALIZED_NAME_FEATURE_MENTIONS)
+  @javax.annotation.Nullable
+  private List<AllegroFeatureMention> featureMentions = new ArrayList<>();
 
   public static final String SERIALIZED_NAME_HELPFUL_PERCENT = "helpful_percent";
   @SerializedName(SERIALIZED_NAME_HELPFUL_PERCENT)
@@ -225,6 +231,33 @@ public class AllegroOpinion {
 
   public void setPublishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
     this.publishedUtc = publishedUtc;
+  }
+
+
+  public AllegroOpinion featureMentions(@javax.annotation.Nullable List<AllegroFeatureMention> featureMentions) {
+    this.featureMentions = featureMentions;
+    return this;
+  }
+
+  public AllegroOpinion addFeatureMentionsItem(AllegroFeatureMention featureMentionsItem) {
+    if (this.featureMentions == null) {
+      this.featureMentions = new ArrayList<>();
+    }
+    this.featureMentions.add(featureMentionsItem);
+    return this;
+  }
+
+  /**
+   * Get featureMentions
+   * @return featureMentions
+   */
+  @javax.annotation.Nullable
+  public List<AllegroFeatureMention> getFeatureMentions() {
+    return featureMentions;
+  }
+
+  public void setFeatureMentions(@javax.annotation.Nullable List<AllegroFeatureMention> featureMentions) {
+    this.featureMentions = featureMentions;
   }
 
 
@@ -535,6 +568,7 @@ public class AllegroOpinion {
         Objects.equals(this.body, allegroOpinion.body) &&
         Objects.equals(this.publishedAt, allegroOpinion.publishedAt) &&
         Objects.equals(this.publishedUtc, allegroOpinion.publishedUtc) &&
+        Objects.equals(this.featureMentions, allegroOpinion.featureMentions) &&
         Objects.equals(this.helpfulPercent, allegroOpinion.helpfulPercent) &&
         Objects.equals(this.unhelpfulPercent, allegroOpinion.unhelpfulPercent) &&
         Objects.equals(this.flags, allegroOpinion.flags) &&
@@ -558,7 +592,7 @@ public class AllegroOpinion {
 
   @Override
   public int hashCode() {
-    return Objects.hash(rating, body, publishedAt, publishedUtc, helpfulPercent, unhelpfulPercent, flags, translatedBody, translatedPros, translatedCons, id, ratingPercent, pros, cons, language, source, seller, helpful, unhelpful);
+    return Objects.hash(rating, body, publishedAt, publishedUtc, featureMentions, helpfulPercent, unhelpfulPercent, flags, translatedBody, translatedPros, translatedCons, id, ratingPercent, pros, cons, language, source, seller, helpful, unhelpful);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -576,6 +610,7 @@ public class AllegroOpinion {
     sb.append("    body: ").append(toIndentedString(body)).append("\n");
     sb.append("    publishedAt: ").append(toIndentedString(publishedAt)).append("\n");
     sb.append("    publishedUtc: ").append(toIndentedString(publishedUtc)).append("\n");
+    sb.append("    featureMentions: ").append(toIndentedString(featureMentions)).append("\n");
     sb.append("    helpfulPercent: ").append(toIndentedString(helpfulPercent)).append("\n");
     sb.append("    unhelpfulPercent: ").append(toIndentedString(unhelpfulPercent)).append("\n");
     sb.append("    flags: ").append(toIndentedString(flags)).append("\n");
@@ -617,6 +652,7 @@ public class AllegroOpinion {
     openapiFields.add("body");
     openapiFields.add("published_at");
     openapiFields.add("published_utc");
+    openapiFields.add("feature_mentions");
     openapiFields.add("helpful_percent");
     openapiFields.add("unhelpful_percent");
     openapiFields.add("flags");
@@ -687,6 +723,20 @@ public class AllegroOpinion {
       }
       if (!jsonObj.get("published_at").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `published_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("published_at").toString()));
+      }
+      if (jsonObj.get("feature_mentions") != null && !jsonObj.get("feature_mentions").isJsonNull()) {
+        JsonArray jsonArrayfeatureMentions = jsonObj.getAsJsonArray("feature_mentions");
+        if (jsonArrayfeatureMentions != null) {
+          // ensure the json data is an array
+          if (!jsonObj.get("feature_mentions").isJsonArray()) {
+            throw new IllegalArgumentException(String.format("Expected the field `feature_mentions` to be an array in the JSON string but got `%s`", jsonObj.get("feature_mentions").toString()));
+          }
+
+          // validate the optional field `feature_mentions` (array)
+          for (int i = 0; i < jsonArrayfeatureMentions.size(); i++) {
+            AllegroFeatureMention.validateJsonElement(jsonArrayfeatureMentions.get(i));
+          };
+        }
       }
       // ensure the required json array is present
       if (jsonObj.get("flags") == null) {
