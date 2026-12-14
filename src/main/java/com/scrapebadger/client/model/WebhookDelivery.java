@@ -180,7 +180,7 @@ public class WebhookDelivery {
   }
 
   /**
-   * Path of the call, e.g. &#x60;/v1/perplexity/ask&#x60; (never its query).
+   * Path of the call, e.g. &#x60;/v1/chatgpt/ask&#x60; (never its query).
    * @return endpoint
    */
   @javax.annotation.Nonnull

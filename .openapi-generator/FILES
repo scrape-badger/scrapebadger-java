@@ -197,7 +197,6 @@ docs/PageAge.md
 docs/PageFetched.md
 docs/PageFetchedAt.md
 docs/PageFetchedUtc.md
-docs/PerplexityApi.md
 docs/PortalApiRoutersV1AsosSearchResponse.md
 docs/PortalApiRoutersV1TrustpilotSearchResponse.md
 docs/PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse.md
@@ -368,7 +367,6 @@ src/main/java/com/scrapebadger/client/api/LinkedInApi.java
 src/main/java/com/scrapebadger/client/api/LoopNetApi.java
 src/main/java/com/scrapebadger/client/api/MetaAiApi.java
 src/main/java/com/scrapebadger/client/api/NaverApi.java
-src/main/java/com/scrapebadger/client/api/PerplexityApi.java
 src/main/java/com/scrapebadger/client/api/QuoteApi.java
 src/main/java/com/scrapebadger/client/api/RealtorApi.java
 src/main/java/com/scrapebadger/client/api/RedditApi.java
@@ -676,7 +674,6 @@ src/test/java/com/scrapebadger/client/api/LinkedInApiTest.java
 src/test/java/com/scrapebadger/client/api/LoopNetApiTest.java
 src/test/java/com/scrapebadger/client/api/MetaAiApiTest.java
 src/test/java/com/scrapebadger/client/api/NaverApiTest.java
-src/test/java/com/scrapebadger/client/api/PerplexityApiTest.java
 src/test/java/com/scrapebadger/client/api/QuoteApiTest.java
 src/test/java/com/scrapebadger/client/api/RealtorApiTest.java
 src/test/java/com/scrapebadger/client/api/RedditApiTest.java
