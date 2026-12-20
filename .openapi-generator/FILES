@@ -232,8 +232,6 @@ docs/Review.md
 docs/Review1.md
 docs/ReviewResponse.md
 docs/ReviewsResponse.md
-docs/RufusApi.md
-docs/RufusAskRequest.md
 docs/ScreenshotRequest.md
 docs/SearchBusiness.md
 docs/Searchterm.md
@@ -373,7 +371,6 @@ src/main/java/com/scrapebadger/client/api/RedditApi.java
 src/main/java/com/scrapebadger/client/api/RedfinApi.java
 src/main/java/com/scrapebadger/client/api/RequestsApi.java
 src/main/java/com/scrapebadger/client/api/ResultsApi.java
-src/main/java/com/scrapebadger/client/api/RufusApi.java
 src/main/java/com/scrapebadger/client/api/TargetApi.java
 src/main/java/com/scrapebadger/client/api/TikTokApi.java
 src/main/java/com/scrapebadger/client/api/TrustpilotApi.java
@@ -575,7 +572,6 @@ src/main/java/com/scrapebadger/client/model/Review.java
 src/main/java/com/scrapebadger/client/model/Review1.java
 src/main/java/com/scrapebadger/client/model/ReviewResponse.java
 src/main/java/com/scrapebadger/client/model/ReviewsResponse.java
-src/main/java/com/scrapebadger/client/model/RufusAskRequest.java
 src/main/java/com/scrapebadger/client/model/ScreenshotRequest.java
 src/main/java/com/scrapebadger/client/model/SearchBusiness.java
 src/main/java/com/scrapebadger/client/model/Searchterm.java
@@ -680,7 +676,6 @@ src/test/java/com/scrapebadger/client/api/RedditApiTest.java
 src/test/java/com/scrapebadger/client/api/RedfinApiTest.java
 src/test/java/com/scrapebadger/client/api/RequestsApiTest.java
 src/test/java/com/scrapebadger/client/api/ResultsApiTest.java
-src/test/java/com/scrapebadger/client/api/RufusApiTest.java
 src/test/java/com/scrapebadger/client/api/TargetApiTest.java
 src/test/java/com/scrapebadger/client/api/TikTokApiTest.java
 src/test/java/com/scrapebadger/client/api/TrustpilotApiTest.java
@@ -877,7 +872,6 @@ src/test/java/com/scrapebadger/client/model/Review1Test.java
 src/test/java/com/scrapebadger/client/model/ReviewResponseTest.java
 src/test/java/com/scrapebadger/client/model/ReviewTest.java
 src/test/java/com/scrapebadger/client/model/ReviewsResponseTest.java
-src/test/java/com/scrapebadger/client/model/RufusAskRequestTest.java
 src/test/java/com/scrapebadger/client/model/ScreenshotRequestTest.java
 src/test/java/com/scrapebadger/client/model/SearchBusinessTest.java
 src/test/java/com/scrapebadger/client/model/SearchtermTest.java

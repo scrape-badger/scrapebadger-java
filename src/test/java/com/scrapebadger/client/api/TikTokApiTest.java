@@ -213,6 +213,7 @@ public class TikTokApiTest {
         String region = null;
         Integer count = null;
         String cursor = null;
+        String source = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -220,7 +221,7 @@ public class TikTokApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetHashtagVideos(name, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetHashtagVideos(name, region, count, cursor, source, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -283,6 +284,7 @@ public class TikTokApiTest {
         String region = null;
         Integer count = null;
         String cursor = null;
+        String source = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -290,7 +292,7 @@ public class TikTokApiTest {
         Integer asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetMusicVideos(musicId, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetMusicVideos(musicId, region, count, cursor, source, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
