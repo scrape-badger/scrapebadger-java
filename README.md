@@ -26,7 +26,7 @@ PRs here, request changes via the [roadmap](https://github.com/scrape-badger/roa
 <dependency>
   <groupId>com.scrapebadger</groupId>
   <artifactId>scrapebadger</artifactId>
-  <version>0.2.1</version>
+  <version>0.2.2</version>
 </dependency>
 ```
 
@@ -102,7 +102,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.scrapebadger</groupId>
   <artifactId>scrapebadger</artifactId>
-  <version>0.2.1</version>
+  <version>0.2.2</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -118,7 +118,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.scrapebadger:scrapebadger:0.2.1"
+     implementation "com.scrapebadger:scrapebadger:0.2.2"
   }
 ```
 
@@ -132,7 +132,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/scrapebadger-0.2.1.jar`
+* `target/scrapebadger-0.2.2.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
@@ -509,6 +509,7 @@ Class | Method | HTTP request | Description
 *LinkedInApi* | [**linkedinGetAPublicPost**](docs/LinkedInApi.md#linkedinGetAPublicPost) | **GET** /v1/linkedin/posts/{post_slug} | Get a public post
 *LinkedInApi* | [**linkedinGetCompany**](docs/LinkedInApi.md#linkedinGetCompany) | **GET** /v1/linkedin/companies/{universal_name} | Get company
 *LinkedInApi* | [**linkedinGetJobDetail**](docs/LinkedInApi.md#linkedinGetJobDetail) | **GET** /v1/linkedin/jobs/{job_id} | Get job detail
+*LinkedInApi* | [**linkedinGetPeopleWhoWorkAtACompany**](docs/LinkedInApi.md#linkedinGetPeopleWhoWorkAtACompany) | **GET** /v1/linkedin/companies/{universal_name}/people | Get people who work at a company
 *LinkedInApi* | [**linkedinGetPublicProfile**](docs/LinkedInApi.md#linkedinGetPublicProfile) | **GET** /v1/linkedin/profiles/{public_id} | Get public profile
 *LinkedInApi* | [**linkedinGetSchool**](docs/LinkedInApi.md#linkedinGetSchool) | **GET** /v1/linkedin/schools/{universal_name} | Get school
 *LinkedInApi* | [**linkedinLinkedinScraperHealthCheck**](docs/LinkedInApi.md#linkedinLinkedinScraperHealthCheck) | **GET** /v1/linkedin/health | LinkedIn scraper health check

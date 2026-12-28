@@ -167,6 +167,30 @@ public class LinkedInApiTest {
     }
 
     /**
+     * Get people who work at a company
+     *
+     * People who LinkedIn shows as working at a company, 10 per page, with name, headline, location, photo and profile link. Filter by job title and location. LinkedIn shows at most 1,000 people (100 pages) per search and does not keep a fixed order: someone can appear on two pages and others on none, so remove duplicates by &#x60;id&#x60;, and split a big company by title or location. The list is not complete.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void linkedinGetPeopleWhoWorkAtACompanyTest() throws ApiException {
+        String universalName = null;
+        String title = null;
+        String location = null;
+        Long page = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.linkedinGetPeopleWhoWorkAtACompany(universalName, title, location, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get public profile
      *
      * Public profile by vanity id (the &#x60;&#x60;/in/{public_id}&#x60;&#x60; slug) — name, headline, location, about, experience, education (what the public profile shows).
