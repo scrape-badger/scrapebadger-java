@@ -15,6 +15,8 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
+import com.scrapebadger.client.model.GrokAskRequest;
+import com.scrapebadger.client.model.GrokBrandVisibilityRequest;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -64,6 +66,7 @@ public class GrokApiTest {
      */
     @Test
     public void grokAskGrokAQuestionPostTest() throws ApiException {
+        GrokAskRequest grokAskRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -71,7 +74,7 @@ public class GrokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.grokAskGrokAQuestionPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.grokAskGrokAQuestionPost(grokAskRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -165,6 +168,7 @@ public class GrokApiTest {
      */
     @Test
     public void grokMeasureBrandVisibilityInGrokPostTest() throws ApiException {
+        GrokBrandVisibilityRequest grokBrandVisibilityRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -172,7 +176,7 @@ public class GrokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.grokMeasureBrandVisibilityInGrokPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.grokMeasureBrandVisibilityInGrokPost(grokBrandVisibilityRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

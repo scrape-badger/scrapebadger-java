@@ -15,6 +15,8 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
+import com.scrapebadger.client.model.GeminiAskRequest;
+import com.scrapebadger.client.model.GeminiBrandVisibilityRequest;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -66,6 +68,7 @@ public class GeminiApiTest {
      */
     @Test
     public void geminiAskGeminiAQuestionPostTest() throws ApiException {
+        GeminiAskRequest geminiAskRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -73,7 +76,7 @@ public class GeminiApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.geminiAskGeminiAQuestionPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.geminiAskGeminiAQuestionPost(geminiAskRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -139,6 +142,7 @@ public class GeminiApiTest {
      */
     @Test
     public void geminiMeasureABrandSVisibilityInAGeminiAnswerPostTest() throws ApiException {
+        GeminiBrandVisibilityRequest geminiBrandVisibilityRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -146,7 +150,7 @@ public class GeminiApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.geminiMeasureABrandSVisibilityInAGeminiAnswerPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.geminiMeasureABrandSVisibilityInAGeminiAnswerPost(geminiBrandVisibilityRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

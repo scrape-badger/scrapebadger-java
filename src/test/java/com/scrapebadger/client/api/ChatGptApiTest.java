@@ -15,6 +15,8 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
+import com.scrapebadger.client.model.ChatGPTAskRequest;
+import com.scrapebadger.client.model.ChatGPTBrandVisibilityRequest;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -66,6 +68,7 @@ public class ChatGptApiTest {
      */
     @Test
     public void chatgptAskChatgptAQuestionPostTest() throws ApiException {
+        ChatGPTAskRequest chatGPTAskRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -73,7 +76,7 @@ public class ChatGptApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.chatgptAskChatgptAQuestionPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.chatgptAskChatgptAQuestionPost(chatGPTAskRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -160,6 +163,7 @@ public class ChatGptApiTest {
      */
     @Test
     public void chatgptMeasureABrandSVisibilityInAChatgptAnswerPostTest() throws ApiException {
+        ChatGPTBrandVisibilityRequest chatGPTBrandVisibilityRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -167,7 +171,7 @@ public class ChatGptApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.chatgptMeasureABrandSVisibilityInAChatgptAnswerPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.chatgptMeasureABrandSVisibilityInAChatgptAnswerPost(chatGPTBrandVisibilityRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

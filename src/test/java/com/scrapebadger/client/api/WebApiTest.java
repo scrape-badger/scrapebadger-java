@@ -19,6 +19,8 @@ import com.scrapebadger.client.model.ExtractRequest;
 import com.scrapebadger.client.model.HTTPValidationError;
 import com.scrapebadger.client.model.ScreenshotRequest;
 import java.net.URI;
+import com.scrapebadger.client.model.WebDetectRequest;
+import com.scrapebadger.client.model.WebScrapeRequest;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -44,6 +46,7 @@ public class WebApiTest {
      */
     @Test
     public void webDetectAntiBotAndCaptchaSystemsTest() throws ApiException {
+        WebDetectRequest webDetectRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -51,7 +54,7 @@ public class WebApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.webDetectAntiBotAndCaptchaSystems(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.webDetectAntiBotAndCaptchaSystems(webDetectRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -99,6 +102,7 @@ public class WebApiTest {
      */
     @Test
     public void webScrapeAUrlTest() throws ApiException {
+        WebScrapeRequest webScrapeRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -106,7 +110,7 @@ public class WebApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.webScrapeAUrl(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.webScrapeAUrl(webScrapeRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

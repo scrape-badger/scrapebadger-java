@@ -15,6 +15,8 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
+import com.scrapebadger.client.model.CopilotAskRequest;
+import com.scrapebadger.client.model.CopilotBrandVisibilityRequest;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -66,6 +68,7 @@ public class CopilotApiTest {
      */
     @Test
     public void copilotAskCopilotAQuestionPostTest() throws ApiException {
+        CopilotAskRequest copilotAskRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -73,7 +76,7 @@ public class CopilotApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.copilotAskCopilotAQuestionPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.copilotAskCopilotAQuestionPost(copilotAskRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -160,6 +163,7 @@ public class CopilotApiTest {
      */
     @Test
     public void copilotMeasureABrandSVisibilityInACopilotAnswerPostTest() throws ApiException {
+        CopilotBrandVisibilityRequest copilotBrandVisibilityRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -167,7 +171,7 @@ public class CopilotApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.copilotMeasureABrandSVisibilityInACopilotAnswerPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.copilotMeasureABrandSVisibilityInACopilotAnswerPost(copilotBrandVisibilityRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

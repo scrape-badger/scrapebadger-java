@@ -16,6 +16,7 @@ package com.scrapebadger.client.api;
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
 import com.scrapebadger.client.model.HTTPValidationError;
+import com.scrapebadger.client.model.MetaAIAskRequest;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
@@ -64,6 +65,7 @@ public class MetaAiApiTest {
      */
     @Test
     public void metaAiAskMetaAiAQuestionPostTest() throws ApiException {
+        MetaAIAskRequest metaAIAskRequest = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -71,7 +73,7 @@ public class MetaAiApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.metaAiAskMetaAiAQuestionPost(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.metaAiAskMetaAiAQuestionPost(metaAIAskRequest, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
