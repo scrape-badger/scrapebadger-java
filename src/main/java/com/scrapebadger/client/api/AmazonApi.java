@@ -28,7 +28,6 @@ import java.io.IOException;
 
 
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 
@@ -333,7 +332,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonBestsellersByCategoryCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonBestsellersByCategoryCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -421,7 +420,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonBestsellersByCategoryValidateBeforeCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonBestsellersByCategoryValidateBeforeCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return amazonBestsellersByCategoryCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -450,7 +449,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonBestsellersByCategory(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonBestsellersByCategory(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonBestsellersByCategoryWithHttpInfo(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -479,7 +478,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonBestsellersByCategoryWithHttpInfo(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonBestsellersByCategoryWithHttpInfo(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonBestsellersByCategoryValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -510,7 +509,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonBestsellersByCategoryAsync(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonBestsellersByCategoryAsync(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonBestsellersByCategoryValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -542,7 +541,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonBrowseNodeCategoryListingCall(String node, String domain, Integer page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonBrowseNodeCategoryListingCall(String node, String domain, Long page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -634,7 +633,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonBrowseNodeCategoryListingValidateBeforeCall(String node, String domain, Integer page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonBrowseNodeCategoryListingValidateBeforeCall(String node, String domain, Long page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'node' is set
         if (node == null) {
             throw new ApiException("Missing the required parameter 'node' when calling amazonBrowseNodeCategoryListing(Async)");
@@ -669,7 +668,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonBrowseNodeCategoryListing(String node, String domain, Integer page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonBrowseNodeCategoryListing(String node, String domain, Long page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonBrowseNodeCategoryListingWithHttpInfo(node, domain, page, sortBy, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -699,7 +698,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonBrowseNodeCategoryListingWithHttpInfo(String node, String domain, Integer page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonBrowseNodeCategoryListingWithHttpInfo(String node, String domain, Long page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonBrowseNodeCategoryListingValidateBeforeCall(node, domain, page, sortBy, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -731,7 +730,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonBrowseNodeCategoryListingAsync(String node, String domain, Integer page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonBrowseNodeCategoryListingAsync(String node, String domain, Long page, String sortBy, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonBrowseNodeCategoryListingValidateBeforeCall(node, domain, page, sortBy, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -763,7 +762,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetAllSellerOffersBuyboxCall(String asin, String domain, String zip, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetAllSellerOffersBuyboxCall(String asin, String domain, String zip, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -852,7 +851,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetAllSellerOffersBuyboxValidateBeforeCall(String asin, String domain, String zip, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetAllSellerOffersBuyboxValidateBeforeCall(String asin, String domain, String zip, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'asin' is set
         if (asin == null) {
             throw new ApiException("Missing the required parameter 'asin' when calling amazonGetAllSellerOffersBuybox(Async)");
@@ -887,7 +886,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetAllSellerOffersBuybox(String asin, String domain, String zip, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetAllSellerOffersBuybox(String asin, String domain, String zip, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetAllSellerOffersBuyboxWithHttpInfo(asin, domain, zip, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -917,7 +916,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetAllSellerOffersBuyboxWithHttpInfo(String asin, String domain, String zip, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetAllSellerOffersBuyboxWithHttpInfo(String asin, String domain, String zip, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetAllSellerOffersBuyboxValidateBeforeCall(asin, domain, zip, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -949,7 +948,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetAllSellerOffersBuyboxAsync(String asin, String domain, String zip, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetAllSellerOffersBuyboxAsync(String asin, String domain, String zip, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetAllSellerOffersBuyboxValidateBeforeCall(asin, domain, zip, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -981,7 +980,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetProductDetailCall(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetProductDetailCall(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1070,7 +1069,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetProductDetailValidateBeforeCall(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetProductDetailValidateBeforeCall(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'asin' is set
         if (asin == null) {
             throw new ApiException("Missing the required parameter 'asin' when calling amazonGetProductDetail(Async)");
@@ -1105,7 +1104,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetProductDetail(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetProductDetail(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetProductDetailWithHttpInfo(asin, domain, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1135,7 +1134,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetProductDetailWithHttpInfo(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetProductDetailWithHttpInfo(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetProductDetailValidateBeforeCall(asin, domain, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1167,7 +1166,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetProductDetailAsync(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetProductDetailAsync(String asin, String domain, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetProductDetailValidateBeforeCall(asin, domain, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1207,7 +1206,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetProductReviewsCall(String asin, String domain, Integer page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Integer maxPages, Boolean perStar, Integer limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetProductReviewsCall(String asin, String domain, Long page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Long maxPages, Boolean perStar, Long limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1328,7 +1327,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetProductReviewsValidateBeforeCall(String asin, String domain, Integer page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Integer maxPages, Boolean perStar, Integer limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetProductReviewsValidateBeforeCall(String asin, String domain, Long page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Long maxPages, Boolean perStar, Long limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'asin' is set
         if (asin == null) {
             throw new ApiException("Missing the required parameter 'asin' when calling amazonGetProductReviews(Async)");
@@ -1371,7 +1370,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetProductReviews(String asin, String domain, Integer page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Integer maxPages, Boolean perStar, Integer limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetProductReviews(String asin, String domain, Long page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Long maxPages, Boolean perStar, Long limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetProductReviewsWithHttpInfo(asin, domain, page, sortBy, star, verifiedOnly, mediaOnly, mode, maxPages, perStar, limit, wootOffer, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1409,7 +1408,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetProductReviewsWithHttpInfo(String asin, String domain, Integer page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Integer maxPages, Boolean perStar, Integer limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetProductReviewsWithHttpInfo(String asin, String domain, Long page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Long maxPages, Boolean perStar, Long limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetProductReviewsValidateBeforeCall(asin, domain, page, sortBy, star, verifiedOnly, mediaOnly, mode, maxPages, perStar, limit, wootOffer, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1449,7 +1448,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetProductReviewsAsync(String asin, String domain, Integer page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Integer maxPages, Boolean perStar, Integer limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetProductReviewsAsync(String asin, String domain, Long page, String sortBy, String star, Boolean verifiedOnly, Boolean mediaOnly, String mode, Long maxPages, Boolean perStar, Long limit, String wootOffer, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetProductReviewsValidateBeforeCall(asin, domain, page, sortBy, star, verifiedOnly, mediaOnly, mode, maxPages, perStar, limit, wootOffer, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1480,7 +1479,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerFeedbackCall(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerFeedbackCall(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1565,7 +1564,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetSellerFeedbackValidateBeforeCall(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetSellerFeedbackValidateBeforeCall(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'sellerId' is set
         if (sellerId == null) {
             throw new ApiException("Missing the required parameter 'sellerId' when calling amazonGetSellerFeedback(Async)");
@@ -1599,7 +1598,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetSellerFeedback(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetSellerFeedback(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetSellerFeedbackWithHttpInfo(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1628,7 +1627,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetSellerFeedbackWithHttpInfo(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetSellerFeedbackWithHttpInfo(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetSellerFeedbackValidateBeforeCall(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1659,7 +1658,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerFeedbackAsync(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerFeedbackAsync(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetSellerFeedbackValidateBeforeCall(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1689,7 +1688,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerProfileCall(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerProfileCall(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1770,7 +1769,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetSellerProfileValidateBeforeCall(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetSellerProfileValidateBeforeCall(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'sellerId' is set
         if (sellerId == null) {
             throw new ApiException("Missing the required parameter 'sellerId' when calling amazonGetSellerProfile(Async)");
@@ -1803,7 +1802,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetSellerProfile(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetSellerProfile(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetSellerProfileWithHttpInfo(sellerId, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1831,7 +1830,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetSellerProfileWithHttpInfo(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetSellerProfileWithHttpInfo(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetSellerProfileValidateBeforeCall(sellerId, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1861,7 +1860,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerProfileAsync(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerProfileAsync(String sellerId, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetSellerProfileValidateBeforeCall(sellerId, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1892,7 +1891,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerStorefrontProductsCall(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerStorefrontProductsCall(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1977,7 +1976,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonGetSellerStorefrontProductsValidateBeforeCall(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonGetSellerStorefrontProductsValidateBeforeCall(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'sellerId' is set
         if (sellerId == null) {
             throw new ApiException("Missing the required parameter 'sellerId' when calling amazonGetSellerStorefrontProducts(Async)");
@@ -2011,7 +2010,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonGetSellerStorefrontProducts(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonGetSellerStorefrontProducts(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonGetSellerStorefrontProductsWithHttpInfo(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2040,7 +2039,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonGetSellerStorefrontProductsWithHttpInfo(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonGetSellerStorefrontProductsWithHttpInfo(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonGetSellerStorefrontProductsValidateBeforeCall(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2071,7 +2070,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonGetSellerStorefrontProductsAsync(String sellerId, String domain, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonGetSellerStorefrontProductsAsync(String sellerId, String domain, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonGetSellerStorefrontProductsValidateBeforeCall(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2101,7 +2100,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonKeywordSuggestionsCall(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonKeywordSuggestionsCall(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2185,7 +2184,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonKeywordSuggestionsValidateBeforeCall(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonKeywordSuggestionsValidateBeforeCall(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling amazonKeywordSuggestions(Async)");
@@ -2218,7 +2217,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonKeywordSuggestions(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonKeywordSuggestions(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonKeywordSuggestionsWithHttpInfo(query, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2246,7 +2245,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonKeywordSuggestionsWithHttpInfo(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonKeywordSuggestionsWithHttpInfo(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonKeywordSuggestionsValidateBeforeCall(query, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2276,7 +2275,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonKeywordSuggestionsAsync(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonKeywordSuggestionsAsync(String query, String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonKeywordSuggestionsValidateBeforeCall(query, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2305,7 +2304,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonListCategoryAliasesCall(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonListCategoryAliasesCall(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2385,7 +2384,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonListCategoryAliasesValidateBeforeCall(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonListCategoryAliasesValidateBeforeCall(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return amazonListCategoryAliasesCall(domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -2412,7 +2411,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonListCategoryAliases(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonListCategoryAliases(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonListCategoryAliasesWithHttpInfo(domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2439,7 +2438,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonListCategoryAliasesWithHttpInfo(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonListCategoryAliasesWithHttpInfo(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonListCategoryAliasesValidateBeforeCall(domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2468,7 +2467,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonListCategoryAliasesAsync(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonListCategoryAliasesAsync(String domain, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonListCategoryAliasesValidateBeforeCall(domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2495,7 +2494,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonListMarketplacesCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonListMarketplacesCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2571,7 +2570,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonListMarketplacesValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonListMarketplacesValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return amazonListMarketplacesCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -2596,7 +2595,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonListMarketplaces(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonListMarketplaces(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonListMarketplacesWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2621,7 +2620,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonListMarketplacesWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonListMarketplacesWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonListMarketplacesValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2648,7 +2647,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonListMarketplacesAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonListMarketplacesAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonListMarketplacesValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2679,7 +2678,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonNewReleasesByCategoryCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonNewReleasesByCategoryCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2767,7 +2766,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonNewReleasesByCategoryValidateBeforeCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonNewReleasesByCategoryValidateBeforeCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return amazonNewReleasesByCategoryCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -2796,7 +2795,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonNewReleasesByCategory(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonNewReleasesByCategory(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonNewReleasesByCategoryWithHttpInfo(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2825,7 +2824,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonNewReleasesByCategoryWithHttpInfo(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonNewReleasesByCategoryWithHttpInfo(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonNewReleasesByCategoryValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2856,7 +2855,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonNewReleasesByCategoryAsync(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonNewReleasesByCategoryAsync(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonNewReleasesByCategoryValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2893,7 +2892,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonSearchAmazonProductsCall(String query, String domain, Integer page, String sortBy, String category, BigDecimal minPrice, BigDecimal maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonSearchAmazonProductsCall(String query, String domain, Long page, String sortBy, String category, Double minPrice, Double maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3005,7 +3004,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonSearchAmazonProductsValidateBeforeCall(String query, String domain, Integer page, String sortBy, String category, BigDecimal minPrice, BigDecimal maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonSearchAmazonProductsValidateBeforeCall(String query, String domain, Long page, String sortBy, String category, Double minPrice, Double maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling amazonSearchAmazonProducts(Async)");
@@ -3045,7 +3044,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonSearchAmazonProducts(String query, String domain, Integer page, String sortBy, String category, BigDecimal minPrice, BigDecimal maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonSearchAmazonProducts(String query, String domain, Long page, String sortBy, String category, Double minPrice, Double maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonSearchAmazonProductsWithHttpInfo(query, domain, page, sortBy, category, minPrice, maxPrice, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3080,7 +3079,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonSearchAmazonProductsWithHttpInfo(String query, String domain, Integer page, String sortBy, String category, BigDecimal minPrice, BigDecimal maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonSearchAmazonProductsWithHttpInfo(String query, String domain, Long page, String sortBy, String category, Double minPrice, Double maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonSearchAmazonProductsValidateBeforeCall(query, domain, page, sortBy, category, minPrice, maxPrice, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3117,7 +3116,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonSearchAmazonProductsAsync(String query, String domain, Integer page, String sortBy, String category, BigDecimal minPrice, BigDecimal maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonSearchAmazonProductsAsync(String query, String domain, Long page, String sortBy, String category, Double minPrice, Double maxPrice, String zip, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonSearchAmazonProductsValidateBeforeCall(query, domain, page, sortBy, category, minPrice, maxPrice, zip, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -3148,7 +3147,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonTodaySDealsCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call amazonTodaySDealsCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3236,7 +3235,7 @@ public class AmazonApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call amazonTodaySDealsValidateBeforeCall(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call amazonTodaySDealsValidateBeforeCall(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return amazonTodaySDealsCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -3265,7 +3264,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object amazonTodaySDeals(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object amazonTodaySDeals(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = amazonTodaySDealsWithHttpInfo(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3294,7 +3293,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> amazonTodaySDealsWithHttpInfo(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> amazonTodaySDealsWithHttpInfo(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = amazonTodaySDealsValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3325,7 +3324,7 @@ public class AmazonApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call amazonTodaySDealsAsync(String domain, String category, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call amazonTodaySDealsAsync(String domain, String category, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = amazonTodaySDealsValidateBeforeCall(domain, category, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();

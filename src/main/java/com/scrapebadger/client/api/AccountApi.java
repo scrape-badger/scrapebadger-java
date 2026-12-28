@@ -440,7 +440,7 @@ public class AccountApi {
         <tr><td> 403 </td><td> &#x60;trial_not_allowed&#x60; or &#x60;full_access_required&#x60;. </td><td>  -  </td></tr>
      </table>
      */
-    public okhttp3.Call accountWebhookDeliveriesCall(Integer limit, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call accountWebhookDeliveriesCall(Long limit, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -489,7 +489,7 @@ public class AccountApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call accountWebhookDeliveriesValidateBeforeCall(Integer limit, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call accountWebhookDeliveriesValidateBeforeCall(Long limit, final ApiCallback _callback) throws ApiException {
         return accountWebhookDeliveriesCall(limit, _callback);
 
     }
@@ -508,7 +508,7 @@ public class AccountApi {
         <tr><td> 403 </td><td> &#x60;trial_not_allowed&#x60; or &#x60;full_access_required&#x60;. </td><td>  -  </td></tr>
      </table>
      */
-    public WebhookDeliveries accountWebhookDeliveries(Integer limit) throws ApiException {
+    public WebhookDeliveries accountWebhookDeliveries(Long limit) throws ApiException {
         ApiResponse<WebhookDeliveries> localVarResp = accountWebhookDeliveriesWithHttpInfo(limit);
         return localVarResp.getData();
     }
@@ -527,7 +527,7 @@ public class AccountApi {
         <tr><td> 403 </td><td> &#x60;trial_not_allowed&#x60; or &#x60;full_access_required&#x60;. </td><td>  -  </td></tr>
      </table>
      */
-    public ApiResponse<WebhookDeliveries> accountWebhookDeliveriesWithHttpInfo(Integer limit) throws ApiException {
+    public ApiResponse<WebhookDeliveries> accountWebhookDeliveriesWithHttpInfo(Long limit) throws ApiException {
         okhttp3.Call localVarCall = accountWebhookDeliveriesValidateBeforeCall(limit, null);
         Type localVarReturnType = new TypeToken<WebhookDeliveries>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -548,7 +548,7 @@ public class AccountApi {
         <tr><td> 403 </td><td> &#x60;trial_not_allowed&#x60; or &#x60;full_access_required&#x60;. </td><td>  -  </td></tr>
      </table>
      */
-    public okhttp3.Call accountWebhookDeliveriesAsync(Integer limit, final ApiCallback<WebhookDeliveries> _callback) throws ApiException {
+    public okhttp3.Call accountWebhookDeliveriesAsync(Long limit, final ApiCallback<WebhookDeliveries> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = accountWebhookDeliveriesValidateBeforeCall(limit, _callback);
         Type localVarReturnType = new TypeToken<WebhookDeliveries>(){}.getType();

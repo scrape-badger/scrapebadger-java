@@ -97,7 +97,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiAskMetaAiAQuestionCall(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call metaAiAskMetaAiAQuestionCall(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -181,7 +181,7 @@ public class MetaAiApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call metaAiAskMetaAiAQuestionValidateBeforeCall(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call metaAiAskMetaAiAQuestionValidateBeforeCall(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'prompt' is set
         if (prompt == null) {
             throw new ApiException("Missing the required parameter 'prompt' when calling metaAiAskMetaAiAQuestion(Async)");
@@ -214,7 +214,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object metaAiAskMetaAiAQuestion(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object metaAiAskMetaAiAQuestion(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = metaAiAskMetaAiAQuestionWithHttpInfo(prompt, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -242,7 +242,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> metaAiAskMetaAiAQuestionWithHttpInfo(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> metaAiAskMetaAiAQuestionWithHttpInfo(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = metaAiAskMetaAiAQuestionValidateBeforeCall(prompt, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -272,7 +272,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiAskMetaAiAQuestionAsync(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call metaAiAskMetaAiAQuestionAsync(String prompt, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = metaAiAskMetaAiAQuestionValidateBeforeCall(prompt, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -299,7 +299,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiAskMetaAiAQuestionPostCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call metaAiAskMetaAiAQuestionPostCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -375,7 +375,7 @@ public class MetaAiApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call metaAiAskMetaAiAQuestionPostValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call metaAiAskMetaAiAQuestionPostValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return metaAiAskMetaAiAQuestionPostCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -400,7 +400,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object metaAiAskMetaAiAQuestionPost(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object metaAiAskMetaAiAQuestionPost(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = metaAiAskMetaAiAQuestionPostWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -425,7 +425,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> metaAiAskMetaAiAQuestionPostWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> metaAiAskMetaAiAQuestionPostWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = metaAiAskMetaAiAQuestionPostValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -452,7 +452,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiAskMetaAiAQuestionPostAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call metaAiAskMetaAiAQuestionPostAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = metaAiAskMetaAiAQuestionPostValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -481,7 +481,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiListMetaAiAssistantModesCall(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call metaAiListMetaAiAssistantModesCall(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -561,7 +561,7 @@ public class MetaAiApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call metaAiListMetaAiAssistantModesValidateBeforeCall(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call metaAiListMetaAiAssistantModesValidateBeforeCall(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return metaAiListMetaAiAssistantModesCall(country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -588,7 +588,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object metaAiListMetaAiAssistantModes(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object metaAiListMetaAiAssistantModes(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = metaAiListMetaAiAssistantModesWithHttpInfo(country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -615,7 +615,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> metaAiListMetaAiAssistantModesWithHttpInfo(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> metaAiListMetaAiAssistantModesWithHttpInfo(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = metaAiListMetaAiAssistantModesValidateBeforeCall(country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -644,7 +644,7 @@ public class MetaAiApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call metaAiListMetaAiAssistantModesAsync(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call metaAiListMetaAiAssistantModesAsync(String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = metaAiListMetaAiAssistantModesValidateBeforeCall(country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();

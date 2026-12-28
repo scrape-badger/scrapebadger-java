@@ -16,7 +16,7 @@ Active subscription details (null when PAYG-only).
 |**currentPeriodEnd** | **OffsetDateTime** |  |  [optional] |
 |**cancelAtPeriodEnd** | **Boolean** |  |  [optional] |
 |**cancelEffectiveAt** | **OffsetDateTime** |  |  [optional] |
-|**monthlyCredits** | **Integer** |  |  [optional] |
+|**monthlyCredits** | **Long** |  |  [optional] |
 |**pendingPlanCode** | **String** |  |  [optional] |
 |**pendingPlanTitle** | **String** |  |  [optional] |
 |**pendingChangeEffectiveAt** | **OffsetDateTime** |  |  [optional] |

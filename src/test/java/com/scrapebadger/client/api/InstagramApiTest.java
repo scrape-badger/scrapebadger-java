@@ -47,7 +47,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramAboutThisAccount(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -69,7 +69,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramBlendedTopSearch(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -90,7 +90,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetActiveStories(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -109,7 +109,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetAudioTrack(audioId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -124,13 +124,13 @@ public class InstagramApiTest {
     @Test
     public void instagramGetCommentsTest() throws ApiException {
         String code = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetComments(code, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -147,14 +147,14 @@ public class InstagramApiTest {
     @Test
     public void instagramGetFollowersTest() throws ApiException {
         String username = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String order = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetFollowers(username, amount, cursor, order, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -169,13 +169,13 @@ public class InstagramApiTest {
     @Test
     public void instagramGetFollowingTest() throws ApiException {
         String username = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetFollowing(username, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -194,7 +194,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetHashtagInfo(tag, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -213,7 +213,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetHighlights(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -232,7 +232,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetLikers(code, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -246,12 +246,12 @@ public class InstagramApiTest {
      */
     @Test
     public void instagramGetLocationTest() throws ApiException {
-        Integer locationPk = null;
+        Long locationPk = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetLocation(locationPk, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -272,7 +272,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetPostReelDetail(code, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -293,7 +293,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetProfile(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -308,13 +308,13 @@ public class InstagramApiTest {
     @Test
     public void instagramGetTaggedPostsTest() throws ApiException {
         String username = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetTaggedPosts(username, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -331,13 +331,13 @@ public class InstagramApiTest {
     @Test
     public void instagramGetUserPostsTest() throws ApiException {
         String username = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetUserPosts(username, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -352,13 +352,13 @@ public class InstagramApiTest {
     @Test
     public void instagramGetUserReelsTest() throws ApiException {
         String username = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetUserReels(username, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -397,13 +397,13 @@ public class InstagramApiTest {
     @Test
     public void instagramRecentHashtagPostsTest() throws ApiException {
         String tag = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramRecentHashtagPosts(tag, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -422,7 +422,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramRelatedProfiles(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -441,7 +441,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramSearchHashtags(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -460,7 +460,7 @@ public class InstagramApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramSearchUsers(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -477,13 +477,13 @@ public class InstagramApiTest {
     @Test
     public void instagramTopHashtagPostsTest() throws ApiException {
         String tag = null;
-        Integer amount = null;
+        Long amount = null;
         String cursor = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramTopHashtagPosts(tag, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

@@ -44,12 +44,12 @@ public class YandexApiTest {
     public void yandexImageSearchTest() throws ApiException {
         String query = null;
         String domain = null;
-        Integer page = null;
+        Long page = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.yandexImageSearch(query, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -69,7 +69,7 @@ public class YandexApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.yandexListSupportedMarkets(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -91,7 +91,7 @@ public class YandexApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.yandexReverseImageSearch(imageUrl, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -109,14 +109,14 @@ public class YandexApiTest {
     public void yandexWebSearchTest() throws ApiException {
         String query = null;
         String domain = null;
-        Integer page = null;
-        Integer lr = null;
+        Long page = null;
+        Long lr = null;
         String lang = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.yandexWebSearch(query, domain, page, lr, lang, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

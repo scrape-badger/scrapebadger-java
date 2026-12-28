@@ -70,14 +70,14 @@ public class BookingApiTest {
     public void bookingGetPropertyDetailTest() throws ApiException {
         String countryCode = null;
         String slug = null;
-        Integer photos = null;
-        Integer questions = null;
+        Long photos = null;
+        Long questions = null;
         String language = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bookingGetPropertyDetail(countryCode, slug, photos, questions, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -95,8 +95,8 @@ public class BookingApiTest {
     public void bookingGetPropertyReviewsTest() throws ApiException {
         String countryCode = null;
         String slug = null;
-        Integer limit = null;
-        Integer offset = null;
+        Long limit = null;
+        Long offset = null;
         String sort = null;
         String reviewLanguage = null;
         String guestType = null;
@@ -105,7 +105,7 @@ public class BookingApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bookingGetPropertyReviews(countryCode, slug, limit, offset, sort, reviewLanguage, guestType, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -125,16 +125,16 @@ public class BookingApiTest {
         String slug = null;
         String checkin = null;
         String checkout = null;
-        Integer adults = null;
+        Long adults = null;
         String children = null;
-        Integer rooms = null;
+        Long rooms = null;
         String currency = null;
         String language = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bookingGetRoomTypesAndLiveRates(countryCode, slug, checkin, checkout, adults, children, rooms, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -151,13 +151,13 @@ public class BookingApiTest {
     @Test
     public void bookingSearchDestinationsTest() throws ApiException {
         String query = null;
-        Integer limit = null;
+        Long limit = null;
         String language = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bookingSearchDestinations(query, limit, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -174,15 +174,15 @@ public class BookingApiTest {
     @Test
     public void bookingSearchPropertiesTest() throws ApiException {
         String location = null;
-        Integer destId = null;
+        Long destId = null;
         String destType = null;
         String checkin = null;
         String checkout = null;
-        Integer adults = null;
+        Long adults = null;
         String children = null;
-        Integer rooms = null;
-        Integer offset = null;
-        Integer limit = null;
+        Long rooms = null;
+        Long offset = null;
+        Long limit = null;
         String sort = null;
         String filters = null;
         String currency = null;
@@ -191,7 +191,7 @@ public class BookingApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bookingSearchProperties(location, destId, destType, checkin, checkout, adults, children, rooms, offset, limit, sort, filters, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

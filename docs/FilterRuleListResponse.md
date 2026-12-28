@@ -9,9 +9,9 @@ Paginated list of filter rules.
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**rules** | [**List&lt;FilterRuleResponse&gt;**](FilterRuleResponse.md) |  |  |
-|**total** | **Integer** |  |  |
-|**page** | **Integer** |  |  |
-|**pageSize** | **Integer** |  |  |
+|**total** | **Long** |  |  |
+|**page** | **Long** |  |  |
+|**pageSize** | **Long** |  |  |
 
 
 

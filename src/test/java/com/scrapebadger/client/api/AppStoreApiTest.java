@@ -50,7 +50,7 @@ public class AppStoreApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreGetAppDetail(appId, country, lang, includeExtras, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -68,13 +68,13 @@ public class AppStoreApiTest {
     public void appStoreGetAppReviewsTest() throws ApiException {
         String appId = null;
         String country = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreGetAppReviews(appId, country, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -96,7 +96,7 @@ public class AppStoreApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreGetDeveloperApps(artistId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -116,7 +116,7 @@ public class AppStoreApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreListGenres(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -136,7 +136,7 @@ public class AppStoreApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreListMarkets(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -155,14 +155,14 @@ public class AppStoreApiTest {
         String query = null;
         String country = null;
         String entity = null;
-        Integer limit = null;
-        Integer offset = null;
+        Long limit = null;
+        Long offset = null;
         String lang = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreSearchApps(query, country, entity, limit, offset, lang, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -180,14 +180,14 @@ public class AppStoreApiTest {
     public void appStoreTopChartsTest() throws ApiException {
         String country = null;
         String type = null;
-        Integer genre = null;
-        Integer limit = null;
+        Long genre = null;
+        Long limit = null;
         String entity = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.appStoreTopCharts(country, type, genre, limit, entity, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

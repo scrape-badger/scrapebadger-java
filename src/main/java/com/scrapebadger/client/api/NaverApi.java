@@ -28,7 +28,6 @@ import java.io.IOException;
 
 
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 
@@ -98,7 +97,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverCafeSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverCafeSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -182,7 +181,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverCafeSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverCafeSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverCafeSearch(Async)");
@@ -215,7 +214,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverCafeSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverCafeSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverCafeSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -243,7 +242,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverCafeSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverCafeSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverCafeSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -273,7 +272,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverCafeSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverCafeSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverCafeSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -303,7 +302,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverClipSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverClipSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -387,7 +386,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverClipSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverClipSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverClipSearch(Async)");
@@ -420,7 +419,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverClipSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverClipSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverClipSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -448,7 +447,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverClipSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverClipSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverClipSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -478,7 +477,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverClipSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverClipSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverClipSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -508,7 +507,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetGroupReviewSummaryCall(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetGroupReviewSummaryCall(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -589,7 +588,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetGroupReviewSummaryValidateBeforeCall(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetGroupReviewSummaryValidateBeforeCall(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'groupProductNo' is set
         if (groupProductNo == null) {
             throw new ApiException("Missing the required parameter 'groupProductNo' when calling naverGetGroupReviewSummary(Async)");
@@ -627,7 +626,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetGroupReviewSummary(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetGroupReviewSummary(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetGroupReviewSummaryWithHttpInfo(groupProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -655,7 +654,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetGroupReviewSummaryWithHttpInfo(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetGroupReviewSummaryWithHttpInfo(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetGroupReviewSummaryValidateBeforeCall(groupProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -685,7 +684,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetGroupReviewSummaryAsync(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetGroupReviewSummaryAsync(String groupProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetGroupReviewSummaryValidateBeforeCall(groupProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -714,7 +713,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveBroadcastCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveBroadcastCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -791,7 +790,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetLiveBroadcastValidateBeforeCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetLiveBroadcastValidateBeforeCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'broadcastId' is set
         if (broadcastId == null) {
             throw new ApiException("Missing the required parameter 'broadcastId' when calling naverGetLiveBroadcast(Async)");
@@ -823,7 +822,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetLiveBroadcast(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetLiveBroadcast(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetLiveBroadcastWithHttpInfo(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -850,7 +849,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetLiveBroadcastWithHttpInfo(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetLiveBroadcastWithHttpInfo(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetLiveBroadcastValidateBeforeCall(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -879,7 +878,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveBroadcastAsync(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveBroadcastAsync(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetLiveBroadcastValidateBeforeCall(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -908,7 +907,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveBroadcastCountsCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveBroadcastCountsCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -985,7 +984,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetLiveBroadcastCountsValidateBeforeCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetLiveBroadcastCountsValidateBeforeCall(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'broadcastId' is set
         if (broadcastId == null) {
             throw new ApiException("Missing the required parameter 'broadcastId' when calling naverGetLiveBroadcastCounts(Async)");
@@ -1017,7 +1016,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetLiveBroadcastCounts(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetLiveBroadcastCounts(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetLiveBroadcastCountsWithHttpInfo(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1044,7 +1043,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetLiveBroadcastCountsWithHttpInfo(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetLiveBroadcastCountsWithHttpInfo(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetLiveBroadcastCountsValidateBeforeCall(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1073,7 +1072,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveBroadcastCountsAsync(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveBroadcastCountsAsync(String broadcastId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetLiveBroadcastCountsValidateBeforeCall(broadcastId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1102,7 +1101,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveChannelCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveChannelCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1179,7 +1178,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetLiveChannelValidateBeforeCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetLiveChannelValidateBeforeCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'channelId' is set
         if (channelId == null) {
             throw new ApiException("Missing the required parameter 'channelId' when calling naverGetLiveChannel(Async)");
@@ -1211,7 +1210,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetLiveChannel(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetLiveChannel(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetLiveChannelWithHttpInfo(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1238,7 +1237,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetLiveChannelWithHttpInfo(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetLiveChannelWithHttpInfo(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetLiveChannelValidateBeforeCall(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1267,7 +1266,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveChannelAsync(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveChannelAsync(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetLiveChannelValidateBeforeCall(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1296,7 +1295,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveShortclipCall(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveShortclipCall(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1373,7 +1372,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetLiveShortclipValidateBeforeCall(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetLiveShortclipValidateBeforeCall(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'shortclipId' is set
         if (shortclipId == null) {
             throw new ApiException("Missing the required parameter 'shortclipId' when calling naverGetLiveShortclip(Async)");
@@ -1405,7 +1404,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetLiveShortclip(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetLiveShortclip(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetLiveShortclipWithHttpInfo(shortclipId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1432,7 +1431,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetLiveShortclipWithHttpInfo(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetLiveShortclipWithHttpInfo(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetLiveShortclipValidateBeforeCall(shortclipId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1461,7 +1460,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetLiveShortclipAsync(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetLiveShortclipAsync(String shortclipId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetLiveShortclipValidateBeforeCall(shortclipId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1492,7 +1491,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetPlacePhotosCall(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetPlacePhotosCall(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1577,7 +1576,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetPlacePhotosValidateBeforeCall(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetPlacePhotosValidateBeforeCall(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'placeId' is set
         if (placeId == null) {
             throw new ApiException("Missing the required parameter 'placeId' when calling naverGetPlacePhotos(Async)");
@@ -1611,7 +1610,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetPlacePhotos(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetPlacePhotos(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetPlacePhotosWithHttpInfo(placeId, mediaSource, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1640,7 +1639,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetPlacePhotosWithHttpInfo(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetPlacePhotosWithHttpInfo(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetPlacePhotosValidateBeforeCall(placeId, mediaSource, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1671,7 +1670,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetPlacePhotosAsync(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetPlacePhotosAsync(String placeId, String mediaSource, String cursor, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetPlacePhotosValidateBeforeCall(placeId, mediaSource, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1707,7 +1706,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductDetailCall(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetProductDetailCall(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1812,7 +1811,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetProductDetailValidateBeforeCall(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetProductDetailValidateBeforeCall(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'productNo' is set
         if (productNo == null) {
             throw new ApiException("Missing the required parameter 'productNo' when calling naverGetProductDetail(Async)");
@@ -1851,7 +1850,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetProductDetail(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetProductDetail(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetProductDetailWithHttpInfo(productNo, host, storeUrl, channelUid, broadcastId, liveChannelId, query, includeDetail, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1885,7 +1884,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetProductDetailWithHttpInfo(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetProductDetailWithHttpInfo(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetProductDetailValidateBeforeCall(productNo, host, storeUrl, channelUid, broadcastId, liveChannelId, query, includeDetail, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1921,7 +1920,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductDetailAsync(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetProductDetailAsync(String productNo, String host, String storeUrl, String channelUid, String broadcastId, String liveChannelId, String query, Boolean includeDetail, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetProductDetailValidateBeforeCall(productNo, host, storeUrl, channelUid, broadcastId, liveChannelId, query, includeDetail, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1950,7 +1949,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductGroupCall(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetProductGroupCall(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2027,7 +2026,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetProductGroupValidateBeforeCall(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetProductGroupValidateBeforeCall(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'originProductNo' is set
         if (originProductNo == null) {
             throw new ApiException("Missing the required parameter 'originProductNo' when calling naverGetProductGroup(Async)");
@@ -2059,7 +2058,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetProductGroup(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetProductGroup(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetProductGroupWithHttpInfo(originProductNo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2086,7 +2085,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetProductGroupWithHttpInfo(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetProductGroupWithHttpInfo(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetProductGroupValidateBeforeCall(originProductNo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2115,7 +2114,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductGroupAsync(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetProductGroupAsync(String originProductNo, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetProductGroupValidateBeforeCall(originProductNo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2145,7 +2144,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductReviewSummaryCall(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetProductReviewSummaryCall(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2226,7 +2225,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetProductReviewSummaryValidateBeforeCall(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetProductReviewSummaryValidateBeforeCall(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'originProductNo' is set
         if (originProductNo == null) {
             throw new ApiException("Missing the required parameter 'originProductNo' when calling naverGetProductReviewSummary(Async)");
@@ -2259,7 +2258,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetProductReviewSummary(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetProductReviewSummary(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetProductReviewSummaryWithHttpInfo(originProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2287,7 +2286,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetProductReviewSummaryWithHttpInfo(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetProductReviewSummaryWithHttpInfo(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetProductReviewSummaryValidateBeforeCall(originProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2317,7 +2316,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetProductReviewSummaryAsync(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetProductReviewSummaryAsync(String originProductNo, String leafCategoryId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetProductReviewSummaryValidateBeforeCall(originProductNo, leafCategoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2346,7 +2345,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewDetailCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewDetailCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2423,7 +2422,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetReviewDetailValidateBeforeCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetReviewDetailValidateBeforeCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'reviewId' is set
         if (reviewId == null) {
             throw new ApiException("Missing the required parameter 'reviewId' when calling naverGetReviewDetail(Async)");
@@ -2455,7 +2454,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetReviewDetail(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetReviewDetail(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetReviewDetailWithHttpInfo(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2482,7 +2481,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetReviewDetailWithHttpInfo(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetReviewDetailWithHttpInfo(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetReviewDetailValidateBeforeCall(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2511,7 +2510,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewDetailAsync(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewDetailAsync(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetReviewDetailValidateBeforeCall(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2540,7 +2539,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewPageDataCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewPageDataCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2617,7 +2616,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetReviewPageDataValidateBeforeCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetReviewPageDataValidateBeforeCall(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'reviewId' is set
         if (reviewId == null) {
             throw new ApiException("Missing the required parameter 'reviewId' when calling naverGetReviewPageData(Async)");
@@ -2649,7 +2648,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetReviewPageData(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetReviewPageData(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetReviewPageDataWithHttpInfo(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2676,7 +2675,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetReviewPageDataWithHttpInfo(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetReviewPageDataWithHttpInfo(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetReviewPageDataValidateBeforeCall(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2705,7 +2704,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewPageDataAsync(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewPageDataAsync(String reviewId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetReviewPageDataValidateBeforeCall(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2735,7 +2734,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewVideoKeyCall(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewVideoKeyCall(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -2819,7 +2818,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetReviewVideoKeyValidateBeforeCall(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetReviewVideoKeyValidateBeforeCall(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'attachVid' is set
         if (attachVid == null) {
             throw new ApiException("Missing the required parameter 'attachVid' when calling naverGetReviewVideoKey(Async)");
@@ -2857,7 +2856,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetReviewVideoKey(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetReviewVideoKey(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetReviewVideoKeyWithHttpInfo(attachVid, stamp, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -2885,7 +2884,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetReviewVideoKeyWithHttpInfo(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetReviewVideoKeyWithHttpInfo(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetReviewVideoKeyValidateBeforeCall(attachVid, stamp, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -2915,7 +2914,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetReviewVideoKeyAsync(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetReviewVideoKeyAsync(String attachVid, String stamp, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetReviewVideoKeyValidateBeforeCall(attachVid, stamp, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -2946,7 +2945,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreBestsellersCall(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreBestsellersCall(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3031,7 +3030,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetStoreBestsellersValidateBeforeCall(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetStoreBestsellersValidateBeforeCall(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeUrl' is set
         if (storeUrl == null) {
             throw new ApiException("Missing the required parameter 'storeUrl' when calling naverGetStoreBestsellers(Async)");
@@ -3065,7 +3064,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetStoreBestsellers(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetStoreBestsellers(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetStoreBestsellersWithHttpInfo(storeUrl, host, period, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3094,7 +3093,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetStoreBestsellersWithHttpInfo(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetStoreBestsellersWithHttpInfo(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetStoreBestsellersValidateBeforeCall(storeUrl, host, period, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3125,7 +3124,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreBestsellersAsync(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreBestsellersAsync(String storeUrl, String host, String period, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetStoreBestsellersValidateBeforeCall(storeUrl, host, period, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -3155,7 +3154,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreCategoriesCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreCategoriesCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3236,7 +3235,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetStoreCategoriesValidateBeforeCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetStoreCategoriesValidateBeforeCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeUrl' is set
         if (storeUrl == null) {
             throw new ApiException("Missing the required parameter 'storeUrl' when calling naverGetStoreCategories(Async)");
@@ -3269,7 +3268,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetStoreCategories(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetStoreCategories(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetStoreCategoriesWithHttpInfo(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3297,7 +3296,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetStoreCategoriesWithHttpInfo(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetStoreCategoriesWithHttpInfo(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetStoreCategoriesValidateBeforeCall(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3327,7 +3326,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreCategoriesAsync(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreCategoriesAsync(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetStoreCategoriesValidateBeforeCall(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -3362,7 +3361,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreProductsCall(String storeUrl, String host, String categoryId, Integer page, Integer size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreProductsCall(String storeUrl, String host, String categoryId, Long page, Long size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3463,7 +3462,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetStoreProductsValidateBeforeCall(String storeUrl, String host, String categoryId, Integer page, Integer size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetStoreProductsValidateBeforeCall(String storeUrl, String host, String categoryId, Long page, Long size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeUrl' is set
         if (storeUrl == null) {
             throw new ApiException("Missing the required parameter 'storeUrl' when calling naverGetStoreProducts(Async)");
@@ -3501,7 +3500,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetStoreProducts(String storeUrl, String host, String categoryId, Integer page, Integer size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetStoreProducts(String storeUrl, String host, String categoryId, Long page, Long size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetStoreProductsWithHttpInfo(storeUrl, host, categoryId, page, size, sort, channelUid, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3534,7 +3533,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetStoreProductsWithHttpInfo(String storeUrl, String host, String categoryId, Integer page, Integer size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetStoreProductsWithHttpInfo(String storeUrl, String host, String categoryId, Long page, Long size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetStoreProductsValidateBeforeCall(storeUrl, host, categoryId, page, size, sort, channelUid, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3569,7 +3568,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreProductsAsync(String storeUrl, String host, String categoryId, Integer page, Integer size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreProductsAsync(String storeUrl, String host, String categoryId, Long page, Long size, String sort, String channelUid, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetStoreProductsValidateBeforeCall(storeUrl, host, categoryId, page, size, sort, channelUid, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -3599,7 +3598,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreProfileCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreProfileCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3680,7 +3679,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverGetStoreProfileValidateBeforeCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverGetStoreProfileValidateBeforeCall(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeUrl' is set
         if (storeUrl == null) {
             throw new ApiException("Missing the required parameter 'storeUrl' when calling naverGetStoreProfile(Async)");
@@ -3713,7 +3712,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverGetStoreProfile(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverGetStoreProfile(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverGetStoreProfileWithHttpInfo(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3741,7 +3740,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverGetStoreProfileWithHttpInfo(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverGetStoreProfileWithHttpInfo(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverGetStoreProfileValidateBeforeCall(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3771,7 +3770,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverGetStoreProfileAsync(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverGetStoreProfileAsync(String storeUrl, String host, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverGetStoreProfileValidateBeforeCall(storeUrl, host, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -3801,7 +3800,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverImageSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverImageSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -3885,7 +3884,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverImageSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverImageSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverImageSearch(Async)");
@@ -3918,7 +3917,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverImageSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverImageSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverImageSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -3946,7 +3945,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverImageSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverImageSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverImageSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -3976,7 +3975,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverImageSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverImageSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverImageSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -4005,7 +4004,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverKnowledgeInSearchCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverKnowledgeInSearchCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -4085,7 +4084,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverKnowledgeInSearchValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverKnowledgeInSearchValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverKnowledgeInSearch(Async)");
@@ -4117,7 +4116,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverKnowledgeInSearch(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverKnowledgeInSearch(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverKnowledgeInSearchWithHttpInfo(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -4144,7 +4143,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverKnowledgeInSearchWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverKnowledgeInSearchWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverKnowledgeInSearchValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -4173,7 +4172,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverKnowledgeInSearchAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverKnowledgeInSearchAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverKnowledgeInSearchValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -4203,7 +4202,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveBroadcastProductCategoriesCall(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveBroadcastProductCategoriesCall(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -4284,7 +4283,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveBroadcastProductCategoriesValidateBeforeCall(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveBroadcastProductCategoriesValidateBeforeCall(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'broadcastId' is set
         if (broadcastId == null) {
             throw new ApiException("Missing the required parameter 'broadcastId' when calling naverListLiveBroadcastProductCategories(Async)");
@@ -4317,7 +4316,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveBroadcastProductCategories(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveBroadcastProductCategories(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveBroadcastProductCategoriesWithHttpInfo(broadcastId, attachmentType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -4345,7 +4344,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveBroadcastProductCategoriesWithHttpInfo(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveBroadcastProductCategoriesWithHttpInfo(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveBroadcastProductCategoriesValidateBeforeCall(broadcastId, attachmentType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -4375,7 +4374,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveBroadcastProductCategoriesAsync(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveBroadcastProductCategoriesAsync(String broadcastId, String attachmentType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveBroadcastProductCategoriesValidateBeforeCall(broadcastId, attachmentType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -4406,7 +4405,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveBroadcastProductsCall(String broadcastId, Integer page, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveBroadcastProductsCall(String broadcastId, Long page, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -4491,7 +4490,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveBroadcastProductsValidateBeforeCall(String broadcastId, Integer page, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveBroadcastProductsValidateBeforeCall(String broadcastId, Long page, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'broadcastId' is set
         if (broadcastId == null) {
             throw new ApiException("Missing the required parameter 'broadcastId' when calling naverListLiveBroadcastProducts(Async)");
@@ -4525,7 +4524,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveBroadcastProducts(String broadcastId, Integer page, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveBroadcastProducts(String broadcastId, Long page, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveBroadcastProductsWithHttpInfo(broadcastId, page, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -4554,7 +4553,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveBroadcastProductsWithHttpInfo(String broadcastId, Integer page, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveBroadcastProductsWithHttpInfo(String broadcastId, Long page, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveBroadcastProductsValidateBeforeCall(broadcastId, page, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -4585,7 +4584,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveBroadcastProductsAsync(String broadcastId, Integer page, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveBroadcastProductsAsync(String broadcastId, Long page, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveBroadcastProductsValidateBeforeCall(broadcastId, page, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -4614,7 +4613,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelBroadcastsCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelBroadcastsCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -4691,7 +4690,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveChannelBroadcastsValidateBeforeCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveChannelBroadcastsValidateBeforeCall(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'channelId' is set
         if (channelId == null) {
             throw new ApiException("Missing the required parameter 'channelId' when calling naverListLiveChannelBroadcasts(Async)");
@@ -4723,7 +4722,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveChannelBroadcasts(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveChannelBroadcasts(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveChannelBroadcastsWithHttpInfo(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -4750,7 +4749,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveChannelBroadcastsWithHttpInfo(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveChannelBroadcastsWithHttpInfo(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveChannelBroadcastsValidateBeforeCall(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -4779,7 +4778,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelBroadcastsAsync(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelBroadcastsAsync(String channelId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveChannelBroadcastsValidateBeforeCall(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -4810,7 +4809,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelProductsCall(String channelId, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelProductsCall(String channelId, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -4895,7 +4894,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveChannelProductsValidateBeforeCall(String channelId, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveChannelProductsValidateBeforeCall(String channelId, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'channelId' is set
         if (channelId == null) {
             throw new ApiException("Missing the required parameter 'channelId' when calling naverListLiveChannelProducts(Async)");
@@ -4929,7 +4928,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveChannelProducts(String channelId, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveChannelProducts(String channelId, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveChannelProductsWithHttpInfo(channelId, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -4958,7 +4957,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveChannelProductsWithHttpInfo(String channelId, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveChannelProductsWithHttpInfo(String channelId, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveChannelProductsValidateBeforeCall(channelId, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -4989,7 +4988,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelProductsAsync(String channelId, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelProductsAsync(String channelId, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveChannelProductsValidateBeforeCall(channelId, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -5021,7 +5020,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelShortclipsCall(String channelId, String sortType, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelShortclipsCall(String channelId, String sortType, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5110,7 +5109,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveChannelShortclipsValidateBeforeCall(String channelId, String sortType, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveChannelShortclipsValidateBeforeCall(String channelId, String sortType, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'channelId' is set
         if (channelId == null) {
             throw new ApiException("Missing the required parameter 'channelId' when calling naverListLiveChannelShortclips(Async)");
@@ -5145,7 +5144,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveChannelShortclips(String channelId, String sortType, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveChannelShortclips(String channelId, String sortType, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveChannelShortclipsWithHttpInfo(channelId, sortType, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -5175,7 +5174,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveChannelShortclipsWithHttpInfo(String channelId, String sortType, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveChannelShortclipsWithHttpInfo(String channelId, String sortType, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveChannelShortclipsValidateBeforeCall(channelId, sortType, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -5207,7 +5206,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveChannelShortclipsAsync(String channelId, String sortType, String next, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveChannelShortclipsAsync(String channelId, String sortType, String next, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveChannelShortclipsValidateBeforeCall(channelId, sortType, next, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -5238,7 +5237,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveReplayProductsCall(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveReplayProductsCall(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5323,7 +5322,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveReplayProductsValidateBeforeCall(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveReplayProductsValidateBeforeCall(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'broadcastId' is set
         if (broadcastId == null) {
             throw new ApiException("Missing the required parameter 'broadcastId' when calling naverListLiveReplayProducts(Async)");
@@ -5357,7 +5356,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveReplayProducts(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveReplayProducts(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveReplayProductsWithHttpInfo(broadcastId, includeBefore, next, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -5386,7 +5385,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveReplayProductsWithHttpInfo(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveReplayProductsWithHttpInfo(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveReplayProductsValidateBeforeCall(broadcastId, includeBefore, next, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -5417,7 +5416,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveReplayProductsAsync(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveReplayProductsAsync(String broadcastId, Boolean includeBefore, String next, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveReplayProductsValidateBeforeCall(broadcastId, includeBefore, next, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -5450,7 +5449,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveShortclipProductsCall(String shortclipId, String attachmentType, Integer page, Integer size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListLiveShortclipProductsCall(String shortclipId, String attachmentType, Long page, Long size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5543,7 +5542,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListLiveShortclipProductsValidateBeforeCall(String shortclipId, String attachmentType, Integer page, Integer size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListLiveShortclipProductsValidateBeforeCall(String shortclipId, String attachmentType, Long page, Long size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'shortclipId' is set
         if (shortclipId == null) {
             throw new ApiException("Missing the required parameter 'shortclipId' when calling naverListLiveShortclipProducts(Async)");
@@ -5579,7 +5578,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListLiveShortclipProducts(String shortclipId, String attachmentType, Integer page, Integer size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListLiveShortclipProducts(String shortclipId, String attachmentType, Long page, Long size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListLiveShortclipProductsWithHttpInfo(shortclipId, attachmentType, page, size, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -5610,7 +5609,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListLiveShortclipProductsWithHttpInfo(String shortclipId, String attachmentType, Integer page, Integer size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListLiveShortclipProductsWithHttpInfo(String shortclipId, String attachmentType, Long page, Long size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListLiveShortclipProductsValidateBeforeCall(shortclipId, attachmentType, page, size, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -5643,7 +5642,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListLiveShortclipProductsAsync(String shortclipId, String attachmentType, Integer page, Integer size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListLiveShortclipProductsAsync(String shortclipId, String attachmentType, Long page, Long size, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListLiveShortclipProductsValidateBeforeCall(shortclipId, attachmentType, page, size, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -5677,7 +5676,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListProductQACall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListProductQACall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -5774,7 +5773,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListProductQAValidateBeforeCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListProductQAValidateBeforeCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'originProductNo' is set
         if (originProductNo == null) {
             throw new ApiException("Missing the required parameter 'originProductNo' when calling naverListProductQA(Async)");
@@ -5821,7 +5820,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListProductQA(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListProductQA(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListProductQAWithHttpInfo(originProductNo, storeUrl, productNo, host, channelUid, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -5853,7 +5852,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListProductQAWithHttpInfo(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListProductQAWithHttpInfo(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListProductQAValidateBeforeCall(originProductNo, storeUrl, productNo, host, channelUid, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -5887,7 +5886,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListProductQAAsync(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListProductQAAsync(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListProductQAValidateBeforeCall(originProductNo, storeUrl, productNo, host, channelUid, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -5923,7 +5922,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListProductReviewsCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer checkoutMerchantNo, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverListProductReviewsCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long checkoutMerchantNo, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -6028,7 +6027,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverListProductReviewsValidateBeforeCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer checkoutMerchantNo, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverListProductReviewsValidateBeforeCall(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long checkoutMerchantNo, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'originProductNo' is set
         if (originProductNo == null) {
             throw new ApiException("Missing the required parameter 'originProductNo' when calling naverListProductReviews(Async)");
@@ -6077,7 +6076,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverListProductReviews(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer checkoutMerchantNo, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverListProductReviews(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long checkoutMerchantNo, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverListProductReviewsWithHttpInfo(originProductNo, storeUrl, productNo, host, channelUid, checkoutMerchantNo, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -6111,7 +6110,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverListProductReviewsWithHttpInfo(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer checkoutMerchantNo, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverListProductReviewsWithHttpInfo(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long checkoutMerchantNo, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverListProductReviewsValidateBeforeCall(originProductNo, storeUrl, productNo, host, channelUid, checkoutMerchantNo, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -6147,7 +6146,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverListProductReviewsAsync(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Integer checkoutMerchantNo, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverListProductReviewsAsync(String originProductNo, String storeUrl, String productNo, String host, String channelUid, Long checkoutMerchantNo, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverListProductReviewsValidateBeforeCall(originProductNo, storeUrl, productNo, host, channelUid, checkoutMerchantNo, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -6177,7 +6176,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverBlogSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverBlogSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -6261,7 +6260,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverBlogSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverBlogSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverNaverBlogSearch(Async)");
@@ -6294,7 +6293,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverBlogSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverBlogSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverBlogSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -6322,7 +6321,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverBlogSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverBlogSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverBlogSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -6352,7 +6351,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverBlogSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverBlogSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverBlogSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -6388,7 +6387,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverDatalabShoppingKeywordInsightCall(String categoryId, String startDate, String endDate, String timeUnit, Integer count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverDatalabShoppingKeywordInsightCall(String categoryId, String startDate, String endDate, String timeUnit, Long count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -6496,7 +6495,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverDatalabShoppingKeywordInsightValidateBeforeCall(String categoryId, String startDate, String endDate, String timeUnit, Integer count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverDatalabShoppingKeywordInsightValidateBeforeCall(String categoryId, String startDate, String endDate, String timeUnit, Long count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'categoryId' is set
         if (categoryId == null) {
             throw new ApiException("Missing the required parameter 'categoryId' when calling naverNaverDatalabShoppingKeywordInsight(Async)");
@@ -6545,7 +6544,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverDatalabShoppingKeywordInsight(String categoryId, String startDate, String endDate, String timeUnit, Integer count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverDatalabShoppingKeywordInsight(String categoryId, String startDate, String endDate, String timeUnit, Long count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverDatalabShoppingKeywordInsightWithHttpInfo(categoryId, startDate, endDate, timeUnit, count, age, gender, device, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -6579,7 +6578,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverDatalabShoppingKeywordInsightWithHttpInfo(String categoryId, String startDate, String endDate, String timeUnit, Integer count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverDatalabShoppingKeywordInsightWithHttpInfo(String categoryId, String startDate, String endDate, String timeUnit, Long count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverDatalabShoppingKeywordInsightValidateBeforeCall(categoryId, startDate, endDate, timeUnit, count, age, gender, device, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -6615,7 +6614,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverDatalabShoppingKeywordInsightAsync(String categoryId, String startDate, String endDate, String timeUnit, Integer count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverDatalabShoppingKeywordInsightAsync(String categoryId, String startDate, String endDate, String timeUnit, Long count, String age, String gender, String device, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverDatalabShoppingKeywordInsightValidateBeforeCall(categoryId, startDate, endDate, timeUnit, count, age, gender, device, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -6646,7 +6645,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverNewsSearchCall(String query, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverNewsSearchCall(String query, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -6734,7 +6733,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverNewsSearchValidateBeforeCall(String query, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverNewsSearchValidateBeforeCall(String query, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverNaverNewsSearch(Async)");
@@ -6768,7 +6767,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverNewsSearch(String query, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverNewsSearch(String query, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverNewsSearchWithHttpInfo(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -6797,7 +6796,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverNewsSearchWithHttpInfo(String query, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverNewsSearchWithHttpInfo(String query, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverNewsSearchValidateBeforeCall(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -6828,7 +6827,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverNewsSearchAsync(String query, Integer page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverNewsSearchAsync(String query, Long page, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverNewsSearchValidateBeforeCall(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -6857,7 +6856,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceDetailCall(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceDetailCall(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -6934,7 +6933,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverPlaceDetailValidateBeforeCall(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverPlaceDetailValidateBeforeCall(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'placeId' is set
         if (placeId == null) {
             throw new ApiException("Missing the required parameter 'placeId' when calling naverNaverPlaceDetail(Async)");
@@ -6966,7 +6965,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverPlaceDetail(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverPlaceDetail(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverPlaceDetailWithHttpInfo(placeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -6993,7 +6992,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverPlaceDetailWithHttpInfo(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverPlaceDetailWithHttpInfo(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverPlaceDetailValidateBeforeCall(placeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -7022,7 +7021,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceDetailAsync(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceDetailAsync(String placeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverPlaceDetailValidateBeforeCall(placeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -7055,7 +7054,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceLocalSearchCall(String query, Integer start, Integer display, BigDecimal x, BigDecimal y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceLocalSearchCall(String query, Long start, Long display, Double x, Double y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -7151,7 +7150,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverPlaceLocalSearchValidateBeforeCall(String query, Integer start, Integer display, BigDecimal x, BigDecimal y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverPlaceLocalSearchValidateBeforeCall(String query, Long start, Long display, Double x, Double y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverNaverPlaceLocalSearch(Async)");
@@ -7187,7 +7186,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverPlaceLocalSearch(String query, Integer start, Integer display, BigDecimal x, BigDecimal y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverPlaceLocalSearch(String query, Long start, Long display, Double x, Double y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverPlaceLocalSearchWithHttpInfo(query, start, display, x, y, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -7218,7 +7217,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverPlaceLocalSearchWithHttpInfo(String query, Integer start, Integer display, BigDecimal x, BigDecimal y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverPlaceLocalSearchWithHttpInfo(String query, Long start, Long display, Double x, Double y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverPlaceLocalSearchValidateBeforeCall(query, start, display, x, y, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -7251,7 +7250,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceLocalSearchAsync(String query, Integer start, Integer display, BigDecimal x, BigDecimal y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceLocalSearchAsync(String query, Long start, Long display, Double x, Double y, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverPlaceLocalSearchValidateBeforeCall(query, start, display, x, y, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -7282,7 +7281,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceVisitorReviewsCall(String placeId, String cursor, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceVisitorReviewsCall(String placeId, String cursor, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -7367,7 +7366,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverPlaceVisitorReviewsValidateBeforeCall(String placeId, String cursor, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverPlaceVisitorReviewsValidateBeforeCall(String placeId, String cursor, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'placeId' is set
         if (placeId == null) {
             throw new ApiException("Missing the required parameter 'placeId' when calling naverNaverPlaceVisitorReviews(Async)");
@@ -7401,7 +7400,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverPlaceVisitorReviews(String placeId, String cursor, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverPlaceVisitorReviews(String placeId, String cursor, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverPlaceVisitorReviewsWithHttpInfo(placeId, cursor, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -7430,7 +7429,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverPlaceVisitorReviewsWithHttpInfo(String placeId, String cursor, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverPlaceVisitorReviewsWithHttpInfo(String placeId, String cursor, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverPlaceVisitorReviewsValidateBeforeCall(placeId, cursor, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -7461,7 +7460,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverPlaceVisitorReviewsAsync(String placeId, String cursor, Integer size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverPlaceVisitorReviewsAsync(String placeId, String cursor, Long size, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverPlaceVisitorReviewsValidateBeforeCall(placeId, cursor, size, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -7727,7 +7726,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingBestsellerRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingBestsellerRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -7819,7 +7818,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverShoppingBestsellerRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverShoppingBestsellerRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverNaverShoppingBestsellerRankingsCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -7849,7 +7848,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverShoppingBestsellerRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverShoppingBestsellerRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverShoppingBestsellerRankingsWithHttpInfo(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -7879,7 +7878,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverShoppingBestsellerRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverShoppingBestsellerRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverShoppingBestsellerRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -7911,7 +7910,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingBestsellerRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingBestsellerRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverShoppingBestsellerRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -7938,7 +7937,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingCategoryReferenceCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingCategoryReferenceCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8014,7 +8013,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverShoppingCategoryReferenceValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverShoppingCategoryReferenceValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverNaverShoppingCategoryReferenceCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -8039,7 +8038,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverShoppingCategoryReference(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverShoppingCategoryReference(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverShoppingCategoryReferenceWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -8064,7 +8063,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverShoppingCategoryReferenceWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverShoppingCategoryReferenceWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverShoppingCategoryReferenceValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -8091,7 +8090,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingCategoryReferenceAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingCategoryReferenceAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverShoppingCategoryReferenceValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -8123,7 +8122,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingTrendingKeywordRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingTrendingKeywordRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8215,7 +8214,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverShoppingTrendingKeywordRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverShoppingTrendingKeywordRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'categoryId' is set
         if (categoryId == null) {
             throw new ApiException("Missing the required parameter 'categoryId' when calling naverNaverShoppingTrendingKeywordRankings(Async)");
@@ -8250,7 +8249,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverShoppingTrendingKeywordRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverShoppingTrendingKeywordRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverShoppingTrendingKeywordRankingsWithHttpInfo(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -8280,7 +8279,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverShoppingTrendingKeywordRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverShoppingTrendingKeywordRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverShoppingTrendingKeywordRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -8312,7 +8311,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverShoppingTrendingKeywordRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverShoppingTrendingKeywordRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverShoppingTrendingKeywordRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -8343,7 +8342,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverWebSearchCall(String query, Integer page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverNaverWebSearchCall(String query, Long page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8431,7 +8430,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverNaverWebSearchValidateBeforeCall(String query, Integer page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverNaverWebSearchValidateBeforeCall(String query, Long page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverNaverWebSearch(Async)");
@@ -8465,7 +8464,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverNaverWebSearch(String query, Integer page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverNaverWebSearch(String query, Long page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverNaverWebSearchWithHttpInfo(query, page, view, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -8494,7 +8493,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverNaverWebSearchWithHttpInfo(String query, Integer page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverNaverWebSearchWithHttpInfo(String query, Long page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverNaverWebSearchValidateBeforeCall(query, page, view, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -8525,7 +8524,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverNaverWebSearchAsync(String query, Integer page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverNaverWebSearchAsync(String query, Long page, String view, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverNaverWebSearchValidateBeforeCall(query, page, view, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -8554,7 +8553,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverSearchSuggestionsCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverSearchSuggestionsCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8634,7 +8633,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverSearchSuggestionsValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverSearchSuggestionsValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverSearchSuggestions(Async)");
@@ -8666,7 +8665,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverSearchSuggestions(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverSearchSuggestions(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverSearchSuggestionsWithHttpInfo(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -8693,7 +8692,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverSearchSuggestionsWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverSearchSuggestionsWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverSearchSuggestionsValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -8722,7 +8721,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverSearchSuggestionsAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverSearchSuggestionsAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverSearchSuggestionsValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -8751,7 +8750,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingBrandCategoriesCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingBrandCategoriesCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -8831,7 +8830,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingBrandCategoriesValidateBeforeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingBrandCategoriesValidateBeforeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingBrandCategoriesCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -8858,7 +8857,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingBrandCategories(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingBrandCategories(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingBrandCategoriesWithHttpInfo(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -8885,7 +8884,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingBrandCategoriesWithHttpInfo(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingBrandCategoriesWithHttpInfo(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingBrandCategoriesValidateBeforeCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -8914,7 +8913,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingBrandCategoriesAsync(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingBrandCategoriesAsync(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingBrandCategoriesValidateBeforeCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -8946,7 +8945,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingBrandRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingBrandRankingsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -9038,7 +9037,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingBrandRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingBrandRankingsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingBrandRankingsCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -9068,7 +9067,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingBrandRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingBrandRankings(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingBrandRankingsWithHttpInfo(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -9098,7 +9097,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingBrandRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingBrandRankingsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingBrandRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -9130,7 +9129,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingBrandRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingBrandRankingsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingBrandRankingsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -9161,7 +9160,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingCatalogSearchCall(String query, String sort, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingCatalogSearchCall(String query, String sort, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -9249,7 +9248,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingCatalogSearchValidateBeforeCall(String query, String sort, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingCatalogSearchValidateBeforeCall(String query, String sort, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverShoppingCatalogSearch(Async)");
@@ -9283,7 +9282,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingCatalogSearch(String query, String sort, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingCatalogSearch(String query, String sort, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingCatalogSearchWithHttpInfo(query, sort, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -9312,7 +9311,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingCatalogSearchWithHttpInfo(String query, String sort, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingCatalogSearchWithHttpInfo(String query, String sort, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingCatalogSearchValidateBeforeCall(query, sort, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -9343,7 +9342,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingCatalogSearchAsync(String query, String sort, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingCatalogSearchAsync(String query, String sort, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingCatalogSearchValidateBeforeCall(query, sort, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -9372,7 +9371,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingCategoryTreeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingCategoryTreeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -9452,7 +9451,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingCategoryTreeValidateBeforeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingCategoryTreeValidateBeforeCall(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingCategoryTreeCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -9479,7 +9478,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingCategoryTree(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingCategoryTree(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingCategoryTreeWithHttpInfo(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -9506,7 +9505,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingCategoryTreeWithHttpInfo(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingCategoryTreeWithHttpInfo(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingCategoryTreeValidateBeforeCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -9535,7 +9534,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingCategoryTreeAsync(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingCategoryTreeAsync(String parentId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingCategoryTreeValidateBeforeCall(parentId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -9564,7 +9563,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingDealsCall(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingDealsCall(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -9644,7 +9643,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingDealsValidateBeforeCall(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingDealsValidateBeforeCall(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'gender' is set
         if (gender == null) {
             throw new ApiException("Missing the required parameter 'gender' when calling naverShoppingDeals(Async)");
@@ -9676,7 +9675,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingDeals(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingDeals(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingDealsWithHttpInfo(gender, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -9703,7 +9702,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingDealsWithHttpInfo(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingDealsWithHttpInfo(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingDealsValidateBeforeCall(gender, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -9732,7 +9731,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingDealsAsync(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingDealsAsync(String gender, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingDealsValidateBeforeCall(gender, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -9763,7 +9762,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingFilteredSearchCall(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingFilteredSearchCall(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -9851,7 +9850,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingFilteredSearchValidateBeforeCall(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingFilteredSearchValidateBeforeCall(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverShoppingFilteredSearch(Async)");
@@ -9885,7 +9884,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingFilteredSearch(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingFilteredSearch(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingFilteredSearchWithHttpInfo(query, brandId, attributeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -9914,7 +9913,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingFilteredSearchWithHttpInfo(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingFilteredSearchWithHttpInfo(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingFilteredSearchValidateBeforeCall(query, brandId, attributeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -9945,7 +9944,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingFilteredSearchAsync(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingFilteredSearchAsync(String query, String brandId, String attributeId, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingFilteredSearchValidateBeforeCall(query, brandId, attributeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -9972,7 +9971,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingItItemsCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingItItemsCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10048,7 +10047,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingItItemsValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingItItemsValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingItItemsCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -10073,7 +10072,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingItItems(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingItItems(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingItItemsWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -10098,7 +10097,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingItItemsWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingItItemsWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingItItemsValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -10125,7 +10124,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingItItemsAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingItItemsAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingItItemsValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -10157,7 +10156,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingKeywordPeriodsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingKeywordPeriodsCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10249,7 +10248,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingKeywordPeriodsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingKeywordPeriodsValidateBeforeCall(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingKeywordPeriodsCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -10279,7 +10278,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingKeywordPeriods(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingKeywordPeriods(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingKeywordPeriodsWithHttpInfo(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -10309,7 +10308,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingKeywordPeriodsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingKeywordPeriodsWithHttpInfo(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingKeywordPeriodsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -10341,7 +10340,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingKeywordPeriodsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingKeywordPeriodsAsync(String categoryId, String ageType, String sortType, String periodType, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingKeywordPeriodsValidateBeforeCall(categoryId, ageType, sortType, periodType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -10368,7 +10367,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingLiveKeywordRankingsCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingLiveKeywordRankingsCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10444,7 +10443,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingLiveKeywordRankingsValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingLiveKeywordRankingsValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return naverShoppingLiveKeywordRankingsCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -10469,7 +10468,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingLiveKeywordRankings(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingLiveKeywordRankings(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingLiveKeywordRankingsWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -10494,7 +10493,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingLiveKeywordRankingsWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingLiveKeywordRankingsWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingLiveKeywordRankingsValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -10521,7 +10520,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingLiveKeywordRankingsAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingLiveKeywordRankingsAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingLiveKeywordRankingsValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -10550,7 +10549,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingPriceCompareCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingPriceCompareCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10630,7 +10629,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingPriceCompareValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingPriceCompareValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverShoppingPriceCompare(Async)");
@@ -10662,7 +10661,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingPriceCompare(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingPriceCompare(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingPriceCompareWithHttpInfo(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -10689,7 +10688,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingPriceCompareWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingPriceCompareWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingPriceCompareValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -10718,7 +10717,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingPriceCompareAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingPriceCompareAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingPriceCompareValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -10748,7 +10747,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingProductSearchCall(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingProductSearchCall(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10832,7 +10831,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingProductSearchValidateBeforeCall(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingProductSearchValidateBeforeCall(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverShoppingProductSearch(Async)");
@@ -10865,7 +10864,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingProductSearch(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingProductSearch(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingProductSearchWithHttpInfo(query, tab, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -10893,7 +10892,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingProductSearchWithHttpInfo(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingProductSearchWithHttpInfo(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingProductSearchValidateBeforeCall(query, tab, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -10923,7 +10922,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingProductSearchAsync(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingProductSearchAsync(String query, String tab, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingProductSearchValidateBeforeCall(query, tab, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -10952,7 +10951,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingSearchFiltersCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingSearchFiltersCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -11032,7 +11031,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingSearchFiltersValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingSearchFiltersValidateBeforeCall(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverShoppingSearchFilters(Async)");
@@ -11064,7 +11063,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingSearchFilters(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingSearchFilters(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingSearchFiltersWithHttpInfo(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -11091,7 +11090,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingSearchFiltersWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingSearchFiltersWithHttpInfo(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingSearchFiltersValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -11120,7 +11119,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingSearchFiltersAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingSearchFiltersAsync(String query, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingSearchFiltersValidateBeforeCall(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -11149,7 +11148,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingVerticalCall(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverShoppingVerticalCall(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -11226,7 +11225,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverShoppingVerticalValidateBeforeCall(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverShoppingVerticalValidateBeforeCall(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'vertical' is set
         if (vertical == null) {
             throw new ApiException("Missing the required parameter 'vertical' when calling naverShoppingVertical(Async)");
@@ -11258,7 +11257,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverShoppingVertical(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverShoppingVertical(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverShoppingVerticalWithHttpInfo(vertical, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -11285,7 +11284,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverShoppingVerticalWithHttpInfo(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverShoppingVerticalWithHttpInfo(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverShoppingVerticalValidateBeforeCall(vertical, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -11314,7 +11313,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverShoppingVerticalAsync(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverShoppingVerticalAsync(String vertical, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverShoppingVerticalValidateBeforeCall(vertical, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -11344,7 +11343,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverVideoSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverVideoSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -11428,7 +11427,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverVideoSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverVideoSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverVideoSearch(Async)");
@@ -11461,7 +11460,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverVideoSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverVideoSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverVideoSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -11489,7 +11488,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverVideoSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverVideoSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverVideoSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -11519,7 +11518,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverVideoSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverVideoSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverVideoSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -11549,7 +11548,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverWebVerticalSearchCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call naverWebVerticalSearchCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -11633,7 +11632,7 @@ public class NaverApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call naverWebVerticalSearchValidateBeforeCall(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call naverWebVerticalSearchValidateBeforeCall(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling naverWebVerticalSearch(Async)");
@@ -11666,7 +11665,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object naverWebVerticalSearch(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object naverWebVerticalSearch(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = naverWebVerticalSearchWithHttpInfo(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -11694,7 +11693,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> naverWebVerticalSearchWithHttpInfo(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> naverWebVerticalSearchWithHttpInfo(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = naverWebVerticalSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -11724,7 +11723,7 @@ public class NaverApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call naverWebVerticalSearchAsync(String query, Integer page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call naverWebVerticalSearchAsync(String query, Long page, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = naverWebVerticalSearchValidateBeforeCall(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();

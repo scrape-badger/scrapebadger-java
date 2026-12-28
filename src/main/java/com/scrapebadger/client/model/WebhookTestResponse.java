@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -60,12 +59,12 @@ public class WebhookTestResponse {
   public static final String SERIALIZED_NAME_STATUS_CODE = "status_code";
   @SerializedName(SERIALIZED_NAME_STATUS_CODE)
   @javax.annotation.Nullable
-  private Integer statusCode;
+  private Long statusCode;
 
   public static final String SERIALIZED_NAME_RESPONSE_TIME_MS = "response_time_ms";
   @SerializedName(SERIALIZED_NAME_RESPONSE_TIME_MS)
   @javax.annotation.Nonnull
-  private BigDecimal responseTimeMs;
+  private Double responseTimeMs;
 
   public static final String SERIALIZED_NAME_ERROR = "error";
   @SerializedName(SERIALIZED_NAME_ERROR)
@@ -94,26 +93,26 @@ public class WebhookTestResponse {
   }
 
 
-  public WebhookTestResponse statusCode(@javax.annotation.Nullable Integer statusCode) {
+  public WebhookTestResponse statusCode(@javax.annotation.Nullable Long statusCode) {
     this.statusCode = statusCode;
     return this;
   }
 
   /**
-   * Get statusCode
+   * HTTP status code from the webhook URL
    * @return statusCode
    */
   @javax.annotation.Nullable
-  public Integer getStatusCode() {
+  public Long getStatusCode() {
     return statusCode;
   }
 
-  public void setStatusCode(@javax.annotation.Nullable Integer statusCode) {
+  public void setStatusCode(@javax.annotation.Nullable Long statusCode) {
     this.statusCode = statusCode;
   }
 
 
-  public WebhookTestResponse responseTimeMs(@javax.annotation.Nonnull BigDecimal responseTimeMs) {
+  public WebhookTestResponse responseTimeMs(@javax.annotation.Nonnull Double responseTimeMs) {
     this.responseTimeMs = responseTimeMs;
     return this;
   }
@@ -123,11 +122,11 @@ public class WebhookTestResponse {
    * @return responseTimeMs
    */
   @javax.annotation.Nonnull
-  public BigDecimal getResponseTimeMs() {
+  public Double getResponseTimeMs() {
     return responseTimeMs;
   }
 
-  public void setResponseTimeMs(@javax.annotation.Nonnull BigDecimal responseTimeMs) {
+  public void setResponseTimeMs(@javax.annotation.Nonnull Double responseTimeMs) {
     this.responseTimeMs = responseTimeMs;
   }
 
@@ -138,7 +137,7 @@ public class WebhookTestResponse {
   }
 
   /**
-   * Get error
+   * Error message if delivery failed
    * @return error
    */
   @javax.annotation.Nullable

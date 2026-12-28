@@ -54,32 +54,32 @@ public class VintedPagination {
   public static final String SERIALIZED_NAME_CURRENT_PAGE = "current_page";
   @SerializedName(SERIALIZED_NAME_CURRENT_PAGE)
   @javax.annotation.Nonnull
-  private Integer currentPage;
+  private Long currentPage;
 
   public static final String SERIALIZED_NAME_TOTAL_PAGES = "total_pages";
   @SerializedName(SERIALIZED_NAME_TOTAL_PAGES)
   @javax.annotation.Nonnull
-  private Integer totalPages;
+  private Long totalPages;
 
   public static final String SERIALIZED_NAME_TOTAL_ENTRIES = "total_entries";
   @SerializedName(SERIALIZED_NAME_TOTAL_ENTRIES)
   @javax.annotation.Nonnull
-  private Integer totalEntries;
+  private Long totalEntries;
 
   public static final String SERIALIZED_NAME_PER_PAGE = "per_page";
   @SerializedName(SERIALIZED_NAME_PER_PAGE)
   @javax.annotation.Nonnull
-  private Integer perPage;
+  private Long perPage;
 
   public static final String SERIALIZED_NAME_TIME = "time";
   @SerializedName(SERIALIZED_NAME_TIME)
   @javax.annotation.Nullable
-  private Integer time;
+  private Long time;
 
   public VintedPagination() {
   }
 
-  public VintedPagination currentPage(@javax.annotation.Nonnull Integer currentPage) {
+  public VintedPagination currentPage(@javax.annotation.Nonnull Long currentPage) {
     this.currentPage = currentPage;
     return this;
   }
@@ -89,16 +89,16 @@ public class VintedPagination {
    * @return currentPage
    */
   @javax.annotation.Nonnull
-  public Integer getCurrentPage() {
+  public Long getCurrentPage() {
     return currentPage;
   }
 
-  public void setCurrentPage(@javax.annotation.Nonnull Integer currentPage) {
+  public void setCurrentPage(@javax.annotation.Nonnull Long currentPage) {
     this.currentPage = currentPage;
   }
 
 
-  public VintedPagination totalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public VintedPagination totalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
     return this;
   }
@@ -108,16 +108,16 @@ public class VintedPagination {
    * @return totalPages
    */
   @javax.annotation.Nonnull
-  public Integer getTotalPages() {
+  public Long getTotalPages() {
     return totalPages;
   }
 
-  public void setTotalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public void setTotalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
   }
 
 
-  public VintedPagination totalEntries(@javax.annotation.Nonnull Integer totalEntries) {
+  public VintedPagination totalEntries(@javax.annotation.Nonnull Long totalEntries) {
     this.totalEntries = totalEntries;
     return this;
   }
@@ -127,16 +127,16 @@ public class VintedPagination {
    * @return totalEntries
    */
   @javax.annotation.Nonnull
-  public Integer getTotalEntries() {
+  public Long getTotalEntries() {
     return totalEntries;
   }
 
-  public void setTotalEntries(@javax.annotation.Nonnull Integer totalEntries) {
+  public void setTotalEntries(@javax.annotation.Nonnull Long totalEntries) {
     this.totalEntries = totalEntries;
   }
 
 
-  public VintedPagination perPage(@javax.annotation.Nonnull Integer perPage) {
+  public VintedPagination perPage(@javax.annotation.Nonnull Long perPage) {
     this.perPage = perPage;
     return this;
   }
@@ -146,16 +146,16 @@ public class VintedPagination {
    * @return perPage
    */
   @javax.annotation.Nonnull
-  public Integer getPerPage() {
+  public Long getPerPage() {
     return perPage;
   }
 
-  public void setPerPage(@javax.annotation.Nonnull Integer perPage) {
+  public void setPerPage(@javax.annotation.Nonnull Long perPage) {
     this.perPage = perPage;
   }
 
 
-  public VintedPagination time(@javax.annotation.Nullable Integer time) {
+  public VintedPagination time(@javax.annotation.Nullable Long time) {
     this.time = time;
     return this;
   }
@@ -165,11 +165,11 @@ public class VintedPagination {
    * @return time
    */
   @javax.annotation.Nullable
-  public Integer getTime() {
+  public Long getTime() {
     return time;
   }
 
-  public void setTime(@javax.annotation.Nullable Integer time) {
+  public void setTime(@javax.annotation.Nullable Long time) {
     this.time = time;
   }
 

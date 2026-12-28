@@ -59,12 +59,12 @@ public class GitHubPagination {
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nullable
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_NEXT_PAGE = "next_page";
   @SerializedName(SERIALIZED_NAME_NEXT_PAGE)
   @javax.annotation.Nullable
-  private Integer nextPage;
+  private Long nextPage;
 
   public static final String SERIALIZED_NAME_NEXT_PAGE_TOKEN = "next_page_token";
   @SerializedName(SERIALIZED_NAME_NEXT_PAGE_TOKEN)
@@ -74,12 +74,12 @@ public class GitHubPagination {
   public static final String SERIALIZED_NAME_TOTAL = "total";
   @SerializedName(SERIALIZED_NAME_TOTAL)
   @javax.annotation.Nullable
-  private Integer total;
+  private Long total;
 
   public static final String SERIALIZED_NAME_PAGE_COUNT = "page_count";
   @SerializedName(SERIALIZED_NAME_PAGE_COUNT)
   @javax.annotation.Nullable
-  private Integer pageCount;
+  private Long pageCount;
 
   public GitHubPagination() {
   }
@@ -103,7 +103,7 @@ public class GitHubPagination {
   }
 
 
-  public GitHubPagination page(@javax.annotation.Nullable Integer page) {
+  public GitHubPagination page(@javax.annotation.Nullable Long page) {
     this.page = page;
     return this;
   }
@@ -113,16 +113,16 @@ public class GitHubPagination {
    * @return page
    */
   @javax.annotation.Nullable
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nullable Integer page) {
+  public void setPage(@javax.annotation.Nullable Long page) {
     this.page = page;
   }
 
 
-  public GitHubPagination nextPage(@javax.annotation.Nullable Integer nextPage) {
+  public GitHubPagination nextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
     return this;
   }
@@ -132,11 +132,11 @@ public class GitHubPagination {
    * @return nextPage
    */
   @javax.annotation.Nullable
-  public Integer getNextPage() {
+  public Long getNextPage() {
     return nextPage;
   }
 
-  public void setNextPage(@javax.annotation.Nullable Integer nextPage) {
+  public void setNextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
   }
 
@@ -147,7 +147,7 @@ public class GitHubPagination {
   }
 
   /**
-   * Get nextPageToken
+   * Opaque cursor for the stars tab only.
    * @return nextPageToken
    */
   @javax.annotation.Nullable
@@ -160,7 +160,7 @@ public class GitHubPagination {
   }
 
 
-  public GitHubPagination total(@javax.annotation.Nullable Integer total) {
+  public GitHubPagination total(@javax.annotation.Nullable Long total) {
     this.total = total;
     return this;
   }
@@ -170,16 +170,16 @@ public class GitHubPagination {
    * @return total
    */
   @javax.annotation.Nullable
-  public Integer getTotal() {
+  public Long getTotal() {
     return total;
   }
 
-  public void setTotal(@javax.annotation.Nullable Integer total) {
+  public void setTotal(@javax.annotation.Nullable Long total) {
     this.total = total;
   }
 
 
-  public GitHubPagination pageCount(@javax.annotation.Nullable Integer pageCount) {
+  public GitHubPagination pageCount(@javax.annotation.Nullable Long pageCount) {
     this.pageCount = pageCount;
     return this;
   }
@@ -189,11 +189,11 @@ public class GitHubPagination {
    * @return pageCount
    */
   @javax.annotation.Nullable
-  public Integer getPageCount() {
+  public Long getPageCount() {
     return pageCount;
   }
 
-  public void setPageCount(@javax.annotation.Nullable Integer pageCount) {
+  public void setPageCount(@javax.annotation.Nullable Long pageCount) {
     this.pageCount = pageCount;
   }
 

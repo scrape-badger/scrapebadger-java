@@ -8,11 +8,11 @@ Page metadata. Resend `time` to page a search deterministically.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**currentPage** | **Integer** |  |  |
-|**totalPages** | **Integer** |  |  |
-|**totalEntries** | **Integer** |  |  |
-|**perPage** | **Integer** |  |  |
-|**time** | **Integer** |  |  [optional] |
+|**currentPage** | **Long** |  |  |
+|**totalPages** | **Long** |  |  |
+|**totalEntries** | **Long** |  |  |
+|**perPage** | **Long** |  |  |
+|**time** | **Long** |  |  [optional] |
 
 
 

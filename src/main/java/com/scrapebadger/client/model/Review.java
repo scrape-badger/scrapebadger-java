@@ -76,7 +76,7 @@ public class Review {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nonnull
-  private Integer rating;
+  private Long rating;
 
   public static final String SERIALIZED_NAME_LANGUAGE = "language";
   @SerializedName(SERIALIZED_NAME_LANGUAGE)
@@ -101,7 +101,7 @@ public class Review {
   public static final String SERIALIZED_NAME_LIKES = "likes";
   @SerializedName(SERIALIZED_NAME_LIKES)
   @javax.annotation.Nonnull
-  private Integer likes;
+  private Long likes;
 
   public static final String SERIALIZED_NAME_SOURCE = "source";
   @SerializedName(SERIALIZED_NAME_SOURCE)
@@ -212,7 +212,7 @@ public class Review {
   }
 
 
-  public Review rating(@javax.annotation.Nonnull Integer rating) {
+  public Review rating(@javax.annotation.Nonnull Long rating) {
     this.rating = rating;
     return this;
   }
@@ -224,11 +224,11 @@ public class Review {
    * @return rating
    */
   @javax.annotation.Nonnull
-  public Integer getRating() {
+  public Long getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nonnull Integer rating) {
+  public void setRating(@javax.annotation.Nonnull Long rating) {
     this.rating = rating;
   }
 
@@ -277,7 +277,7 @@ public class Review {
   }
 
   /**
-   * Get experiencedAt
+   * Date of the experience.
    * @return experiencedAt
    */
   @javax.annotation.Nullable
@@ -309,7 +309,7 @@ public class Review {
   }
 
 
-  public Review likes(@javax.annotation.Nonnull Integer likes) {
+  public Review likes(@javax.annotation.Nonnull Long likes) {
     this.likes = likes;
     return this;
   }
@@ -319,11 +319,11 @@ public class Review {
    * @return likes
    */
   @javax.annotation.Nonnull
-  public Integer getLikes() {
+  public Long getLikes() {
     return likes;
   }
 
-  public void setLikes(@javax.annotation.Nonnull Integer likes) {
+  public void setLikes(@javax.annotation.Nonnull Long likes) {
     this.likes = likes;
   }
 
@@ -334,7 +334,7 @@ public class Review {
   }
 
   /**
-   * Get source
+   * How the review was collected, e.g. Organic, Invitation.
    * @return source
    */
   @javax.annotation.Nullable
@@ -429,7 +429,7 @@ public class Review {
   }
 
   /**
-   * Get reply
+   * The business&#39;s public reply.
    * @return reply
    */
   @javax.annotation.Nullable

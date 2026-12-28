@@ -24,7 +24,6 @@ import com.scrapebadger.client.model.VintedPrice;
 import com.scrapebadger.client.model.VintedSellerSummary;
 import com.scrapebadger.client.model.VintedUserSummary;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -61,7 +60,7 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -121,12 +120,12 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_FAVOURITE_COUNT = "favourite_count";
   @SerializedName(SERIALIZED_NAME_FAVOURITE_COUNT)
   @javax.annotation.Nullable
-  private Integer favouriteCount = 0;
+  private Long favouriteCount = 0l;
 
   public static final String SERIALIZED_NAME_VIEW_COUNT = "view_count";
   @SerializedName(SERIALIZED_NAME_VIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer viewCount = 0;
+  private Long viewCount = 0l;
 
   public static final String SERIALIZED_NAME_SERVICE_FEE = "service_fee";
   @SerializedName(SERIALIZED_NAME_SERVICE_FEE)
@@ -151,7 +150,7 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_SIMILARITY_SCORE = "similarity_score";
   @SerializedName(SERIALIZED_NAME_SIMILARITY_SCORE)
   @javax.annotation.Nullable
-  private BigDecimal similarityScore;
+  private Double similarityScore;
 
   public static final String SERIALIZED_NAME_USER = "user";
   @SerializedName(SERIALIZED_NAME_USER)
@@ -176,7 +175,7 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_CATALOG_ID = "catalog_id";
   @SerializedName(SERIALIZED_NAME_CATALOG_ID)
   @javax.annotation.Nullable
-  private Integer catalogId;
+  private Long catalogId;
 
   public static final String SERIALIZED_NAME_COLOR1 = "color1";
   @SerializedName(SERIALIZED_NAME_COLOR1)
@@ -191,7 +190,7 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_PACKAGE_SIZE_ID = "package_size_id";
   @SerializedName(SERIALIZED_NAME_PACKAGE_SIZE_ID)
   @javax.annotation.Nullable
-  private Integer packageSizeId;
+  private Long packageSizeId;
 
   public static final String SERIALIZED_NAME_IS_FAVOURITE = "is_favourite";
   @SerializedName(SERIALIZED_NAME_IS_FAVOURITE)
@@ -241,17 +240,17 @@ public class VintedItemDetail {
   public static final String SERIALIZED_NAME_SIZE_ID = "size_id";
   @SerializedName(SERIALIZED_NAME_SIZE_ID)
   @javax.annotation.Nullable
-  private Integer sizeId;
+  private Long sizeId;
 
   public static final String SERIALIZED_NAME_STATUS_ID = "status_id";
   @SerializedName(SERIALIZED_NAME_STATUS_ID)
   @javax.annotation.Nullable
-  private Integer statusId;
+  private Long statusId;
 
   public static final String SERIALIZED_NAME_BRAND_ID = "brand_id";
   @SerializedName(SERIALIZED_NAME_BRAND_ID)
   @javax.annotation.Nullable
-  private Integer brandId;
+  private Long brandId;
 
   public static final String SERIALIZED_NAME_CATEGORY = "category";
   @SerializedName(SERIALIZED_NAME_CATEGORY)
@@ -271,7 +270,7 @@ public class VintedItemDetail {
   public VintedItemDetail() {
   }
 
-  public VintedItemDetail id(@javax.annotation.Nonnull Integer id) {
+  public VintedItemDetail id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -281,11 +280,11 @@ public class VintedItemDetail {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -499,7 +498,7 @@ public class VintedItemDetail {
   }
 
 
-  public VintedItemDetail favouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public VintedItemDetail favouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
     return this;
   }
@@ -509,16 +508,16 @@ public class VintedItemDetail {
    * @return favouriteCount
    */
   @javax.annotation.Nullable
-  public Integer getFavouriteCount() {
+  public Long getFavouriteCount() {
     return favouriteCount;
   }
 
-  public void setFavouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public void setFavouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
   }
 
 
-  public VintedItemDetail viewCount(@javax.annotation.Nullable Integer viewCount) {
+  public VintedItemDetail viewCount(@javax.annotation.Nullable Long viewCount) {
     this.viewCount = viewCount;
     return this;
   }
@@ -528,11 +527,11 @@ public class VintedItemDetail {
    * @return viewCount
    */
   @javax.annotation.Nullable
-  public Integer getViewCount() {
+  public Long getViewCount() {
     return viewCount;
   }
 
-  public void setViewCount(@javax.annotation.Nullable Integer viewCount) {
+  public void setViewCount(@javax.annotation.Nullable Long viewCount) {
     this.viewCount = viewCount;
   }
 
@@ -600,7 +599,7 @@ public class VintedItemDetail {
   }
 
   /**
-   * Get sellerCountryCode
+   * Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
    * @return sellerCountryCode
    */
   @javax.annotation.Nullable
@@ -613,21 +612,21 @@ public class VintedItemDetail {
   }
 
 
-  public VintedItemDetail similarityScore(@javax.annotation.Nullable BigDecimal similarityScore) {
+  public VintedItemDetail similarityScore(@javax.annotation.Nullable Double similarityScore) {
     this.similarityScore = similarityScore;
     return this;
   }
 
   /**
-   * Get similarityScore
+   * Visual similarity to the query image, on Vinted&#39;s own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
    * @return similarityScore
    */
   @javax.annotation.Nullable
-  public BigDecimal getSimilarityScore() {
+  public Double getSimilarityScore() {
     return similarityScore;
   }
 
-  public void setSimilarityScore(@javax.annotation.Nullable BigDecimal similarityScore) {
+  public void setSimilarityScore(@javax.annotation.Nullable Double similarityScore) {
     this.similarityScore = similarityScore;
   }
 
@@ -716,7 +715,7 @@ public class VintedItemDetail {
   }
 
 
-  public VintedItemDetail catalogId(@javax.annotation.Nullable Integer catalogId) {
+  public VintedItemDetail catalogId(@javax.annotation.Nullable Long catalogId) {
     this.catalogId = catalogId;
     return this;
   }
@@ -726,11 +725,11 @@ public class VintedItemDetail {
    * @return catalogId
    */
   @javax.annotation.Nullable
-  public Integer getCatalogId() {
+  public Long getCatalogId() {
     return catalogId;
   }
 
-  public void setCatalogId(@javax.annotation.Nullable Integer catalogId) {
+  public void setCatalogId(@javax.annotation.Nullable Long catalogId) {
     this.catalogId = catalogId;
   }
 
@@ -773,7 +772,7 @@ public class VintedItemDetail {
   }
 
 
-  public VintedItemDetail packageSizeId(@javax.annotation.Nullable Integer packageSizeId) {
+  public VintedItemDetail packageSizeId(@javax.annotation.Nullable Long packageSizeId) {
     this.packageSizeId = packageSizeId;
     return this;
   }
@@ -783,11 +782,11 @@ public class VintedItemDetail {
    * @return packageSizeId
    */
   @javax.annotation.Nullable
-  public Integer getPackageSizeId() {
+  public Long getPackageSizeId() {
     return packageSizeId;
   }
 
-  public void setPackageSizeId(@javax.annotation.Nullable Integer packageSizeId) {
+  public void setPackageSizeId(@javax.annotation.Nullable Long packageSizeId) {
     this.packageSizeId = packageSizeId;
   }
 
@@ -963,7 +962,7 @@ public class VintedItemDetail {
   }
 
 
-  public VintedItemDetail sizeId(@javax.annotation.Nullable Integer sizeId) {
+  public VintedItemDetail sizeId(@javax.annotation.Nullable Long sizeId) {
     this.sizeId = sizeId;
     return this;
   }
@@ -973,16 +972,16 @@ public class VintedItemDetail {
    * @return sizeId
    */
   @javax.annotation.Nullable
-  public Integer getSizeId() {
+  public Long getSizeId() {
     return sizeId;
   }
 
-  public void setSizeId(@javax.annotation.Nullable Integer sizeId) {
+  public void setSizeId(@javax.annotation.Nullable Long sizeId) {
     this.sizeId = sizeId;
   }
 
 
-  public VintedItemDetail statusId(@javax.annotation.Nullable Integer statusId) {
+  public VintedItemDetail statusId(@javax.annotation.Nullable Long statusId) {
     this.statusId = statusId;
     return this;
   }
@@ -992,16 +991,16 @@ public class VintedItemDetail {
    * @return statusId
    */
   @javax.annotation.Nullable
-  public Integer getStatusId() {
+  public Long getStatusId() {
     return statusId;
   }
 
-  public void setStatusId(@javax.annotation.Nullable Integer statusId) {
+  public void setStatusId(@javax.annotation.Nullable Long statusId) {
     this.statusId = statusId;
   }
 
 
-  public VintedItemDetail brandId(@javax.annotation.Nullable Integer brandId) {
+  public VintedItemDetail brandId(@javax.annotation.Nullable Long brandId) {
     this.brandId = brandId;
     return this;
   }
@@ -1011,11 +1010,11 @@ public class VintedItemDetail {
    * @return brandId
    */
   @javax.annotation.Nullable
-  public Integer getBrandId() {
+  public Long getBrandId() {
     return brandId;
   }
 
-  public void setBrandId(@javax.annotation.Nullable Integer brandId) {
+  public void setBrandId(@javax.annotation.Nullable Long brandId) {
     this.brandId = brandId;
   }
 
@@ -1053,7 +1052,7 @@ public class VintedItemDetail {
   }
 
   /**
-   * Get uploadDate
+   * Vinted&#39;s own &#39;listed&#39; wording, localised and relative (&#39;9 uur geleden&#39;, &#39;Il y a 2 heures&#39;). Some markets render it with no number at all (&#39;godziny&#39;), so it cannot be parsed into a date -- use uploaded_at.
    * @return uploadDate
    */
   @javax.annotation.Nullable
@@ -1072,7 +1071,7 @@ public class VintedItemDetail {
   }
 
   /**
-   * Get uploadedAt
+   * Approximate absolute upload time, ISO 8601 UTC (e.g. &#39;2026-09-23T11:28:44Z&#39;), derived from the earliest photo Vinted timestamps, since the listing itself carries no creation time. It is approximate in both directions: replacing a photo after listing moves it later, and a photo uploaded before publishing can predate the listing by about 30 minutes. Null when Vinted stamps no photo. Item detail only -- search and image search responses carry no photo timestamps.
    * @return uploadedAt
    */
   @javax.annotation.Nullable

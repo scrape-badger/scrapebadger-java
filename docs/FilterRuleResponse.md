@@ -11,13 +11,13 @@ Filter rule response.  Per-poll billing — see ``GET /v1/twitter/filter-rules/p
 |**id** | **String** |  |  |
 |**tag** | **String** |  |  |
 |**query** | **String** |  |  |
-|**intervalSeconds** | **BigDecimal** |  |  |
-|**maxResultsPerPoll** | **Integer** |  |  |
+|**intervalSeconds** | **Double** |  |  |
+|**maxResultsPerPoll** | **Long** |  |  |
 |**status** | **String** |  |  |
 |**statusReason** | **String** |  |  |
 |**webhookUrl** | **String** |  |  |
 |**webhookSecretSet** | **Boolean** |  |  |
-|**totalCreditsBurned** | **BigDecimal** |  |  |
+|**totalCreditsBurned** | **Double** |  |  |
 |**createdAt** | **OffsetDateTime** |  |  |
 |**updatedAt** | **OffsetDateTime** |  |  |
 

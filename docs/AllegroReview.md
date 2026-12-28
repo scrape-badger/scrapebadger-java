@@ -7,10 +7,10 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**rating** | **BigDecimal** |  |  |
+|**rating** | **Double** |  |  |
 |**body** | **String** |  |  |
 |**publishedAt** | **String** |  |  |
-|**publishedUtc** | **BigDecimal** |  |  |
+|**publishedUtc** | **Double** |  |  |
 |**id** | **String** |  |  |
 |**source** | **String** |  |  |
 |**seller** | **String** |  |  |
@@ -18,7 +18,7 @@
 |**pros** | **String** |  |  |
 |**cons** | **String** |  |  |
 |**flags** | **List&lt;String&gt;** |  |  |
-|**helpful** | **Integer** |  |  |
+|**helpful** | **Long** |  |  |
 
 
 

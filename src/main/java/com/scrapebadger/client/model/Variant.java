@@ -55,12 +55,12 @@ public class Variant {
   public static final String SERIALIZED_NAME_VARIANT_ID = "variantId";
   @SerializedName(SERIALIZED_NAME_VARIANT_ID)
   @javax.annotation.Nullable
-  private Integer variantId;
+  private Long variantId;
 
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nullable
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_SIZE = "size";
   @SerializedName(SERIALIZED_NAME_SIZE)
@@ -75,7 +75,7 @@ public class Variant {
   public static final String SERIALIZED_NAME_SIZE_ID = "sizeId";
   @SerializedName(SERIALIZED_NAME_SIZE_ID)
   @javax.annotation.Nullable
-  private Integer sizeId;
+  private Long sizeId;
 
   public static final String SERIALIZED_NAME_COLOUR = "colour";
   @SerializedName(SERIALIZED_NAME_COLOUR)
@@ -85,7 +85,7 @@ public class Variant {
   public static final String SERIALIZED_NAME_COLOUR_WAY_ID = "colourWayId";
   @SerializedName(SERIALIZED_NAME_COLOUR_WAY_ID)
   @javax.annotation.Nullable
-  private Integer colourWayId;
+  private Long colourWayId;
 
   public static final String SERIALIZED_NAME_SKU = "sku";
   @SerializedName(SERIALIZED_NAME_SKU)
@@ -120,7 +120,7 @@ public class Variant {
   public Variant() {
   }
 
-  public Variant variantId(@javax.annotation.Nullable Integer variantId) {
+  public Variant variantId(@javax.annotation.Nullable Long variantId) {
     this.variantId = variantId;
     return this;
   }
@@ -130,16 +130,16 @@ public class Variant {
    * @return variantId
    */
   @javax.annotation.Nullable
-  public Integer getVariantId() {
+  public Long getVariantId() {
     return variantId;
   }
 
-  public void setVariantId(@javax.annotation.Nullable Integer variantId) {
+  public void setVariantId(@javax.annotation.Nullable Long variantId) {
     this.variantId = variantId;
   }
 
 
-  public Variant id(@javax.annotation.Nullable Integer id) {
+  public Variant id(@javax.annotation.Nullable Long id) {
     this.id = id;
     return this;
   }
@@ -149,11 +149,11 @@ public class Variant {
    * @return id
    */
   @javax.annotation.Nullable
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nullable Integer id) {
+  public void setId(@javax.annotation.Nullable Long id) {
     this.id = id;
   }
 
@@ -196,7 +196,7 @@ public class Variant {
   }
 
 
-  public Variant sizeId(@javax.annotation.Nullable Integer sizeId) {
+  public Variant sizeId(@javax.annotation.Nullable Long sizeId) {
     this.sizeId = sizeId;
     return this;
   }
@@ -206,11 +206,11 @@ public class Variant {
    * @return sizeId
    */
   @javax.annotation.Nullable
-  public Integer getSizeId() {
+  public Long getSizeId() {
     return sizeId;
   }
 
-  public void setSizeId(@javax.annotation.Nullable Integer sizeId) {
+  public void setSizeId(@javax.annotation.Nullable Long sizeId) {
     this.sizeId = sizeId;
   }
 
@@ -234,7 +234,7 @@ public class Variant {
   }
 
 
-  public Variant colourWayId(@javax.annotation.Nullable Integer colourWayId) {
+  public Variant colourWayId(@javax.annotation.Nullable Long colourWayId) {
     this.colourWayId = colourWayId;
     return this;
   }
@@ -244,11 +244,11 @@ public class Variant {
    * @return colourWayId
    */
   @javax.annotation.Nullable
-  public Integer getColourWayId() {
+  public Long getColourWayId() {
     return colourWayId;
   }
 
-  public void setColourWayId(@javax.annotation.Nullable Integer colourWayId) {
+  public void setColourWayId(@javax.annotation.Nullable Long colourWayId) {
     this.colourWayId = colourWayId;
   }
 

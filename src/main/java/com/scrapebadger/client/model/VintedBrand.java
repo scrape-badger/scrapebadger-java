@@ -54,7 +54,7 @@ public class VintedBrand {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -69,12 +69,12 @@ public class VintedBrand {
   public static final String SERIALIZED_NAME_ITEM_COUNT = "item_count";
   @SerializedName(SERIALIZED_NAME_ITEM_COUNT)
   @javax.annotation.Nullable
-  private Integer itemCount = 0;
+  private Long itemCount = 0l;
 
   public static final String SERIALIZED_NAME_FAVOURITE_COUNT = "favourite_count";
   @SerializedName(SERIALIZED_NAME_FAVOURITE_COUNT)
   @javax.annotation.Nullable
-  private Integer favouriteCount = 0;
+  private Long favouriteCount = 0l;
 
   public static final String SERIALIZED_NAME_IS_LUXURY = "is_luxury";
   @SerializedName(SERIALIZED_NAME_IS_LUXURY)
@@ -89,7 +89,7 @@ public class VintedBrand {
   public VintedBrand() {
   }
 
-  public VintedBrand id(@javax.annotation.Nonnull Integer id) {
+  public VintedBrand id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -99,11 +99,11 @@ public class VintedBrand {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -146,7 +146,7 @@ public class VintedBrand {
   }
 
 
-  public VintedBrand itemCount(@javax.annotation.Nullable Integer itemCount) {
+  public VintedBrand itemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
     return this;
   }
@@ -156,16 +156,16 @@ public class VintedBrand {
    * @return itemCount
    */
   @javax.annotation.Nullable
-  public Integer getItemCount() {
+  public Long getItemCount() {
     return itemCount;
   }
 
-  public void setItemCount(@javax.annotation.Nullable Integer itemCount) {
+  public void setItemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
   }
 
 
-  public VintedBrand favouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public VintedBrand favouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
     return this;
   }
@@ -175,11 +175,11 @@ public class VintedBrand {
    * @return favouriteCount
    */
   @javax.annotation.Nullable
-  public Integer getFavouriteCount() {
+  public Long getFavouriteCount() {
     return favouriteCount;
   }
 
-  public void setFavouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public void setFavouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
   }
 

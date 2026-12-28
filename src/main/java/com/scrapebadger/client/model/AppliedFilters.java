@@ -61,7 +61,7 @@ public class AppliedFilters {
   public static final String SERIALIZED_NAME_STARS = "stars";
   @SerializedName(SERIALIZED_NAME_STARS)
   @javax.annotation.Nonnull
-  private List<Integer> stars = new ArrayList<>();
+  private List<Long> stars = new ArrayList<>();
 
   public static final String SERIALIZED_NAME_DATE = "date";
   @SerializedName(SERIALIZED_NAME_DATE)
@@ -115,12 +115,12 @@ public class AppliedFilters {
   }
 
 
-  public AppliedFilters stars(@javax.annotation.Nonnull List<Integer> stars) {
+  public AppliedFilters stars(@javax.annotation.Nonnull List<Long> stars) {
     this.stars = stars;
     return this;
   }
 
-  public AppliedFilters addStarsItem(Integer starsItem) {
+  public AppliedFilters addStarsItem(Long starsItem) {
     if (this.stars == null) {
       this.stars = new ArrayList<>();
     }
@@ -133,11 +133,11 @@ public class AppliedFilters {
    * @return stars
    */
   @javax.annotation.Nonnull
-  public List<Integer> getStars() {
+  public List<Long> getStars() {
     return stars;
   }
 
-  public void setStars(@javax.annotation.Nonnull List<Integer> stars) {
+  public void setStars(@javax.annotation.Nonnull List<Long> stars) {
     this.stars = stars;
   }
 

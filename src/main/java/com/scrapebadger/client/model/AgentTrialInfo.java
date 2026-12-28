@@ -55,7 +55,7 @@ public class AgentTrialInfo {
   public static final String SERIALIZED_NAME_CREDITS_REMAINING = "credits_remaining";
   @SerializedName(SERIALIZED_NAME_CREDITS_REMAINING)
   @javax.annotation.Nonnull
-  private Integer creditsRemaining;
+  private Long creditsRemaining;
 
   public static final String SERIALIZED_NAME_EXPIRES_AT = "expires_at";
   @SerializedName(SERIALIZED_NAME_EXPIRES_AT)
@@ -70,7 +70,7 @@ public class AgentTrialInfo {
   public AgentTrialInfo() {
   }
 
-  public AgentTrialInfo creditsRemaining(@javax.annotation.Nonnull Integer creditsRemaining) {
+  public AgentTrialInfo creditsRemaining(@javax.annotation.Nonnull Long creditsRemaining) {
     this.creditsRemaining = creditsRemaining;
     return this;
   }
@@ -80,11 +80,11 @@ public class AgentTrialInfo {
    * @return creditsRemaining
    */
   @javax.annotation.Nonnull
-  public Integer getCreditsRemaining() {
+  public Long getCreditsRemaining() {
     return creditsRemaining;
   }
 
-  public void setCreditsRemaining(@javax.annotation.Nonnull Integer creditsRemaining) {
+  public void setCreditsRemaining(@javax.annotation.Nonnull Long creditsRemaining) {
     this.creditsRemaining = creditsRemaining;
   }
 

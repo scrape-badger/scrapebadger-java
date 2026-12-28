@@ -15,7 +15,6 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -48,7 +47,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetCategories(country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -70,7 +69,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetListingDetail(listingId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -85,7 +84,7 @@ public class EtsyApiTest {
     @Test
     public void etsyGetListingReviewsTest() throws ApiException {
         String listingId = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String country = null;
         String currency = null;
@@ -94,7 +93,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetListingReviews(listingId, page, sort, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -116,7 +115,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetSearchSuggestions(query, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -131,7 +130,7 @@ public class EtsyApiTest {
     @Test
     public void etsyGetShopListingsTest() throws ApiException {
         String shopName = null;
-        Integer page = null;
+        Long page = null;
         String country = null;
         String currency = null;
         String language = null;
@@ -139,7 +138,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetShopListings(shopName, page, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -161,7 +160,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetShopProfile(shopName, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -176,7 +175,7 @@ public class EtsyApiTest {
     @Test
     public void etsyGetShopReviewsTest() throws ApiException {
         String shopName = null;
-        Integer page = null;
+        Long page = null;
         String country = null;
         String currency = null;
         String language = null;
@@ -184,7 +183,7 @@ public class EtsyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsyGetShopReviews(shopName, page, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -199,18 +198,18 @@ public class EtsyApiTest {
     @Test
     public void etsySearchListingsTest() throws ApiException {
         String query = null;
-        Integer page = null;
+        Long page = null;
         String country = null;
         String currency = null;
         String language = null;
         String sort = null;
-        BigDecimal minPrice = null;
-        BigDecimal maxPrice = null;
+        Double minPrice = null;
+        Double maxPrice = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.etsySearchListings(query, page, country, currency, language, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

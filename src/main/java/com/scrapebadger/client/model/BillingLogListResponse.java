@@ -61,17 +61,17 @@ public class BillingLogListResponse {
   public static final String SERIALIZED_NAME_TOTAL = "total";
   @SerializedName(SERIALIZED_NAME_TOTAL)
   @javax.annotation.Nonnull
-  private Integer total;
+  private Long total;
 
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nonnull
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_PAGE_SIZE = "page_size";
   @SerializedName(SERIALIZED_NAME_PAGE_SIZE)
   @javax.annotation.Nonnull
-  private Integer pageSize;
+  private Long pageSize;
 
   public BillingLogListResponse() {
   }
@@ -103,7 +103,7 @@ public class BillingLogListResponse {
   }
 
 
-  public BillingLogListResponse total(@javax.annotation.Nonnull Integer total) {
+  public BillingLogListResponse total(@javax.annotation.Nonnull Long total) {
     this.total = total;
     return this;
   }
@@ -113,16 +113,16 @@ public class BillingLogListResponse {
    * @return total
    */
   @javax.annotation.Nonnull
-  public Integer getTotal() {
+  public Long getTotal() {
     return total;
   }
 
-  public void setTotal(@javax.annotation.Nonnull Integer total) {
+  public void setTotal(@javax.annotation.Nonnull Long total) {
     this.total = total;
   }
 
 
-  public BillingLogListResponse page(@javax.annotation.Nonnull Integer page) {
+  public BillingLogListResponse page(@javax.annotation.Nonnull Long page) {
     this.page = page;
     return this;
   }
@@ -132,16 +132,16 @@ public class BillingLogListResponse {
    * @return page
    */
   @javax.annotation.Nonnull
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nonnull Integer page) {
+  public void setPage(@javax.annotation.Nonnull Long page) {
     this.page = page;
   }
 
 
-  public BillingLogListResponse pageSize(@javax.annotation.Nonnull Integer pageSize) {
+  public BillingLogListResponse pageSize(@javax.annotation.Nonnull Long pageSize) {
     this.pageSize = pageSize;
     return this;
   }
@@ -151,11 +151,11 @@ public class BillingLogListResponse {
    * @return pageSize
    */
   @javax.annotation.Nonnull
-  public Integer getPageSize() {
+  public Long getPageSize() {
     return pageSize;
   }
 
-  public void setPageSize(@javax.annotation.Nonnull Integer pageSize) {
+  public void setPageSize(@javax.annotation.Nonnull Long pageSize) {
     this.pageSize = pageSize;
   }
 

@@ -54,12 +54,12 @@ public class GitHubForkComparison {
   public static final String SERIALIZED_NAME_AHEAD = "ahead";
   @SerializedName(SERIALIZED_NAME_AHEAD)
   @javax.annotation.Nonnull
-  private Integer ahead;
+  private Long ahead;
 
   public static final String SERIALIZED_NAME_BEHIND = "behind";
   @SerializedName(SERIALIZED_NAME_BEHIND)
   @javax.annotation.Nonnull
-  private Integer behind;
+  private Long behind;
 
   public static final String SERIALIZED_NAME_BASE_BRANCH = "base_branch";
   @SerializedName(SERIALIZED_NAME_BASE_BRANCH)
@@ -79,7 +79,7 @@ public class GitHubForkComparison {
   public GitHubForkComparison() {
   }
 
-  public GitHubForkComparison ahead(@javax.annotation.Nonnull Integer ahead) {
+  public GitHubForkComparison ahead(@javax.annotation.Nonnull Long ahead) {
     this.ahead = ahead;
     return this;
   }
@@ -89,16 +89,16 @@ public class GitHubForkComparison {
    * @return ahead
    */
   @javax.annotation.Nonnull
-  public Integer getAhead() {
+  public Long getAhead() {
     return ahead;
   }
 
-  public void setAhead(@javax.annotation.Nonnull Integer ahead) {
+  public void setAhead(@javax.annotation.Nonnull Long ahead) {
     this.ahead = ahead;
   }
 
 
-  public GitHubForkComparison behind(@javax.annotation.Nonnull Integer behind) {
+  public GitHubForkComparison behind(@javax.annotation.Nonnull Long behind) {
     this.behind = behind;
     return this;
   }
@@ -108,11 +108,11 @@ public class GitHubForkComparison {
    * @return behind
    */
   @javax.annotation.Nonnull
-  public Integer getBehind() {
+  public Long getBehind() {
     return behind;
   }
 
-  public void setBehind(@javax.annotation.Nonnull Integer behind) {
+  public void setBehind(@javax.annotation.Nonnull Long behind) {
     this.behind = behind;
   }
 

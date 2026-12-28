@@ -8,24 +8,24 @@ A business card as ranked on the search page; nullable fields are absent from so
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**position** | **Integer** | 1-based place in Yelp&#39;s organic order across pages (page 2 starts at 11): Yelp&#39;s own number where it numbers the results; services searches are unnumbered and keep Yelp&#39;s order. For ads, the slot order. |  |
+|**position** | **Long** | 1-based place in Yelp&#39;s organic order across pages (page 2 starts at 11): Yelp&#39;s own number where it numbers the results; services searches are unnumbered and keep Yelp&#39;s order. For ads, the slot order. |  |
 |**isAd** | **Boolean** |  |  |
 |**id** | **String** | Yelp encrypted business ID. |  |
 |**alias** | **String** | Business slug used in /biz/&lt;alias&gt;. |  |
 |**name** | **String** |  |  |
 |**url** | **String** |  |  |
-|**rating** | **BigDecimal** |  |  [optional] |
-|**reviewCount** | **Integer** |  |  [optional] |
-|**price** | **String** |  |  [optional] |
-|**priceLevel** | **Integer** |  |  [optional] |
+|**rating** | **Double** |  |  [optional] |
+|**reviewCount** | **Long** |  |  [optional] |
+|**price** | **String** | Price symbols as shown, e.g. $$. |  [optional] |
+|**priceLevel** | **Long** |  |  [optional] |
 |**categories** | **List&lt;YelpCategory&gt;** |  |  [optional] |
 |**neighborhoods** | **List&lt;String&gt;** |  |  [optional] |
-|**address** | **String** |  |  [optional] |
+|**address** | **String** | Street line as shown on the card. |  [optional] |
 |**city** | **String** |  |  [optional] |
-|**phone** | **String** |  |  [optional] |
+|**phone** | **String** | Shown on sponsored cards only. |  [optional] |
 |**timezone** | **String** |  |  [optional] |
 |**openingHours** | **List&lt;YelpHours&gt;** |  |  [optional] |
-|**snippet** | **String** |  |  [optional] |
+|**snippet** | **String** | Short excerpt, not a full review. |  [optional] |
 |**snippetType** | **String** |  |  [optional] |
 |**highlights** | **List&lt;String&gt;** |  |  [optional] |
 |**tags** | **List&lt;String&gt;** |  |  [optional] |
@@ -34,7 +34,7 @@ A business card as ranked on the search page; nullable fields are absent from so
 |**isServiceAreaBusiness** | **Boolean** |  |  [optional] |
 |**isYelpGuaranteed** | **Boolean** |  |  [optional] |
 |**hasVerifiedLicense** | **Boolean** |  |  [optional] |
-|**adPlacement** | **String** |  |  [optional] |
+|**adPlacement** | **String** | Ads only: Yelp&#39;s ad slot. |  [optional] |
 
 
 

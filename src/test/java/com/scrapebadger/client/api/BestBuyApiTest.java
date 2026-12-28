@@ -41,12 +41,12 @@ public class BestBuyApiTest {
     @Test
     public void bestbuyBrowseACategoryTest() throws ApiException {
         String categoryId = null;
-        Integer page = null;
+        Long page = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyBrowseACategory(categoryId, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -65,7 +65,7 @@ public class BestBuyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetCategories(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -79,12 +79,12 @@ public class BestBuyApiTest {
      */
     @Test
     public void bestbuyGetLaptopAndComputerDealsTest() throws ApiException {
-        Integer page = null;
+        Long page = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetLaptopAndComputerDeals(page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -105,7 +105,7 @@ public class BestBuyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetProductAvailability(sku, zipCode, storeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -124,7 +124,7 @@ public class BestBuyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetProductDetail(sku, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -139,14 +139,14 @@ public class BestBuyApiTest {
     @Test
     public void bestbuyGetProductQuestionsTest() throws ApiException {
         String sku = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String query = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetProductQuestions(sku, page, pageSize, query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -161,14 +161,14 @@ public class BestBuyApiTest {
     @Test
     public void bestbuyGetProductReviewsTest() throws ApiException {
         String sku = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetProductReviews(sku, page, pageSize, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -187,7 +187,7 @@ public class BestBuyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyGetSearchSuggestions(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -205,7 +205,7 @@ public class BestBuyApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuyListSupportedMarkets(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -220,13 +220,13 @@ public class BestBuyApiTest {
     @Test
     public void bestbuySearchProductsTest() throws ApiException {
         String query = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.bestbuySearchProducts(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

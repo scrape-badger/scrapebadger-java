@@ -28,7 +28,6 @@ import java.io.IOException;
 
 
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 
@@ -95,7 +94,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetCategoryNavigationCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetCategoryNavigationCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -171,7 +170,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetCategoryNavigationValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetCategoryNavigationValidateBeforeCall(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         return aliexpressGetCategoryNavigationCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
@@ -196,7 +195,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetCategoryNavigation(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetCategoryNavigation(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetCategoryNavigationWithHttpInfo(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -221,7 +220,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetCategoryNavigationWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetCategoryNavigationWithHttpInfo(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetCategoryNavigationValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -248,7 +247,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetCategoryNavigationAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetCategoryNavigationAsync(String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetCategoryNavigationValidateBeforeCall(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -280,7 +279,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetProductDetailCall(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetProductDetailCall(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -369,7 +368,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetProductDetailValidateBeforeCall(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetProductDetailValidateBeforeCall(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'productId' is set
         if (productId == null) {
             throw new ApiException("Missing the required parameter 'productId' when calling aliexpressGetProductDetail(Async)");
@@ -404,7 +403,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetProductDetail(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetProductDetail(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetProductDetailWithHttpInfo(productId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -434,7 +433,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetProductDetailWithHttpInfo(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetProductDetailWithHttpInfo(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetProductDetailValidateBeforeCall(productId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -466,7 +465,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetProductDetailAsync(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetProductDetailAsync(String productId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetProductDetailValidateBeforeCall(productId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -498,7 +497,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetProductReviewsCall(String productId, Integer page, Integer pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetProductReviewsCall(String productId, Long page, Long pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -587,7 +586,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetProductReviewsValidateBeforeCall(String productId, Integer page, Integer pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetProductReviewsValidateBeforeCall(String productId, Long page, Long pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'productId' is set
         if (productId == null) {
             throw new ApiException("Missing the required parameter 'productId' when calling aliexpressGetProductReviews(Async)");
@@ -622,7 +621,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetProductReviews(String productId, Integer page, Integer pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetProductReviews(String productId, Long page, Long pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetProductReviewsWithHttpInfo(productId, page, pageSize, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -652,7 +651,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetProductReviewsWithHttpInfo(String productId, Integer page, Integer pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetProductReviewsWithHttpInfo(String productId, Long page, Long pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetProductReviewsValidateBeforeCall(productId, page, pageSize, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -684,7 +683,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetProductReviewsAsync(String productId, Integer page, Integer pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetProductReviewsAsync(String productId, Long page, Long pageSize, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetProductReviewsValidateBeforeCall(productId, page, pageSize, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -715,7 +714,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetSearchSuggestionsCall(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetSearchSuggestionsCall(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -803,7 +802,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetSearchSuggestionsValidateBeforeCall(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetSearchSuggestionsValidateBeforeCall(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling aliexpressGetSearchSuggestions(Async)");
@@ -837,7 +836,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetSearchSuggestions(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetSearchSuggestions(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetSearchSuggestionsWithHttpInfo(query, country, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -866,7 +865,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetSearchSuggestionsWithHttpInfo(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetSearchSuggestionsWithHttpInfo(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetSearchSuggestionsValidateBeforeCall(query, country, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -897,7 +896,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetSearchSuggestionsAsync(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetSearchSuggestionsAsync(String query, String country, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetSearchSuggestionsValidateBeforeCall(query, country, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -927,7 +926,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProductCategoriesCall(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProductCategoriesCall(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1008,7 +1007,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetStoreProductCategoriesValidateBeforeCall(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetStoreProductCategoriesValidateBeforeCall(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeId' is set
         if (storeId == null) {
             throw new ApiException("Missing the required parameter 'storeId' when calling aliexpressGetStoreProductCategories(Async)");
@@ -1041,7 +1040,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetStoreProductCategories(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetStoreProductCategories(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetStoreProductCategoriesWithHttpInfo(storeId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1069,7 +1068,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetStoreProductCategoriesWithHttpInfo(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetStoreProductCategoriesWithHttpInfo(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetStoreProductCategoriesValidateBeforeCall(storeId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1099,7 +1098,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProductCategoriesAsync(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProductCategoriesAsync(String storeId, String country, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetStoreProductCategoriesValidateBeforeCall(storeId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1135,7 +1134,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProductsCall(String storeId, Integer page, Integer pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProductsCall(String storeId, Long page, Long pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1240,7 +1239,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetStoreProductsValidateBeforeCall(String storeId, Integer page, Integer pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetStoreProductsValidateBeforeCall(String storeId, Long page, Long pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeId' is set
         if (storeId == null) {
             throw new ApiException("Missing the required parameter 'storeId' when calling aliexpressGetStoreProducts(Async)");
@@ -1279,7 +1278,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetStoreProducts(String storeId, Integer page, Integer pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetStoreProducts(String storeId, Long page, Long pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetStoreProductsWithHttpInfo(storeId, page, pageSize, country, currency, language, query, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1313,7 +1312,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetStoreProductsWithHttpInfo(String storeId, Integer page, Integer pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetStoreProductsWithHttpInfo(String storeId, Long page, Long pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetStoreProductsValidateBeforeCall(storeId, page, pageSize, country, currency, language, query, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1349,7 +1348,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProductsAsync(String storeId, Integer page, Integer pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProductsAsync(String storeId, Long page, Long pageSize, String country, String currency, String language, String query, String sort, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetStoreProductsValidateBeforeCall(storeId, page, pageSize, country, currency, language, query, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1381,7 +1380,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProfileCall(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProfileCall(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1470,7 +1469,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressGetStoreProfileValidateBeforeCall(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressGetStoreProfileValidateBeforeCall(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'storeId' is set
         if (storeId == null) {
             throw new ApiException("Missing the required parameter 'storeId' when calling aliexpressGetStoreProfile(Async)");
@@ -1505,7 +1504,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressGetStoreProfile(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressGetStoreProfile(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressGetStoreProfileWithHttpInfo(storeId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1535,7 +1534,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressGetStoreProfileWithHttpInfo(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressGetStoreProfileWithHttpInfo(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressGetStoreProfileValidateBeforeCall(storeId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1567,7 +1566,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressGetStoreProfileAsync(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressGetStoreProfileAsync(String storeId, String country, String currency, String language, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressGetStoreProfileValidateBeforeCall(storeId, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
@@ -1603,7 +1602,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressSearchProductsCall(String query, Integer page, String country, String currency, String language, String sort, BigDecimal minPrice, BigDecimal maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call aliexpressSearchProductsCall(String query, Long page, String country, String currency, String language, String sort, Double minPrice, Double maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -1711,7 +1710,7 @@ public class AliExpressApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call aliexpressSearchProductsValidateBeforeCall(String query, Integer page, String country, String currency, String language, String sort, BigDecimal minPrice, BigDecimal maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call aliexpressSearchProductsValidateBeforeCall(String query, Long page, String country, String currency, String language, String sort, Double minPrice, Double maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'query' is set
         if (query == null) {
             throw new ApiException("Missing the required parameter 'query' when calling aliexpressSearchProducts(Async)");
@@ -1750,7 +1749,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object aliexpressSearchProducts(String query, Integer page, String country, String currency, String language, String sort, BigDecimal minPrice, BigDecimal maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public Object aliexpressSearchProducts(String query, Long page, String country, String currency, String language, String sort, Double minPrice, Double maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         ApiResponse<Object> localVarResp = aliexpressSearchProductsWithHttpInfo(query, page, country, currency, language, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
@@ -1784,7 +1783,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> aliexpressSearchProductsWithHttpInfo(String query, Integer page, String country, String currency, String language, String sort, BigDecimal minPrice, BigDecimal maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+    public ApiResponse<Object> aliexpressSearchProductsWithHttpInfo(String query, Long page, String country, String currency, String language, String sort, Double minPrice, Double maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
         okhttp3.Call localVarCall = aliexpressSearchProductsValidateBeforeCall(query, page, country, currency, language, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
@@ -1820,7 +1819,7 @@ public class AliExpressApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call aliexpressSearchProductsAsync(String query, Integer page, String country, String currency, String language, String sort, BigDecimal minPrice, BigDecimal maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Integer asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call aliexpressSearchProductsAsync(String query, Long page, String country, String currency, String language, String sort, Double minPrice, Double maxPrice, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
         okhttp3.Call localVarCall = aliexpressSearchProductsValidateBeforeCall(query, page, country, currency, language, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();

@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -65,7 +64,7 @@ public class AllegroSuggestion {
   public static final String SERIALIZED_NAME_IMAGE_ASPECT = "image_aspect";
   @SerializedName(SERIALIZED_NAME_IMAGE_ASPECT)
   @javax.annotation.Nullable
-  private BigDecimal imageAspect;
+  private Double imageAspect;
 
   public static final String SERIALIZED_NAME_GROUP_TYPE = "group_type";
   @SerializedName(SERIALIZED_NAME_GROUP_TYPE)
@@ -143,7 +142,7 @@ public class AllegroSuggestion {
   }
 
 
-  public AllegroSuggestion imageAspect(@javax.annotation.Nullable BigDecimal imageAspect) {
+  public AllegroSuggestion imageAspect(@javax.annotation.Nullable Double imageAspect) {
     this.imageAspect = imageAspect;
     return this;
   }
@@ -153,11 +152,11 @@ public class AllegroSuggestion {
    * @return imageAspect
    */
   @javax.annotation.Nullable
-  public BigDecimal getImageAspect() {
+  public Double getImageAspect() {
     return imageAspect;
   }
 
-  public void setImageAspect(@javax.annotation.Nullable BigDecimal imageAspect) {
+  public void setImageAspect(@javax.annotation.Nullable Double imageAspect) {
     this.imageAspect = imageAspect;
   }
 

@@ -74,7 +74,7 @@ public class ApartmentsApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.apartmentsGetPropertyDetailBySlugId(slug, propertyId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -95,7 +95,7 @@ public class ApartmentsApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.apartmentsGetPropertyDetailByUrl(url, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -112,15 +112,15 @@ public class ApartmentsApiTest {
     @Test
     public void apartmentsSearchRentalListingsTest() throws ApiException {
         String location = null;
-        Integer page = null;
-        Integer beds = null;
-        Integer minPrice = null;
-        Integer maxPrice = null;
+        Long page = null;
+        Long beds = null;
+        Long minPrice = null;
+        Long maxPrice = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.apartmentsSearchRentalListings(location, page, beds, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 
 import com.google.gson.Gson;
@@ -79,57 +78,57 @@ public class AllegroSellerSummary {
   public static final String SERIALIZED_NAME_RECOMMENDED = "recommended";
   @SerializedName(SERIALIZED_NAME_RECOMMENDED)
   @javax.annotation.Nonnull
-  private Integer recommended;
+  private Long recommended;
 
   public static final String SERIALIZED_NAME_NOT_RECOMMENDED = "not_recommended";
   @SerializedName(SERIALIZED_NAME_NOT_RECOMMENDED)
   @javax.annotation.Nonnull
-  private Integer notRecommended;
+  private Long notRecommended;
 
   public static final String SERIALIZED_NAME_UNIQUE_RECOMMENDED = "unique_recommended";
   @SerializedName(SERIALIZED_NAME_UNIQUE_RECOMMENDED)
   @javax.annotation.Nonnull
-  private Integer uniqueRecommended;
+  private Long uniqueRecommended;
 
   public static final String SERIALIZED_NAME_UNIQUE_NOT_RECOMMENDED = "unique_not_recommended";
   @SerializedName(SERIALIZED_NAME_UNIQUE_NOT_RECOMMENDED)
   @javax.annotation.Nonnull
-  private Integer uniqueNotRecommended;
+  private Long uniqueNotRecommended;
 
   public static final String SERIALIZED_NAME_RECOMMENDED_PERCENT = "recommended_percent";
   @SerializedName(SERIALIZED_NAME_RECOMMENDED_PERCENT)
   @javax.annotation.Nullable
-  private BigDecimal recommendedPercent;
+  private Double recommendedPercent;
 
   public static final String SERIALIZED_NAME_RECEIVED = "received";
   @SerializedName(SERIALIZED_NAME_RECEIVED)
   @javax.annotation.Nonnull
-  private Integer received;
+  private Long received;
 
   public static final String SERIALIZED_NAME_REMOVED = "removed";
   @SerializedName(SERIALIZED_NAME_REMOVED)
   @javax.annotation.Nonnull
-  private Integer removed;
+  private Long removed;
 
   public static final String SERIALIZED_NAME_REMOVED_BY_ADMIN = "removed_by_admin";
   @SerializedName(SERIALIZED_NAME_REMOVED_BY_ADMIN)
   @javax.annotation.Nullable
-  private Integer removedByAdmin;
+  private Long removedByAdmin;
 
   public static final String SERIALIZED_NAME_REMOVED_BY_BUYER = "removed_by_buyer";
   @SerializedName(SERIALIZED_NAME_REMOVED_BY_BUYER)
   @javax.annotation.Nullable
-  private Integer removedByBuyer;
+  private Long removedByBuyer;
 
   public static final String SERIALIZED_NAME_REMOVED_AFTER_COMPENSATION = "removed_after_compensation";
   @SerializedName(SERIALIZED_NAME_REMOVED_AFTER_COMPENSATION)
   @javax.annotation.Nullable
-  private Integer removedAfterCompensation;
+  private Long removedAfterCompensation;
 
   public static final String SERIALIZED_NAME_EXCLUDED = "excluded";
   @SerializedName(SERIALIZED_NAME_EXCLUDED)
   @javax.annotation.Nonnull
-  private Integer excluded;
+  private Long excluded;
 
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
@@ -139,7 +138,7 @@ public class AllegroSellerSummary {
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public AllegroSellerSummary() {
   }
@@ -239,7 +238,7 @@ public class AllegroSellerSummary {
   }
 
 
-  public AllegroSellerSummary recommended(@javax.annotation.Nonnull Integer recommended) {
+  public AllegroSellerSummary recommended(@javax.annotation.Nonnull Long recommended) {
     this.recommended = recommended;
     return this;
   }
@@ -249,16 +248,16 @@ public class AllegroSellerSummary {
    * @return recommended
    */
   @javax.annotation.Nonnull
-  public Integer getRecommended() {
+  public Long getRecommended() {
     return recommended;
   }
 
-  public void setRecommended(@javax.annotation.Nonnull Integer recommended) {
+  public void setRecommended(@javax.annotation.Nonnull Long recommended) {
     this.recommended = recommended;
   }
 
 
-  public AllegroSellerSummary notRecommended(@javax.annotation.Nonnull Integer notRecommended) {
+  public AllegroSellerSummary notRecommended(@javax.annotation.Nonnull Long notRecommended) {
     this.notRecommended = notRecommended;
     return this;
   }
@@ -268,16 +267,16 @@ public class AllegroSellerSummary {
    * @return notRecommended
    */
   @javax.annotation.Nonnull
-  public Integer getNotRecommended() {
+  public Long getNotRecommended() {
     return notRecommended;
   }
 
-  public void setNotRecommended(@javax.annotation.Nonnull Integer notRecommended) {
+  public void setNotRecommended(@javax.annotation.Nonnull Long notRecommended) {
     this.notRecommended = notRecommended;
   }
 
 
-  public AllegroSellerSummary uniqueRecommended(@javax.annotation.Nonnull Integer uniqueRecommended) {
+  public AllegroSellerSummary uniqueRecommended(@javax.annotation.Nonnull Long uniqueRecommended) {
     this.uniqueRecommended = uniqueRecommended;
     return this;
   }
@@ -287,16 +286,16 @@ public class AllegroSellerSummary {
    * @return uniqueRecommended
    */
   @javax.annotation.Nonnull
-  public Integer getUniqueRecommended() {
+  public Long getUniqueRecommended() {
     return uniqueRecommended;
   }
 
-  public void setUniqueRecommended(@javax.annotation.Nonnull Integer uniqueRecommended) {
+  public void setUniqueRecommended(@javax.annotation.Nonnull Long uniqueRecommended) {
     this.uniqueRecommended = uniqueRecommended;
   }
 
 
-  public AllegroSellerSummary uniqueNotRecommended(@javax.annotation.Nonnull Integer uniqueNotRecommended) {
+  public AllegroSellerSummary uniqueNotRecommended(@javax.annotation.Nonnull Long uniqueNotRecommended) {
     this.uniqueNotRecommended = uniqueNotRecommended;
     return this;
   }
@@ -306,16 +305,16 @@ public class AllegroSellerSummary {
    * @return uniqueNotRecommended
    */
   @javax.annotation.Nonnull
-  public Integer getUniqueNotRecommended() {
+  public Long getUniqueNotRecommended() {
     return uniqueNotRecommended;
   }
 
-  public void setUniqueNotRecommended(@javax.annotation.Nonnull Integer uniqueNotRecommended) {
+  public void setUniqueNotRecommended(@javax.annotation.Nonnull Long uniqueNotRecommended) {
     this.uniqueNotRecommended = uniqueNotRecommended;
   }
 
 
-  public AllegroSellerSummary recommendedPercent(@javax.annotation.Nullable BigDecimal recommendedPercent) {
+  public AllegroSellerSummary recommendedPercent(@javax.annotation.Nullable Double recommendedPercent) {
     this.recommendedPercent = recommendedPercent;
     return this;
   }
@@ -325,16 +324,16 @@ public class AllegroSellerSummary {
    * @return recommendedPercent
    */
   @javax.annotation.Nullable
-  public BigDecimal getRecommendedPercent() {
+  public Double getRecommendedPercent() {
     return recommendedPercent;
   }
 
-  public void setRecommendedPercent(@javax.annotation.Nullable BigDecimal recommendedPercent) {
+  public void setRecommendedPercent(@javax.annotation.Nullable Double recommendedPercent) {
     this.recommendedPercent = recommendedPercent;
   }
 
 
-  public AllegroSellerSummary received(@javax.annotation.Nonnull Integer received) {
+  public AllegroSellerSummary received(@javax.annotation.Nonnull Long received) {
     this.received = received;
     return this;
   }
@@ -344,16 +343,16 @@ public class AllegroSellerSummary {
    * @return received
    */
   @javax.annotation.Nonnull
-  public Integer getReceived() {
+  public Long getReceived() {
     return received;
   }
 
-  public void setReceived(@javax.annotation.Nonnull Integer received) {
+  public void setReceived(@javax.annotation.Nonnull Long received) {
     this.received = received;
   }
 
 
-  public AllegroSellerSummary removed(@javax.annotation.Nonnull Integer removed) {
+  public AllegroSellerSummary removed(@javax.annotation.Nonnull Long removed) {
     this.removed = removed;
     return this;
   }
@@ -363,16 +362,16 @@ public class AllegroSellerSummary {
    * @return removed
    */
   @javax.annotation.Nonnull
-  public Integer getRemoved() {
+  public Long getRemoved() {
     return removed;
   }
 
-  public void setRemoved(@javax.annotation.Nonnull Integer removed) {
+  public void setRemoved(@javax.annotation.Nonnull Long removed) {
     this.removed = removed;
   }
 
 
-  public AllegroSellerSummary removedByAdmin(@javax.annotation.Nullable Integer removedByAdmin) {
+  public AllegroSellerSummary removedByAdmin(@javax.annotation.Nullable Long removedByAdmin) {
     this.removedByAdmin = removedByAdmin;
     return this;
   }
@@ -382,16 +381,16 @@ public class AllegroSellerSummary {
    * @return removedByAdmin
    */
   @javax.annotation.Nullable
-  public Integer getRemovedByAdmin() {
+  public Long getRemovedByAdmin() {
     return removedByAdmin;
   }
 
-  public void setRemovedByAdmin(@javax.annotation.Nullable Integer removedByAdmin) {
+  public void setRemovedByAdmin(@javax.annotation.Nullable Long removedByAdmin) {
     this.removedByAdmin = removedByAdmin;
   }
 
 
-  public AllegroSellerSummary removedByBuyer(@javax.annotation.Nullable Integer removedByBuyer) {
+  public AllegroSellerSummary removedByBuyer(@javax.annotation.Nullable Long removedByBuyer) {
     this.removedByBuyer = removedByBuyer;
     return this;
   }
@@ -401,16 +400,16 @@ public class AllegroSellerSummary {
    * @return removedByBuyer
    */
   @javax.annotation.Nullable
-  public Integer getRemovedByBuyer() {
+  public Long getRemovedByBuyer() {
     return removedByBuyer;
   }
 
-  public void setRemovedByBuyer(@javax.annotation.Nullable Integer removedByBuyer) {
+  public void setRemovedByBuyer(@javax.annotation.Nullable Long removedByBuyer) {
     this.removedByBuyer = removedByBuyer;
   }
 
 
-  public AllegroSellerSummary removedAfterCompensation(@javax.annotation.Nullable Integer removedAfterCompensation) {
+  public AllegroSellerSummary removedAfterCompensation(@javax.annotation.Nullable Long removedAfterCompensation) {
     this.removedAfterCompensation = removedAfterCompensation;
     return this;
   }
@@ -420,16 +419,16 @@ public class AllegroSellerSummary {
    * @return removedAfterCompensation
    */
   @javax.annotation.Nullable
-  public Integer getRemovedAfterCompensation() {
+  public Long getRemovedAfterCompensation() {
     return removedAfterCompensation;
   }
 
-  public void setRemovedAfterCompensation(@javax.annotation.Nullable Integer removedAfterCompensation) {
+  public void setRemovedAfterCompensation(@javax.annotation.Nullable Long removedAfterCompensation) {
     this.removedAfterCompensation = removedAfterCompensation;
   }
 
 
-  public AllegroSellerSummary excluded(@javax.annotation.Nonnull Integer excluded) {
+  public AllegroSellerSummary excluded(@javax.annotation.Nonnull Long excluded) {
     this.excluded = excluded;
     return this;
   }
@@ -439,11 +438,11 @@ public class AllegroSellerSummary {
    * @return excluded
    */
   @javax.annotation.Nonnull
-  public Integer getExcluded() {
+  public Long getExcluded() {
     return excluded;
   }
 
-  public void setExcluded(@javax.annotation.Nonnull Integer excluded) {
+  public void setExcluded(@javax.annotation.Nonnull Long excluded) {
     this.excluded = excluded;
   }
 
@@ -467,7 +466,7 @@ public class AllegroSellerSummary {
   }
 
 
-  public AllegroSellerSummary createdUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public AllegroSellerSummary createdUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -477,11 +476,11 @@ public class AllegroSellerSummary {
    * @return createdUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 

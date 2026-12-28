@@ -15,11 +15,11 @@ Unwrapped profile response, with mode-specific public sections.
 |**organizations** | **List&lt;GitHubAccountPreview&gt;** |  |  [optional] |
 |**sponsors** | **List&lt;GitHubAccountPreview&gt;** |  |  [optional] |
 |**sponsoring** | **List&lt;GitHubAccountPreview&gt;** |  |  [optional] |
-|**additionalSponsorsCount** | **Integer** |  |  [optional] |
-|**additionalSponsoringCount** | **Integer** |  |  [optional] |
+|**additionalSponsorsCount** | **Long** |  |  [optional] |
+|**additionalSponsoringCount** | **Long** |  |  [optional] |
 |**achievements** | **List&lt;GitHubAchievement&gt;** |  |  [optional] |
 |**highlights** | **List&lt;GitHubTextLink&gt;** |  |  [optional] |
-|**contributions** | **GitHubContributions** |  |  [optional] |
+|**contributions** | **GitHubContributions** | Public user overview only; omitted for organizations and other tabs. |  [optional] |
 |**repositories** | **List&lt;GitHubRepository&gt;** |  |  [optional] |
 |**starredRepositories** | **List&lt;GitHubRepository&gt;** |  |  [optional] |
 |**starLists** | **List&lt;GitHubNamedLink&gt;** |  |  [optional] |

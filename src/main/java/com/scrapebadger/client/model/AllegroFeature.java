@@ -68,22 +68,22 @@ public class AllegroFeature {
   public static final String SERIALIZED_NAME_MENTIONS = "mentions";
   @SerializedName(SERIALIZED_NAME_MENTIONS)
   @javax.annotation.Nonnull
-  private Integer mentions;
+  private Long mentions;
 
   public static final String SERIALIZED_NAME_POSITIVE = "positive";
   @SerializedName(SERIALIZED_NAME_POSITIVE)
   @javax.annotation.Nonnull
-  private Integer positive;
+  private Long positive;
 
   public static final String SERIALIZED_NAME_NEGATIVE = "negative";
   @SerializedName(SERIALIZED_NAME_NEGATIVE)
   @javax.annotation.Nonnull
-  private Integer negative;
+  private Long negative;
 
   public static final String SERIALIZED_NAME_NEUTRAL = "neutral";
   @SerializedName(SERIALIZED_NAME_NEUTRAL)
   @javax.annotation.Nonnull
-  private Integer neutral;
+  private Long neutral;
 
   public AllegroFeature() {
   }
@@ -145,7 +145,7 @@ public class AllegroFeature {
   }
 
 
-  public AllegroFeature mentions(@javax.annotation.Nonnull Integer mentions) {
+  public AllegroFeature mentions(@javax.annotation.Nonnull Long mentions) {
     this.mentions = mentions;
     return this;
   }
@@ -155,16 +155,16 @@ public class AllegroFeature {
    * @return mentions
    */
   @javax.annotation.Nonnull
-  public Integer getMentions() {
+  public Long getMentions() {
     return mentions;
   }
 
-  public void setMentions(@javax.annotation.Nonnull Integer mentions) {
+  public void setMentions(@javax.annotation.Nonnull Long mentions) {
     this.mentions = mentions;
   }
 
 
-  public AllegroFeature positive(@javax.annotation.Nonnull Integer positive) {
+  public AllegroFeature positive(@javax.annotation.Nonnull Long positive) {
     this.positive = positive;
     return this;
   }
@@ -174,16 +174,16 @@ public class AllegroFeature {
    * @return positive
    */
   @javax.annotation.Nonnull
-  public Integer getPositive() {
+  public Long getPositive() {
     return positive;
   }
 
-  public void setPositive(@javax.annotation.Nonnull Integer positive) {
+  public void setPositive(@javax.annotation.Nonnull Long positive) {
     this.positive = positive;
   }
 
 
-  public AllegroFeature negative(@javax.annotation.Nonnull Integer negative) {
+  public AllegroFeature negative(@javax.annotation.Nonnull Long negative) {
     this.negative = negative;
     return this;
   }
@@ -193,16 +193,16 @@ public class AllegroFeature {
    * @return negative
    */
   @javax.annotation.Nonnull
-  public Integer getNegative() {
+  public Long getNegative() {
     return negative;
   }
 
-  public void setNegative(@javax.annotation.Nonnull Integer negative) {
+  public void setNegative(@javax.annotation.Nonnull Long negative) {
     this.negative = negative;
   }
 
 
-  public AllegroFeature neutral(@javax.annotation.Nonnull Integer neutral) {
+  public AllegroFeature neutral(@javax.annotation.Nonnull Long neutral) {
     this.neutral = neutral;
     return this;
   }
@@ -212,11 +212,11 @@ public class AllegroFeature {
    * @return neutral
    */
   @javax.annotation.Nonnull
-  public Integer getNeutral() {
+  public Long getNeutral() {
     return neutral;
   }
 
-  public void setNeutral(@javax.annotation.Nonnull Integer neutral) {
+  public void setNeutral(@javax.annotation.Nonnull Long neutral) {
     this.neutral = neutral;
   }
 

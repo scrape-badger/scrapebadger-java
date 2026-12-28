@@ -63,7 +63,7 @@ public class Language {
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nonnull
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public Language() {
   }
@@ -106,7 +106,7 @@ public class Language {
   }
 
 
-  public Language reviewCount(@javax.annotation.Nonnull Integer reviewCount) {
+  public Language reviewCount(@javax.annotation.Nonnull Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -116,11 +116,11 @@ public class Language {
    * @return reviewCount
    */
   @javax.annotation.Nonnull
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nonnull Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nonnull Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 

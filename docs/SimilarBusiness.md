@@ -11,9 +11,9 @@
 |**name** | **String** |  |  |
 |**domain** | **String** |  |  |
 |**logoUrl** | **String** |  |  [optional] |
-|**trustScore** | **BigDecimal** |  |  [optional] |
-|**stars** | **BigDecimal** |  |  [optional] |
-|**reviewCount** | **Integer** |  |  |
+|**trustScore** | **Double** |  |  [optional] |
+|**stars** | **Double** |  |  [optional] |
+|**reviewCount** | **Long** |  |  |
 
 
 

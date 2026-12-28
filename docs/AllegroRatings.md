@@ -8,10 +8,10 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**market** | **String** |  |  |
-|**totalResults** | **Integer** |  |  |
-|**totalPages** | **Integer** |  |  |
-|**page** | **Integer** |  |  |
-|**nextPage** | **Integer** |  |  |
+|**totalResults** | **Long** |  |  |
+|**totalPages** | **Long** |  |  |
+|**page** | **Long** |  |  |
+|**nextPage** | **Long** |  |  |
 |**sellerId** | **String** |  |  |
 |**ratings** | [**List&lt;AllegroRating&gt;**](AllegroRating.md) |  |  |
 

@@ -46,14 +46,14 @@ public class GitHubApiTest {
     public void githubGetProfileTest() throws ApiException {
         String username = null;
         String tab = null;
-        Integer year = null;
-        Integer page = null;
+        Long year = null;
+        Long page = null;
         String nextPageToken = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         GitHubProfileResponse response = api.githubGetProfile(username, tab, year, page, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -75,7 +75,7 @@ public class GitHubApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         GitHubRepositoryResponse response = api.githubGetRepository(owner, repo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

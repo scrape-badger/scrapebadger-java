@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**type** | **String** |  |  |
 |**summary** | **String** |  |  |
-|**count** | **Integer** |  |  [optional] |
+|**count** | **Long** |  |  [optional] |
 |**rows** | **List&lt;GitHubActivityRow&gt;** |  |  |
 
 

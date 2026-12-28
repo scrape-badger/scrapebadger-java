@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**code** | **String** |  |  |
 |**name** | **String** |  |  |
-|**reviewCount** | **Integer** |  |  |
+|**reviewCount** | **Long** |  |  |
 
 
 

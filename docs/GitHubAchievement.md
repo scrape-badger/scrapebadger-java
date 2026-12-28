@@ -10,7 +10,7 @@
 |**name** | **String** |  |  |
 |**image** | **String** |  |  [optional] |
 |**link** | **String** |  |  [optional] |
-|**count** | **Integer** |  |  [optional] |
+|**count** | **Long** |  |  [optional] |
 
 
 

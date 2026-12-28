@@ -19,15 +19,13 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
-import com.scrapebadger.client.model.Categoryname;
-import com.scrapebadger.client.model.NextOffset;
 import com.scrapebadger.client.model.Product;
-import com.scrapebadger.client.model.Searchterm;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -65,32 +63,32 @@ public class PortalApiRoutersV1AsosSearchResponse {
   public static final String SERIALIZED_NAME_SEARCH_TERM = "searchTerm";
   @SerializedName(SERIALIZED_NAME_SEARCH_TERM)
   @javax.annotation.Nullable
-  private Searchterm searchTerm;
+  private String searchTerm;
 
   public static final String SERIALIZED_NAME_CATEGORY_NAME = "categoryName";
   @SerializedName(SERIALIZED_NAME_CATEGORY_NAME)
   @javax.annotation.Nullable
-  private Categoryname categoryName;
+  private String categoryName;
 
   public static final String SERIALIZED_NAME_TOTAL_RESULTS = "total_results";
   @SerializedName(SERIALIZED_NAME_TOTAL_RESULTS)
   @javax.annotation.Nonnull
-  private Integer totalResults;
+  private Long totalResults;
 
   public static final String SERIALIZED_NAME_OFFSET = "offset";
   @SerializedName(SERIALIZED_NAME_OFFSET)
   @javax.annotation.Nonnull
-  private Integer offset;
+  private Long offset;
 
   public static final String SERIALIZED_NAME_LIMIT = "limit";
   @SerializedName(SERIALIZED_NAME_LIMIT)
   @javax.annotation.Nonnull
-  private Integer limit;
+  private Long limit;
 
   public static final String SERIALIZED_NAME_NEXT_OFFSET = "next_offset";
   @SerializedName(SERIALIZED_NAME_NEXT_OFFSET)
   @javax.annotation.Nullable
-  private NextOffset nextOffset;
+  private Long nextOffset;
 
   public static final String SERIALIZED_NAME_PRODUCTS = "products";
   @SerializedName(SERIALIZED_NAME_PRODUCTS)
@@ -124,7 +122,7 @@ public class PortalApiRoutersV1AsosSearchResponse {
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse searchTerm(@javax.annotation.Nullable Searchterm searchTerm) {
+  public PortalApiRoutersV1AsosSearchResponse searchTerm(@javax.annotation.Nullable String searchTerm) {
     this.searchTerm = searchTerm;
     return this;
   }
@@ -134,16 +132,16 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return searchTerm
    */
   @javax.annotation.Nullable
-  public Searchterm getSearchTerm() {
+  public String getSearchTerm() {
     return searchTerm;
   }
 
-  public void setSearchTerm(@javax.annotation.Nullable Searchterm searchTerm) {
+  public void setSearchTerm(@javax.annotation.Nullable String searchTerm) {
     this.searchTerm = searchTerm;
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse categoryName(@javax.annotation.Nullable Categoryname categoryName) {
+  public PortalApiRoutersV1AsosSearchResponse categoryName(@javax.annotation.Nullable String categoryName) {
     this.categoryName = categoryName;
     return this;
   }
@@ -153,16 +151,16 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return categoryName
    */
   @javax.annotation.Nullable
-  public Categoryname getCategoryName() {
+  public String getCategoryName() {
     return categoryName;
   }
 
-  public void setCategoryName(@javax.annotation.Nullable Categoryname categoryName) {
+  public void setCategoryName(@javax.annotation.Nullable String categoryName) {
     this.categoryName = categoryName;
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse totalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public PortalApiRoutersV1AsosSearchResponse totalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
     return this;
   }
@@ -172,16 +170,16 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return totalResults
    */
   @javax.annotation.Nonnull
-  public Integer getTotalResults() {
+  public Long getTotalResults() {
     return totalResults;
   }
 
-  public void setTotalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public void setTotalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse offset(@javax.annotation.Nonnull Integer offset) {
+  public PortalApiRoutersV1AsosSearchResponse offset(@javax.annotation.Nonnull Long offset) {
     this.offset = offset;
     return this;
   }
@@ -191,16 +189,16 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return offset
    */
   @javax.annotation.Nonnull
-  public Integer getOffset() {
+  public Long getOffset() {
     return offset;
   }
 
-  public void setOffset(@javax.annotation.Nonnull Integer offset) {
+  public void setOffset(@javax.annotation.Nonnull Long offset) {
     this.offset = offset;
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse limit(@javax.annotation.Nonnull Integer limit) {
+  public PortalApiRoutersV1AsosSearchResponse limit(@javax.annotation.Nonnull Long limit) {
     this.limit = limit;
     return this;
   }
@@ -210,16 +208,16 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return limit
    */
   @javax.annotation.Nonnull
-  public Integer getLimit() {
+  public Long getLimit() {
     return limit;
   }
 
-  public void setLimit(@javax.annotation.Nonnull Integer limit) {
+  public void setLimit(@javax.annotation.Nonnull Long limit) {
     this.limit = limit;
   }
 
 
-  public PortalApiRoutersV1AsosSearchResponse nextOffset(@javax.annotation.Nullable NextOffset nextOffset) {
+  public PortalApiRoutersV1AsosSearchResponse nextOffset(@javax.annotation.Nullable Long nextOffset) {
     this.nextOffset = nextOffset;
     return this;
   }
@@ -229,11 +227,11 @@ public class PortalApiRoutersV1AsosSearchResponse {
    * @return nextOffset
    */
   @javax.annotation.Nullable
-  public NextOffset getNextOffset() {
+  public Long getNextOffset() {
     return nextOffset;
   }
 
-  public void setNextOffset(@javax.annotation.Nullable NextOffset nextOffset) {
+  public void setNextOffset(@javax.annotation.Nullable Long nextOffset) {
     this.nextOffset = nextOffset;
   }
 
@@ -358,9 +356,20 @@ public class PortalApiRoutersV1AsosSearchResponse {
         Objects.equals(this.additionalProperties, portalApiRoutersV1AsosSearchResponse.additionalProperties);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
     return Objects.hash(market, searchTerm, categoryName, totalResults, offset, limit, nextOffset, products, facets, additionalProperties);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -441,17 +450,11 @@ public class PortalApiRoutersV1AsosSearchResponse {
       if (!jsonObj.get("market").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `market` to be a primitive type in the JSON string but got `%s`", jsonObj.get("market").toString()));
       }
-      // validate the optional field `searchTerm`
-      if (jsonObj.get("searchTerm") != null && !jsonObj.get("searchTerm").isJsonNull()) {
-        Searchterm.validateJsonElement(jsonObj.get("searchTerm"));
+      if ((jsonObj.get("searchTerm") != null && !jsonObj.get("searchTerm").isJsonNull()) && !jsonObj.get("searchTerm").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `searchTerm` to be a primitive type in the JSON string but got `%s`", jsonObj.get("searchTerm").toString()));
       }
-      // validate the optional field `categoryName`
-      if (jsonObj.get("categoryName") != null && !jsonObj.get("categoryName").isJsonNull()) {
-        Categoryname.validateJsonElement(jsonObj.get("categoryName"));
-      }
-      // validate the optional field `next_offset`
-      if (jsonObj.get("next_offset") != null && !jsonObj.get("next_offset").isJsonNull()) {
-        NextOffset.validateJsonElement(jsonObj.get("next_offset"));
+      if ((jsonObj.get("categoryName") != null && !jsonObj.get("categoryName").isJsonNull()) && !jsonObj.get("categoryName").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `categoryName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("categoryName").toString()));
       }
       // ensure the required json array is present
       if (jsonObj.get("products") == null) {

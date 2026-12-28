@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.YelpCategory;
 import com.scrapebadger.client.model.YelpHours;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

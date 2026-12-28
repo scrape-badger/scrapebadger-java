@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroFeatureMention;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -58,7 +57,7 @@ public class AllegroOpinion {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nonnull
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_BODY = "body";
   @SerializedName(SERIALIZED_NAME_BODY)
@@ -73,7 +72,7 @@ public class AllegroOpinion {
   public static final String SERIALIZED_NAME_PUBLISHED_UTC = "published_utc";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal publishedUtc;
+  private Double publishedUtc;
 
   public static final String SERIALIZED_NAME_FEATURE_MENTIONS = "feature_mentions";
   @SerializedName(SERIALIZED_NAME_FEATURE_MENTIONS)
@@ -83,12 +82,12 @@ public class AllegroOpinion {
   public static final String SERIALIZED_NAME_HELPFUL_PERCENT = "helpful_percent";
   @SerializedName(SERIALIZED_NAME_HELPFUL_PERCENT)
   @javax.annotation.Nullable
-  private BigDecimal helpfulPercent;
+  private Double helpfulPercent;
 
   public static final String SERIALIZED_NAME_UNHELPFUL_PERCENT = "unhelpful_percent";
   @SerializedName(SERIALIZED_NAME_UNHELPFUL_PERCENT)
   @javax.annotation.Nullable
-  private BigDecimal unhelpfulPercent;
+  private Double unhelpfulPercent;
 
   public static final String SERIALIZED_NAME_FLAGS = "flags";
   @SerializedName(SERIALIZED_NAME_FLAGS)
@@ -118,7 +117,7 @@ public class AllegroOpinion {
   public static final String SERIALIZED_NAME_RATING_PERCENT = "rating_percent";
   @SerializedName(SERIALIZED_NAME_RATING_PERCENT)
   @javax.annotation.Nonnull
-  private Integer ratingPercent;
+  private Long ratingPercent;
 
   public static final String SERIALIZED_NAME_PROS = "pros";
   @SerializedName(SERIALIZED_NAME_PROS)
@@ -148,17 +147,17 @@ public class AllegroOpinion {
   public static final String SERIALIZED_NAME_HELPFUL = "helpful";
   @SerializedName(SERIALIZED_NAME_HELPFUL)
   @javax.annotation.Nonnull
-  private Integer helpful;
+  private Long helpful;
 
   public static final String SERIALIZED_NAME_UNHELPFUL = "unhelpful";
   @SerializedName(SERIALIZED_NAME_UNHELPFUL)
   @javax.annotation.Nonnull
-  private Integer unhelpful;
+  private Long unhelpful;
 
   public AllegroOpinion() {
   }
 
-  public AllegroOpinion rating(@javax.annotation.Nonnull BigDecimal rating) {
+  public AllegroOpinion rating(@javax.annotation.Nonnull Double rating) {
     this.rating = rating;
     return this;
   }
@@ -168,11 +167,11 @@ public class AllegroOpinion {
    * @return rating
    */
   @javax.annotation.Nonnull
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nonnull BigDecimal rating) {
+  public void setRating(@javax.annotation.Nonnull Double rating) {
     this.rating = rating;
   }
 
@@ -215,7 +214,7 @@ public class AllegroOpinion {
   }
 
 
-  public AllegroOpinion publishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
+  public AllegroOpinion publishedUtc(@javax.annotation.Nonnull Double publishedUtc) {
     this.publishedUtc = publishedUtc;
     return this;
   }
@@ -225,11 +224,11 @@ public class AllegroOpinion {
    * @return publishedUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getPublishedUtc() {
+  public Double getPublishedUtc() {
     return publishedUtc;
   }
 
-  public void setPublishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
+  public void setPublishedUtc(@javax.annotation.Nonnull Double publishedUtc) {
     this.publishedUtc = publishedUtc;
   }
 
@@ -261,7 +260,7 @@ public class AllegroOpinion {
   }
 
 
-  public AllegroOpinion helpfulPercent(@javax.annotation.Nullable BigDecimal helpfulPercent) {
+  public AllegroOpinion helpfulPercent(@javax.annotation.Nullable Double helpfulPercent) {
     this.helpfulPercent = helpfulPercent;
     return this;
   }
@@ -271,16 +270,16 @@ public class AllegroOpinion {
    * @return helpfulPercent
    */
   @javax.annotation.Nullable
-  public BigDecimal getHelpfulPercent() {
+  public Double getHelpfulPercent() {
     return helpfulPercent;
   }
 
-  public void setHelpfulPercent(@javax.annotation.Nullable BigDecimal helpfulPercent) {
+  public void setHelpfulPercent(@javax.annotation.Nullable Double helpfulPercent) {
     this.helpfulPercent = helpfulPercent;
   }
 
 
-  public AllegroOpinion unhelpfulPercent(@javax.annotation.Nullable BigDecimal unhelpfulPercent) {
+  public AllegroOpinion unhelpfulPercent(@javax.annotation.Nullable Double unhelpfulPercent) {
     this.unhelpfulPercent = unhelpfulPercent;
     return this;
   }
@@ -290,11 +289,11 @@ public class AllegroOpinion {
    * @return unhelpfulPercent
    */
   @javax.annotation.Nullable
-  public BigDecimal getUnhelpfulPercent() {
+  public Double getUnhelpfulPercent() {
     return unhelpfulPercent;
   }
 
-  public void setUnhelpfulPercent(@javax.annotation.Nullable BigDecimal unhelpfulPercent) {
+  public void setUnhelpfulPercent(@javax.annotation.Nullable Double unhelpfulPercent) {
     this.unhelpfulPercent = unhelpfulPercent;
   }
 
@@ -402,7 +401,7 @@ public class AllegroOpinion {
   }
 
 
-  public AllegroOpinion ratingPercent(@javax.annotation.Nonnull Integer ratingPercent) {
+  public AllegroOpinion ratingPercent(@javax.annotation.Nonnull Long ratingPercent) {
     this.ratingPercent = ratingPercent;
     return this;
   }
@@ -412,11 +411,11 @@ public class AllegroOpinion {
    * @return ratingPercent
    */
   @javax.annotation.Nonnull
-  public Integer getRatingPercent() {
+  public Long getRatingPercent() {
     return ratingPercent;
   }
 
-  public void setRatingPercent(@javax.annotation.Nonnull Integer ratingPercent) {
+  public void setRatingPercent(@javax.annotation.Nonnull Long ratingPercent) {
     this.ratingPercent = ratingPercent;
   }
 
@@ -516,7 +515,7 @@ public class AllegroOpinion {
   }
 
 
-  public AllegroOpinion helpful(@javax.annotation.Nonnull Integer helpful) {
+  public AllegroOpinion helpful(@javax.annotation.Nonnull Long helpful) {
     this.helpful = helpful;
     return this;
   }
@@ -526,16 +525,16 @@ public class AllegroOpinion {
    * @return helpful
    */
   @javax.annotation.Nonnull
-  public Integer getHelpful() {
+  public Long getHelpful() {
     return helpful;
   }
 
-  public void setHelpful(@javax.annotation.Nonnull Integer helpful) {
+  public void setHelpful(@javax.annotation.Nonnull Long helpful) {
     this.helpful = helpful;
   }
 
 
-  public AllegroOpinion unhelpful(@javax.annotation.Nonnull Integer unhelpful) {
+  public AllegroOpinion unhelpful(@javax.annotation.Nonnull Long unhelpful) {
     this.unhelpful = unhelpful;
     return this;
   }
@@ -545,11 +544,11 @@ public class AllegroOpinion {
    * @return unhelpful
    */
   @javax.annotation.Nonnull
-  public Integer getUnhelpful() {
+  public Long getUnhelpful() {
     return unhelpful;
   }
 
-  public void setUnhelpful(@javax.annotation.Nonnull Integer unhelpful) {
+  public void setUnhelpful(@javax.annotation.Nonnull Long unhelpful) {
     this.unhelpful = unhelpful;
   }
 

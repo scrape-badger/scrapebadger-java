@@ -43,12 +43,12 @@ public class BaiduApiTest {
     @Test
     public void baiduBaiduImageSearchTest() throws ApiException {
         String query = null;
-        Integer page = null;
+        Long page = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.baiduBaiduImageSearch(query, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -65,13 +65,13 @@ public class BaiduApiTest {
     @Test
     public void baiduBaiduNewsSearchTest() throws ApiException {
         String query = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.baiduBaiduNewsSearch(query, page, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -114,16 +114,16 @@ public class BaiduApiTest {
     @Test
     public void baiduBaiduWebSearchTest() throws ApiException {
         String query = null;
-        Integer page = null;
-        Integer num = null;
+        Long page = null;
+        Long num = null;
         String language = null;
-        Integer timeFrom = null;
-        Integer timeTo = null;
+        Long timeFrom = null;
+        Long timeTo = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.baiduBaiduWebSearch(query, page, num, language, timeFrom, timeTo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -144,7 +144,7 @@ public class BaiduApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.baiduSearchSuggestions(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

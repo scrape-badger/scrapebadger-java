@@ -23,7 +23,6 @@ import com.scrapebadger.client.model.YelpFilterGroup;
 import com.scrapebadger.client.model.YelpLink;
 import com.scrapebadger.client.model.YelpResolvedLocation;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;

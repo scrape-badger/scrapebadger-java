@@ -20,9 +20,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.BraveResult;
-import com.scrapebadger.client.model.NextPage;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -81,7 +79,7 @@ public class BravePagedResponse {
   public static final String SERIALIZED_NAME_RESULT_COUNT = "result_count";
   @SerializedName(SERIALIZED_NAME_RESULT_COUNT)
   @javax.annotation.Nonnull
-  private Integer resultCount;
+  private Long resultCount;
 
   public static final String SERIALIZED_NAME_RESULTS = "results";
   @SerializedName(SERIALIZED_NAME_RESULTS)
@@ -106,12 +104,12 @@ public class BravePagedResponse {
   public static final String SERIALIZED_NAME_FETCHED_UTC = "fetched_utc";
   @SerializedName(SERIALIZED_NAME_FETCHED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal fetchedUtc;
+  private Double fetchedUtc;
 
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nonnull
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_HAS_NEXT = "has_next";
   @SerializedName(SERIALIZED_NAME_HAS_NEXT)
@@ -121,7 +119,7 @@ public class BravePagedResponse {
   public static final String SERIALIZED_NAME_NEXT_PAGE = "next_page";
   @SerializedName(SERIALIZED_NAME_NEXT_PAGE)
   @javax.annotation.Nullable
-  private NextPage nextPage;
+  private Long nextPage;
 
   public BravePagedResponse() {
   }
@@ -202,7 +200,7 @@ public class BravePagedResponse {
   }
 
 
-  public BravePagedResponse resultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public BravePagedResponse resultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
     return this;
   }
@@ -212,11 +210,11 @@ public class BravePagedResponse {
    * @return resultCount
    */
   @javax.annotation.Nonnull
-  public Integer getResultCount() {
+  public Long getResultCount() {
     return resultCount;
   }
 
-  public void setResultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public void setResultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
   }
 
@@ -313,7 +311,7 @@ public class BravePagedResponse {
   }
 
 
-  public BravePagedResponse fetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public BravePagedResponse fetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
     return this;
   }
@@ -323,16 +321,16 @@ public class BravePagedResponse {
    * @return fetchedUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getFetchedUtc() {
+  public Double getFetchedUtc() {
     return fetchedUtc;
   }
 
-  public void setFetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public void setFetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
   }
 
 
-  public BravePagedResponse page(@javax.annotation.Nonnull Integer page) {
+  public BravePagedResponse page(@javax.annotation.Nonnull Long page) {
     this.page = page;
     return this;
   }
@@ -342,11 +340,11 @@ public class BravePagedResponse {
    * @return page
    */
   @javax.annotation.Nonnull
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nonnull Integer page) {
+  public void setPage(@javax.annotation.Nonnull Long page) {
     this.page = page;
   }
 
@@ -370,7 +368,7 @@ public class BravePagedResponse {
   }
 
 
-  public BravePagedResponse nextPage(@javax.annotation.Nullable NextPage nextPage) {
+  public BravePagedResponse nextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
     return this;
   }
@@ -380,11 +378,11 @@ public class BravePagedResponse {
    * @return nextPage
    */
   @javax.annotation.Nullable
-  public NextPage getNextPage() {
+  public Long getNextPage() {
     return nextPage;
   }
 
-  public void setNextPage(@javax.annotation.Nullable NextPage nextPage) {
+  public void setNextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
   }
 
@@ -588,10 +586,6 @@ public class BravePagedResponse {
       }
       if (!jsonObj.get("fetched_at").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `fetched_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("fetched_at").toString()));
-      }
-      // validate the optional field `next_page`
-      if (jsonObj.get("next_page") != null && !jsonObj.get("next_page").isJsonNull()) {
-        NextPage.validateJsonElement(jsonObj.get("next_page"));
       }
   }
 

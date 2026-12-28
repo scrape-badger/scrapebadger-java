@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**id** | **String** |  |  |
-|**rating** | **Integer** |  |  |
+|**rating** | **Long** |  |  |
 |**text** | **String** |  |  |
 |**publishedAt** | **String** |  |  [optional] |
 |**consumerName** | **String** |  |  |

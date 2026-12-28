@@ -10,16 +10,16 @@
 |**suggestedCategoryPath** | [**List&lt;AllegroCategoryNode&gt;**](AllegroCategoryNode.md) | Localized suggested category hierarchy, from root to leaf. |  [optional] |
 |**searchPhrase** | **String** |  |  |
 |**order** | **String** |  |  |
-|**availableCount** | **Integer** |  |  |
-|**productsCount** | **Integer** |  |  |
-|**appliedFiltersCount** | **Integer** |  |  |
+|**availableCount** | **Long** |  |  |
+|**productsCount** | **Long** |  |  |
+|**appliedFiltersCount** | **Long** |  |  |
 |**productsListing** | **Boolean** |  |  |
 |**resultSetTooLarge** | **Boolean** |  |  |
 |**market** | **String** |  |  |
-|**page** | **Integer** |  |  |
-|**totalResults** | **Integer** |  |  |
-|**totalPages** | **Integer** |  |  |
-|**nextPage** | **Integer** |  |  |
+|**page** | **Long** |  |  |
+|**totalResults** | **Long** |  |  |
+|**totalPages** | **Long** |  |  |
+|**nextPage** | **Long** |  |  |
 |**items** | [**List&lt;AllegroItem&gt;**](AllegroItem.md) |  |  |
 
 

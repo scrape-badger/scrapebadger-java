@@ -64,7 +64,7 @@ public class GoogleResolveRow {
   public static final String SERIALIZED_NAME_RETRY_AFTER_SECONDS = "retry_after_seconds";
   @SerializedName(SERIALIZED_NAME_RETRY_AFTER_SECONDS)
   @javax.annotation.Nullable
-  private Integer retryAfterSeconds;
+  private Long retryAfterSeconds;
 
   public static final String SERIALIZED_NAME_ERROR = "error";
   @SerializedName(SERIALIZED_NAME_ERROR)
@@ -80,7 +80,7 @@ public class GoogleResolveRow {
   }
 
   /**
-   * Get link
+   * On a resolved row: the result&#39;s own URL. On any other row: the &#x60;link&#x60; that was sent, if any.
    * @return link
    */
   @javax.annotation.Nullable
@@ -99,7 +99,7 @@ public class GoogleResolveRow {
   }
 
   /**
-   * Get linkToken
+   * Absent on a resolved row. On a row that is not ready: the token to send next time. It can differ from the one sent, so keep the latest. On a failed row: the token that was sent.
    * @return linkToken
    */
   @javax.annotation.Nullable
@@ -112,21 +112,21 @@ public class GoogleResolveRow {
   }
 
 
-  public GoogleResolveRow retryAfterSeconds(@javax.annotation.Nullable Integer retryAfterSeconds) {
+  public GoogleResolveRow retryAfterSeconds(@javax.annotation.Nullable Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
     return this;
   }
 
   /**
-   * Get retryAfterSeconds
+   * Set on a row that is not ready: how many seconds to wait before sending its &#x60;link_token&#x60; again. At least 1.
    * @return retryAfterSeconds
    */
   @javax.annotation.Nullable
-  public Integer getRetryAfterSeconds() {
+  public Long getRetryAfterSeconds() {
     return retryAfterSeconds;
   }
 
-  public void setRetryAfterSeconds(@javax.annotation.Nullable Integer retryAfterSeconds) {
+  public void setRetryAfterSeconds(@javax.annotation.Nullable Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
   }
 
@@ -137,7 +137,7 @@ public class GoogleResolveRow {
   }
 
   /**
-   * Get error
+   * Set on a failed row: why the link will not resolve. Do not send this &#x60;link_token&#x60; again.
    * @return error
    */
   @javax.annotation.Nullable

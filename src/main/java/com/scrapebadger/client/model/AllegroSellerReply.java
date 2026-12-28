@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 
 import com.google.gson.Gson;
@@ -79,7 +78,7 @@ public class AllegroSellerReply {
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public AllegroSellerReply() {
   }
@@ -179,7 +178,7 @@ public class AllegroSellerReply {
   }
 
 
-  public AllegroSellerReply createdUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public AllegroSellerReply createdUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -189,11 +188,11 @@ public class AllegroSellerReply {
    * @return createdUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 

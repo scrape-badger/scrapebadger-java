@@ -10,15 +10,15 @@ Public data on a search card; nullable fields are absent from some cards.
 |------------ | ------------- | ------------- | -------------|
 |**id** | **String** |  |  |
 |**crossReferenceId** | **String** |  |  [optional] |
-|**position** | **Integer** |  |  |
+|**position** | **Long** |  |  |
 |**title** | **String** |  |  |
 |**url** | **String** |  |  |
 |**images** | **List&lt;String&gt;** |  |  [optional] |
 |**onlinePurchaseImages** | **List&lt;String&gt;** |  |  [optional] |
-|**price** | **BigDecimal** |  |  [optional] |
+|**price** | **Double** |  |  [optional] |
 |**currency** | **String** |  |  [optional] |
 |**priceFormatted** | **String** |  |  [optional] |
-|**priceEvaluation** | **Integer** |  |  [optional] |
+|**priceEvaluation** | **Long** |  |  [optional] |
 |**priceEvaluationEnabled** | **Boolean** |  |  [optional] |
 |**priceDetails** | **Map&lt;String, Object&gt;** |  |  [optional] |
 |**oldPriceFormatted** | **String** |  |  [optional] |
@@ -27,7 +27,7 @@ Public data on a search card; nullable fields are absent from some cards.
 |**vatLabelRequired** | **Boolean** |  |  [optional] |
 |**make** | **String** |  |  [optional] |
 |**model** | **String** |  |  [optional] |
-|**modelId** | **Integer** |  |  [optional] |
+|**modelId** | **Long** |  |  [optional] |
 |**modelGroup** | **String** |  |  [optional] |
 |**variant** | **String** |  |  [optional] |
 |**motorType** | **String** |  |  [optional] |
@@ -38,22 +38,22 @@ Public data on a search card; nullable fields are absent from some cards.
 |**fuel** | **String** |  |  [optional] |
 |**fuelType** | **String** |  |  [optional] |
 |**transmission** | **String** |  |  [optional] |
-|**mileageKm** | **Integer** |  |  [optional] |
-|**firstRegistration** | **String** |  |  [optional] |
-|**registrationYear** | **Integer** |  |  [optional] |
-|**registrationMonth** | **Integer** |  |  [optional] |
-|**powerKw** | **BigDecimal** |  |  [optional] |
-|**powerHp** | **BigDecimal** |  |  [optional] |
-|**displacementCc** | **Integer** |  |  [optional] |
+|**mileageKm** | **Long** |  |  [optional] |
+|**firstRegistration** | **String** | Month precision, YYYY-MM; no invented day. |  [optional] |
+|**registrationYear** | **Long** |  |  [optional] |
+|**registrationMonth** | **Long** |  |  [optional] |
+|**powerKw** | **Double** |  |  [optional] |
+|**powerHp** | **Double** |  |  [optional] |
+|**displacementCc** | **Long** |  |  [optional] |
 |**isDamaged** | **Boolean** |  |  [optional] |
 |**availableNow** | **Boolean** |  |  [optional] |
 |**availableAt** | **String** |  |  [optional] |
-|**availableUtc** | **BigDecimal** |  |  [optional] |
-|**availabilityInDays** | **Integer** |  |  [optional] |
+|**availableUtc** | **Double** |  |  [optional] |
+|**availabilityInDays** | **Long** |  |  [optional] |
 |**location** | **Map&lt;String, Object&gt;** |  |  [optional] |
 |**seller** | **Map&lt;String, Object&gt;** |  |  [optional] |
-|**rating** | **BigDecimal** |  |  [optional] |
-|**ratingCount** | **Integer** |  |  [optional] |
+|**rating** | **Double** |  |  [optional] |
+|**ratingCount** | **Long** |  |  [optional] |
 |**ratingsEnabled** | **Boolean** |  |  [optional] |
 |**leasing** | **Map&lt;String, Object&gt;** |  |  [optional] |
 |**seals** | **List&lt;Map&lt;String, Object&gt;&gt;** |  |  [optional] |

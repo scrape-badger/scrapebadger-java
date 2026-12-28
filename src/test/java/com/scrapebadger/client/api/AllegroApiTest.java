@@ -53,7 +53,7 @@ public class AllegroApiTest {
     public void allegroBrowseCategoryTest() throws ApiException {
         String category = null;
         String market = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String minPrice = null;
         String maxPrice = null;
@@ -61,7 +61,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroPage response = api.allegroBrowseCategory(category, market, page, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -83,7 +83,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroDetail response = api.allegroGetOffer(offerId, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -101,7 +101,7 @@ public class AllegroApiTest {
     public void allegroGetProductOffersTest() throws ApiException {
         String product = null;
         String market = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String minPrice = null;
         String maxPrice = null;
@@ -109,7 +109,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroPage response = api.allegroGetProductOffers(product, market, page, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -131,7 +131,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroReviews response = api.allegroGetProductReviews(offerId, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -153,7 +153,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroRepresentativeOffer response = api.allegroGetRepresentativeOffer(productId, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -171,7 +171,7 @@ public class AllegroApiTest {
     public void allegroGetSellerOffersTest() throws ApiException {
         String login = null;
         String market = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String minPrice = null;
         String maxPrice = null;
@@ -179,7 +179,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroPage response = api.allegroGetSellerOffers(login, market, page, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -201,7 +201,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroShop response = api.allegroGetSellerShop(login, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -223,7 +223,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroSellerSummary response = api.allegroGetSellerSummary(login, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -245,7 +245,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroSuggestions response = api.allegroGetSuggestions(query, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -263,8 +263,8 @@ public class AllegroApiTest {
     public void allegroListProductReviewsTest() throws ApiException {
         String productId = null;
         String market = null;
-        Integer page = null;
-        Integer rating = null;
+        Long page = null;
+        Long rating = null;
         String sort = null;
         String featureId = null;
         String sentiment = null;
@@ -272,7 +272,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroOpinions response = api.allegroListProductReviews(productId, market, page, rating, sort, featureId, sentiment, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -290,13 +290,13 @@ public class AllegroApiTest {
     public void allegroListSellerRatingsTest() throws ApiException {
         String sellerId = null;
         String market = null;
-        Integer page = null;
+        Long page = null;
         String recommend = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroRatings response = api.allegroListSellerRatings(sellerId, market, page, recommend, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -314,7 +314,7 @@ public class AllegroApiTest {
     public void allegroSearchOffersTest() throws ApiException {
         String query = null;
         String market = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String minPrice = null;
         String maxPrice = null;
@@ -322,7 +322,7 @@ public class AllegroApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         AllegroPage response = api.allegroSearchOffers(query, market, page, sort, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

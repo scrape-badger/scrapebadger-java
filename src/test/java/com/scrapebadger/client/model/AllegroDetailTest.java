@@ -25,7 +25,6 @@ import com.scrapebadger.client.model.AllegroRatingBucket;
 import com.scrapebadger.client.model.AllegroReview;
 import com.scrapebadger.client.model.AllegroShippingOption;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;

@@ -61,7 +61,7 @@ public class WebhookDeliveries {
   public static final String SERIALIZED_NAME_WINDOW_HOURS = "window_hours";
   @SerializedName(SERIALIZED_NAME_WINDOW_HOURS)
   @javax.annotation.Nonnull
-  private Integer windowHours;
+  private Long windowHours;
 
   public WebhookDeliveries() {
   }
@@ -93,7 +93,7 @@ public class WebhookDeliveries {
   }
 
 
-  public WebhookDeliveries windowHours(@javax.annotation.Nonnull Integer windowHours) {
+  public WebhookDeliveries windowHours(@javax.annotation.Nonnull Long windowHours) {
     this.windowHours = windowHours;
     return this;
   }
@@ -103,11 +103,11 @@ public class WebhookDeliveries {
    * @return windowHours
    */
   @javax.annotation.Nonnull
-  public Integer getWindowHours() {
+  public Long getWindowHours() {
     return windowHours;
   }
 
-  public void setWindowHours(@javax.annotation.Nonnull Integer windowHours) {
+  public void setWindowHours(@javax.annotation.Nonnull Long windowHours) {
     this.windowHours = windowHours;
   }
 

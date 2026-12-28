@@ -19,7 +19,6 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
-import com.scrapebadger.client.model.BatchItemQueryValue;
 import java.io.IOException;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -117,7 +116,7 @@ public class BatchItem {
   public static final String SERIALIZED_NAME_QUERY = "query";
   @SerializedName(SERIALIZED_NAME_QUERY)
   @javax.annotation.Nullable
-  private Map<String, BatchItemQueryValue> query;
+  private Map<String, Object> query;
 
   public BatchItem() {
   }
@@ -160,12 +159,12 @@ public class BatchItem {
   }
 
 
-  public BatchItem query(@javax.annotation.Nullable Map<String, BatchItemQueryValue> query) {
+  public BatchItem query(@javax.annotation.Nullable Map<String, Object> query) {
     this.query = query;
     return this;
   }
 
-  public BatchItem putQueryItem(String key, BatchItemQueryValue queryItem) {
+  public BatchItem putQueryItem(String key, Object queryItem) {
     if (this.query == null) {
       this.query = new HashMap<>();
     }
@@ -178,11 +177,11 @@ public class BatchItem {
    * @return query
    */
   @javax.annotation.Nullable
-  public Map<String, BatchItemQueryValue> getQuery() {
+  public Map<String, Object> getQuery() {
     return query;
   }
 
-  public void setQuery(@javax.annotation.Nullable Map<String, BatchItemQueryValue> query) {
+  public void setQuery(@javax.annotation.Nullable Map<String, Object> query) {
     this.query = query;
   }
 

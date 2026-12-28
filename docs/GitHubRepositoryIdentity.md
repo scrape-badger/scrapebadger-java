@@ -12,7 +12,7 @@
 |**link** | **String** |  |  |
 |**owner** | **GitHubRepositoryAccount** |  |  |
 |**isEmpty** | **Boolean** |  |  |
-|**id** | **Integer** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**nodeId** | **String** |  |  [optional] |
 |**description** | **String** |  |  [optional] |
 |**website** | **String** |  |  [optional] |
@@ -33,32 +33,32 @@
 |**languageColor** | **String** |  |  [optional] |
 |**license** | **GitHubRepositoryLicense** |  |  [optional] |
 |**topics** | **List&lt;String&gt;** |  |  [optional] |
-|**stars** | **Integer** |  |  [optional] |
-|**watchers** | **Integer** |  |  [optional] |
-|**forks** | **Integer** |  |  [optional] |
-|**networkCount** | **Integer** |  |  [optional] |
-|**openIssuesCount** | **Integer** |  |  [optional] |
-|**openPullRequestsCount** | **Integer** |  |  [optional] |
+|**stars** | **Long** |  |  [optional] |
+|**watchers** | **Long** | Actual subscribers, not REST watchers_count&#39;s star alias. |  [optional] |
+|**forks** | **Long** |  |  [optional] |
+|**networkCount** | **Long** |  |  [optional] |
+|**openIssuesCount** | **Long** | Website issue badge, excluding pull requests. |  [optional] |
+|**openPullRequestsCount** | **Long** |  |  [optional] |
 |**openIssuesCountApproximate** | **Boolean** |  |  [optional] |
 |**openPullRequestsCountApproximate** | **Boolean** |  |  [optional] |
 |**openIssuesDisplay** | **String** |  |  [optional] |
 |**openPullRequestsDisplay** | **String** |  |  [optional] |
 |**isOpenIssuesCountCapped** | **Boolean** |  |  [optional] |
 |**isOpenPullRequestsCountCapped** | **Boolean** |  |  [optional] |
-|**openIssuesAndPullRequestsCount** | **Integer** |  |  [optional] |
-|**commitsCount** | **Integer** |  |  [optional] |
+|**openIssuesAndPullRequestsCount** | **Long** | Combined public REST count, when available. |  [optional] |
+|**commitsCount** | **Long** |  |  [optional] |
 |**commitsDisplay** | **String** |  |  [optional] |
 |**commitsCountApproximate** | **Boolean** |  |  [optional] |
-|**branchesCount** | **Integer** |  |  [optional] |
+|**branchesCount** | **Long** |  |  [optional] |
 |**branchesCountApproximate** | **Boolean** |  |  [optional] |
-|**tagsCount** | **Integer** |  |  [optional] |
-|**releasesCount** | **Integer** |  |  [optional] |
-|**contributorsCount** | **Integer** |  |  [optional] |
+|**tagsCount** | **Long** |  |  [optional] |
+|**releasesCount** | **Long** |  |  [optional] |
+|**contributorsCount** | **Long** |  |  [optional] |
 |**contributorsCountApproximate** | **Boolean** |  |  [optional] |
-|**usedByCount** | **Integer** |  |  [optional] |
+|**usedByCount** | **Long** |  |  [optional] |
 |**usedByCountApproximate** | **Boolean** |  |  [optional] |
-|**securityAdvisoriesCount** | **Integer** |  |  [optional] |
-|**filesCount** | **Integer** |  |  [optional] |
+|**securityAdvisoriesCount** | **Long** |  |  [optional] |
+|**filesCount** | **Long** | Root entries, including directories; not a recursive file count. |  [optional] |
 |**filesTruncated** | **Boolean** |  |  [optional] |
 |**hasIssues** | **Boolean** |  |  [optional] |
 |**hasPullRequests** | **Boolean** |  |  [optional] |
@@ -74,19 +74,19 @@
 |**allowForking** | **Boolean** |  |  [optional] |
 |**webCommitSignoffRequired** | **Boolean** |  |  [optional] |
 |**pullRequestCreationPolicy** | **String** |  |  [optional] |
-|**sizeKb** | **Integer** |  |  [optional] |
+|**sizeKb** | **Long** |  |  [optional] |
 |**cloneUrl** | **String** |  |  [optional] |
 |**sshUrl** | **String** |  |  [optional] |
 |**gitUrl** | **String** |  |  [optional] |
 |**svnUrl** | **String** |  |  [optional] |
 |**archiveUrl** | **String** |  |  [optional] |
 |**mirrorUrl** | **String** |  |  [optional] |
-|**createdAt** | **String** |  |  [optional] |
-|**createdUtc** | **BigDecimal** |  |  [optional] |
-|**updatedAt** | **String** |  |  [optional] |
-|**updatedUtc** | **BigDecimal** |  |  [optional] |
-|**pushedAt** | **String** |  |  [optional] |
-|**pushedUtc** | **BigDecimal** |  |  [optional] |
+|**createdAt** | **OffsetDateTime** |  |  [optional] |
+|**createdUtc** | **Double** |  |  [optional] |
+|**updatedAt** | **OffsetDateTime** |  |  [optional] |
+|**updatedUtc** | **Double** |  |  [optional] |
+|**pushedAt** | **OffsetDateTime** |  |  [optional] |
+|**pushedUtc** | **Double** |  |  [optional] |
 
 
 

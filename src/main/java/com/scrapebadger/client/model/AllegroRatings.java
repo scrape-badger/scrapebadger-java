@@ -61,22 +61,22 @@ public class AllegroRatings {
   public static final String SERIALIZED_NAME_TOTAL_RESULTS = "total_results";
   @SerializedName(SERIALIZED_NAME_TOTAL_RESULTS)
   @javax.annotation.Nonnull
-  private Integer totalResults;
+  private Long totalResults;
 
   public static final String SERIALIZED_NAME_TOTAL_PAGES = "total_pages";
   @SerializedName(SERIALIZED_NAME_TOTAL_PAGES)
   @javax.annotation.Nonnull
-  private Integer totalPages;
+  private Long totalPages;
 
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nonnull
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_NEXT_PAGE = "next_page";
   @SerializedName(SERIALIZED_NAME_NEXT_PAGE)
   @javax.annotation.Nullable
-  private Integer nextPage;
+  private Long nextPage;
 
   public static final String SERIALIZED_NAME_SELLER_ID = "seller_id";
   @SerializedName(SERIALIZED_NAME_SELLER_ID)
@@ -110,7 +110,7 @@ public class AllegroRatings {
   }
 
 
-  public AllegroRatings totalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public AllegroRatings totalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
     return this;
   }
@@ -120,16 +120,16 @@ public class AllegroRatings {
    * @return totalResults
    */
   @javax.annotation.Nonnull
-  public Integer getTotalResults() {
+  public Long getTotalResults() {
     return totalResults;
   }
 
-  public void setTotalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public void setTotalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
   }
 
 
-  public AllegroRatings totalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public AllegroRatings totalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
     return this;
   }
@@ -139,16 +139,16 @@ public class AllegroRatings {
    * @return totalPages
    */
   @javax.annotation.Nonnull
-  public Integer getTotalPages() {
+  public Long getTotalPages() {
     return totalPages;
   }
 
-  public void setTotalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public void setTotalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
   }
 
 
-  public AllegroRatings page(@javax.annotation.Nonnull Integer page) {
+  public AllegroRatings page(@javax.annotation.Nonnull Long page) {
     this.page = page;
     return this;
   }
@@ -158,16 +158,16 @@ public class AllegroRatings {
    * @return page
    */
   @javax.annotation.Nonnull
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nonnull Integer page) {
+  public void setPage(@javax.annotation.Nonnull Long page) {
     this.page = page;
   }
 
 
-  public AllegroRatings nextPage(@javax.annotation.Nullable Integer nextPage) {
+  public AllegroRatings nextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
     return this;
   }
@@ -177,11 +177,11 @@ public class AllegroRatings {
    * @return nextPage
    */
   @javax.annotation.Nullable
-  public Integer getNextPage() {
+  public Long getNextPage() {
     return nextPage;
   }
 
-  public void setNextPage(@javax.annotation.Nullable Integer nextPage) {
+  public void setNextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
   }
 

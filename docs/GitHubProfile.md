@@ -10,7 +10,7 @@
 |**login** | **String** |  |  |
 |**link** | **String** |  |  |
 |**isOrganization** | **Boolean** |  |  |
-|**id** | **Integer** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**nodeId** | **String** |  |  [optional] |
 |**type** | **String** |  |  [optional] |
 |**userViewType** | **String** |  |  [optional] |
@@ -21,7 +21,7 @@
 |**description** | **String** |  |  [optional] |
 |**pronouns** | **String** |  |  [optional] |
 |**_localTime** | **String** |  |  [optional] |
-|**utcOffset** | **BigDecimal** |  |  [optional] |
+|**utcOffset** | **Double** | Public profile UTC offset in hours. |  [optional] |
 |**company** | **String** |  |  [optional] |
 |**location** | **String** |  |  [optional] |
 |**email** | **String** |  |  [optional] |
@@ -30,36 +30,36 @@
 |**hireable** | **Boolean** |  |  [optional] |
 |**socialAccounts** | **List&lt;GitHubSocialAccount&gt;** |  |  [optional] |
 |**status** | **GitHubStatus** |  |  [optional] |
-|**followers** | **Integer** |  |  [optional] |
-|**following** | **Integer** |  |  [optional] |
-|**repos** | **Integer** |  |  [optional] |
-|**publicRepos** | **Integer** |  |  [optional] |
-|**publicGists** | **Integer** |  |  [optional] |
-|**followersDisplayCount** | **Integer** |  |  [optional] |
-|**followingDisplayCount** | **Integer** |  |  [optional] |
-|**reposDisplayCount** | **Integer** |  |  [optional] |
+|**followers** | **Long** | Exact when public metadata is available. |  [optional] |
+|**following** | **Long** |  |  [optional] |
+|**repos** | **Long** |  |  [optional] |
+|**publicRepos** | **Long** |  |  [optional] |
+|**publicGists** | **Long** |  |  [optional] |
+|**followersDisplayCount** | **Long** |  |  [optional] |
+|**followingDisplayCount** | **Long** |  |  [optional] |
+|**reposDisplayCount** | **Long** |  |  [optional] |
 |**followersApproximate** | **Boolean** |  |  [optional] |
 |**followingApproximate** | **Boolean** |  |  [optional] |
 |**reposApproximate** | **Boolean** |  |  [optional] |
-|**starredCount** | **Integer** |  |  [optional] |
+|**starredCount** | **Long** |  |  [optional] |
 |**starredCountApproximate** | **Boolean** |  |  [optional] |
-|**projectsCount** | **Integer** |  |  [optional] |
+|**projectsCount** | **Long** |  |  [optional] |
 |**projectsCountApproximate** | **Boolean** |  |  [optional] |
-|**packagesCount** | **Integer** |  |  [optional] |
+|**packagesCount** | **Long** |  |  [optional] |
 |**packagesCountApproximate** | **Boolean** |  |  [optional] |
-|**sponsoringCount** | **Integer** |  |  [optional] |
+|**sponsoringCount** | **Long** |  |  [optional] |
 |**sponsoringCountApproximate** | **Boolean** |  |  [optional] |
 |**isSponsorable** | **Boolean** |  |  [optional] |
 |**sponsorsLink** | **String** |  |  [optional] |
 |**isVerified** | **Boolean** |  |  [optional] |
 |**hasOrganizationProjects** | **Boolean** |  |  [optional] |
 |**hasRepositoryProjects** | **Boolean** |  |  [optional] |
-|**createdAt** | **String** |  |  [optional] |
-|**createdUtc** | **BigDecimal** |  |  [optional] |
-|**updatedAt** | **String** |  |  [optional] |
-|**updatedUtc** | **BigDecimal** |  |  [optional] |
-|**archivedAt** | **String** |  |  [optional] |
-|**archivedUtc** | **BigDecimal** |  |  [optional] |
+|**createdAt** | **OffsetDateTime** |  |  [optional] |
+|**createdUtc** | **Double** |  |  [optional] |
+|**updatedAt** | **OffsetDateTime** |  |  [optional] |
+|**updatedUtc** | **Double** |  |  [optional] |
+|**archivedAt** | **OffsetDateTime** |  |  [optional] |
+|**archivedUtc** | **Double** |  |  [optional] |
 
 
 

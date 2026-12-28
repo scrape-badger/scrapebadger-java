@@ -109,7 +109,7 @@ public class WebhookEvent {
 
   public static final String SERIALIZED_NAME_REQUEST_ID = "request_id";
   @SerializedName(SERIALIZED_NAME_REQUEST_ID)
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   private String requestId;
 
   public static final String SERIALIZED_NAME_BATCH_ID = "batch_id";
@@ -120,7 +120,7 @@ public class WebhookEvent {
   public static final String SERIALIZED_NAME_STATUS = "status";
   @SerializedName(SERIALIZED_NAME_STATUS)
   @javax.annotation.Nonnull
-  private Integer status;
+  private Long status;
 
   public static final String SERIALIZED_NAME_HEADERS = "headers";
   @SerializedName(SERIALIZED_NAME_HEADERS)
@@ -129,18 +129,18 @@ public class WebhookEvent {
 
   public static final String SERIALIZED_NAME_RESULT_URL = "result_url";
   @SerializedName(SERIALIZED_NAME_RESULT_URL)
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   private String resultUrl;
 
   public static final String SERIALIZED_NAME_RESULT_EXPIRES_AT = "result_expires_at";
   @SerializedName(SERIALIZED_NAME_RESULT_EXPIRES_AT)
   @javax.annotation.Nonnull
-  private Integer resultExpiresAt;
+  private Long resultExpiresAt;
 
   public static final String SERIALIZED_NAME_BODY_SIZE = "body_size";
   @SerializedName(SERIALIZED_NAME_BODY_SIZE)
-  @javax.annotation.Nullable
-  private Integer bodySize;
+  @javax.annotation.Nonnull
+  private Long bodySize;
 
   public static final String SERIALIZED_NAME_BODY = "body";
   @SerializedName(SERIALIZED_NAME_BODY)
@@ -154,13 +154,13 @@ public class WebhookEvent {
 
   public static final String SERIALIZED_NAME_ATTEMPT = "attempt";
   @SerializedName(SERIALIZED_NAME_ATTEMPT)
-  @javax.annotation.Nullable
-  private Integer attempt;
+  @javax.annotation.Nonnull
+  private Long attempt;
 
   public static final String SERIALIZED_NAME_SENT_AT = "sent_at";
   @SerializedName(SERIALIZED_NAME_SENT_AT)
   @javax.annotation.Nonnull
-  private Integer sentAt;
+  private Long sentAt;
 
   public WebhookEvent() {
   }
@@ -184,7 +184,7 @@ public class WebhookEvent {
   }
 
 
-  public WebhookEvent requestId(@javax.annotation.Nullable String requestId) {
+  public WebhookEvent requestId(@javax.annotation.Nonnull String requestId) {
     this.requestId = requestId;
     return this;
   }
@@ -193,12 +193,12 @@ public class WebhookEvent {
    * Get requestId
    * @return requestId
    */
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   public String getRequestId() {
     return requestId;
   }
 
-  public void setRequestId(@javax.annotation.Nullable String requestId) {
+  public void setRequestId(@javax.annotation.Nonnull String requestId) {
     this.requestId = requestId;
   }
 
@@ -209,7 +209,7 @@ public class WebhookEvent {
   }
 
   /**
-   * Get batchId
+   * Set for an item of &#x60;POST /v1/batch&#x60;.
    * @return batchId
    */
   @javax.annotation.Nullable
@@ -222,7 +222,7 @@ public class WebhookEvent {
   }
 
 
-  public WebhookEvent status(@javax.annotation.Nonnull Integer status) {
+  public WebhookEvent status(@javax.annotation.Nonnull Long status) {
     this.status = status;
     return this;
   }
@@ -232,11 +232,11 @@ public class WebhookEvent {
    * @return status
    */
   @javax.annotation.Nonnull
-  public Integer getStatus() {
+  public Long getStatus() {
     return status;
   }
 
-  public void setStatus(@javax.annotation.Nonnull Integer status) {
+  public void setStatus(@javax.annotation.Nonnull Long status) {
     this.status = status;
   }
 
@@ -268,7 +268,7 @@ public class WebhookEvent {
   }
 
 
-  public WebhookEvent resultUrl(@javax.annotation.Nullable String resultUrl) {
+  public WebhookEvent resultUrl(@javax.annotation.Nonnull String resultUrl) {
     this.resultUrl = resultUrl;
     return this;
   }
@@ -277,17 +277,17 @@ public class WebhookEvent {
    * Get resultUrl
    * @return resultUrl
    */
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   public String getResultUrl() {
     return resultUrl;
   }
 
-  public void setResultUrl(@javax.annotation.Nullable String resultUrl) {
+  public void setResultUrl(@javax.annotation.Nonnull String resultUrl) {
     this.resultUrl = resultUrl;
   }
 
 
-  public WebhookEvent resultExpiresAt(@javax.annotation.Nonnull Integer resultExpiresAt) {
+  public WebhookEvent resultExpiresAt(@javax.annotation.Nonnull Long resultExpiresAt) {
     this.resultExpiresAt = resultExpiresAt;
     return this;
   }
@@ -297,16 +297,16 @@ public class WebhookEvent {
    * @return resultExpiresAt
    */
   @javax.annotation.Nonnull
-  public Integer getResultExpiresAt() {
+  public Long getResultExpiresAt() {
     return resultExpiresAt;
   }
 
-  public void setResultExpiresAt(@javax.annotation.Nonnull Integer resultExpiresAt) {
+  public void setResultExpiresAt(@javax.annotation.Nonnull Long resultExpiresAt) {
     this.resultExpiresAt = resultExpiresAt;
   }
 
 
-  public WebhookEvent bodySize(@javax.annotation.Nullable Integer bodySize) {
+  public WebhookEvent bodySize(@javax.annotation.Nonnull Long bodySize) {
     this.bodySize = bodySize;
     return this;
   }
@@ -315,12 +315,12 @@ public class WebhookEvent {
    * Get bodySize
    * @return bodySize
    */
-  @javax.annotation.Nullable
-  public Integer getBodySize() {
+  @javax.annotation.Nonnull
+  public Long getBodySize() {
     return bodySize;
   }
 
-  public void setBodySize(@javax.annotation.Nullable Integer bodySize) {
+  public void setBodySize(@javax.annotation.Nonnull Long bodySize) {
     this.bodySize = bodySize;
   }
 
@@ -331,7 +331,7 @@ public class WebhookEvent {
   }
 
   /**
-   * Get body
+   * The call&#39;s body: parsed JSON for a JSON response, else text; null when omitted.
    * @return body
    */
   @javax.annotation.Nullable
@@ -363,7 +363,7 @@ public class WebhookEvent {
   }
 
 
-  public WebhookEvent attempt(@javax.annotation.Nullable Integer attempt) {
+  public WebhookEvent attempt(@javax.annotation.Nonnull Long attempt) {
     this.attempt = attempt;
     return this;
   }
@@ -372,17 +372,17 @@ public class WebhookEvent {
    * Get attempt
    * @return attempt
    */
-  @javax.annotation.Nullable
-  public Integer getAttempt() {
+  @javax.annotation.Nonnull
+  public Long getAttempt() {
     return attempt;
   }
 
-  public void setAttempt(@javax.annotation.Nullable Integer attempt) {
+  public void setAttempt(@javax.annotation.Nonnull Long attempt) {
     this.attempt = attempt;
   }
 
 
-  public WebhookEvent sentAt(@javax.annotation.Nonnull Integer sentAt) {
+  public WebhookEvent sentAt(@javax.annotation.Nonnull Long sentAt) {
     this.sentAt = sentAt;
     return this;
   }
@@ -392,11 +392,11 @@ public class WebhookEvent {
    * @return sentAt
    */
   @javax.annotation.Nonnull
-  public Integer getSentAt() {
+  public Long getSentAt() {
     return sentAt;
   }
 
-  public void setSentAt(@javax.annotation.Nonnull Integer sentAt) {
+  public void setSentAt(@javax.annotation.Nonnull Long sentAt) {
     this.sentAt = sentAt;
   }
 
@@ -529,13 +529,13 @@ public class WebhookEvent {
       }
       // validate the required field `event`
       EventEnum.validateJsonElement(jsonObj.get("event"));
-      if ((jsonObj.get("request_id") != null && !jsonObj.get("request_id").isJsonNull()) && !jsonObj.get("request_id").isJsonPrimitive()) {
+      if (!jsonObj.get("request_id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `request_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("request_id").toString()));
       }
       if ((jsonObj.get("batch_id") != null && !jsonObj.get("batch_id").isJsonNull()) && !jsonObj.get("batch_id").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `batch_id` to be a primitive type in the JSON string but got `%s`", jsonObj.get("batch_id").toString()));
       }
-      if ((jsonObj.get("result_url") != null && !jsonObj.get("result_url").isJsonNull()) && !jsonObj.get("result_url").isJsonPrimitive()) {
+      if (!jsonObj.get("result_url").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `result_url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("result_url").toString()));
       }
   }

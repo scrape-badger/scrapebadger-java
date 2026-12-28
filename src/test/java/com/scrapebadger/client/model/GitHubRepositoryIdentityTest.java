@@ -23,7 +23,7 @@ import com.scrapebadger.client.model.GitHubRepositoryAccount;
 import com.scrapebadger.client.model.GitHubRepositoryLicense;
 import com.scrapebadger.client.model.GitHubRepositoryReference;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

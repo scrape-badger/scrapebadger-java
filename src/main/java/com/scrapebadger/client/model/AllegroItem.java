@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -104,12 +103,12 @@ public class AllegroItem {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nullable
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_RATING_COUNT = "rating_count";
   @SerializedName(SERIALIZED_NAME_RATING_COUNT)
   @javax.annotation.Nullable
-  private Integer ratingCount;
+  private Long ratingCount;
 
   public static final String SERIALIZED_NAME_PARAMETERS = "parameters";
   @SerializedName(SERIALIZED_NAME_PARAMETERS)
@@ -209,7 +208,7 @@ public class AllegroItem {
   public static final String SERIALIZED_NAME_POSITION = "position";
   @SerializedName(SERIALIZED_NAME_POSITION)
   @javax.annotation.Nonnull
-  private Integer position;
+  private Long position;
 
   public static final String SERIALIZED_NAME_IMAGES = "images";
   @SerializedName(SERIALIZED_NAME_IMAGES)
@@ -229,7 +228,7 @@ public class AllegroItem {
   public static final String SERIALIZED_NAME_POSITIVE_FEEDBACK_PERCENT = "positive_feedback_percent";
   @SerializedName(SERIALIZED_NAME_POSITIVE_FEEDBACK_PERCENT)
   @javax.annotation.Nullable
-  private BigDecimal positiveFeedbackPercent;
+  private Double positiveFeedbackPercent;
 
   public static final String SERIALIZED_NAME_CATEGORY_ID = "category_id";
   @SerializedName(SERIALIZED_NAME_CATEGORY_ID)
@@ -294,7 +293,7 @@ public class AllegroItem {
   public static final String SERIALIZED_NAME_OFFER_COUNT = "offer_count";
   @SerializedName(SERIALIZED_NAME_OFFER_COUNT)
   @javax.annotation.Nullable
-  private Integer offerCount;
+  private Long offerCount;
 
   public static final String SERIALIZED_NAME_SPONSORED = "sponsored";
   @SerializedName(SERIALIZED_NAME_SPONSORED)
@@ -480,7 +479,7 @@ public class AllegroItem {
   }
 
 
-  public AllegroItem rating(@javax.annotation.Nullable BigDecimal rating) {
+  public AllegroItem rating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
     return this;
   }
@@ -490,16 +489,16 @@ public class AllegroItem {
    * @return rating
    */
   @javax.annotation.Nullable
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nullable BigDecimal rating) {
+  public void setRating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
   }
 
 
-  public AllegroItem ratingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public AllegroItem ratingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
     return this;
   }
@@ -509,11 +508,11 @@ public class AllegroItem {
    * @return ratingCount
    */
   @javax.annotation.Nullable
-  public Integer getRatingCount() {
+  public Long getRatingCount() {
     return ratingCount;
   }
 
-  public void setRatingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public void setRatingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
   }
 
@@ -919,7 +918,7 @@ public class AllegroItem {
   }
 
 
-  public AllegroItem position(@javax.annotation.Nonnull Integer position) {
+  public AllegroItem position(@javax.annotation.Nonnull Long position) {
     this.position = position;
     return this;
   }
@@ -929,11 +928,11 @@ public class AllegroItem {
    * @return position
    */
   @javax.annotation.Nonnull
-  public Integer getPosition() {
+  public Long getPosition() {
     return position;
   }
 
-  public void setPosition(@javax.annotation.Nonnull Integer position) {
+  public void setPosition(@javax.annotation.Nonnull Long position) {
     this.position = position;
   }
 
@@ -1003,7 +1002,7 @@ public class AllegroItem {
   }
 
 
-  public AllegroItem positiveFeedbackPercent(@javax.annotation.Nullable BigDecimal positiveFeedbackPercent) {
+  public AllegroItem positiveFeedbackPercent(@javax.annotation.Nullable Double positiveFeedbackPercent) {
     this.positiveFeedbackPercent = positiveFeedbackPercent;
     return this;
   }
@@ -1013,11 +1012,11 @@ public class AllegroItem {
    * @return positiveFeedbackPercent
    */
   @javax.annotation.Nullable
-  public BigDecimal getPositiveFeedbackPercent() {
+  public Double getPositiveFeedbackPercent() {
     return positiveFeedbackPercent;
   }
 
-  public void setPositiveFeedbackPercent(@javax.annotation.Nullable BigDecimal positiveFeedbackPercent) {
+  public void setPositiveFeedbackPercent(@javax.annotation.Nullable Double positiveFeedbackPercent) {
     this.positiveFeedbackPercent = positiveFeedbackPercent;
   }
 
@@ -1258,7 +1257,7 @@ public class AllegroItem {
   }
 
 
-  public AllegroItem offerCount(@javax.annotation.Nullable Integer offerCount) {
+  public AllegroItem offerCount(@javax.annotation.Nullable Long offerCount) {
     this.offerCount = offerCount;
     return this;
   }
@@ -1268,11 +1267,11 @@ public class AllegroItem {
    * @return offerCount
    */
   @javax.annotation.Nullable
-  public Integer getOfferCount() {
+  public Long getOfferCount() {
     return offerCount;
   }
 
-  public void setOfferCount(@javax.annotation.Nullable Integer offerCount) {
+  public void setOfferCount(@javax.annotation.Nullable Long offerCount) {
     this.offerCount = offerCount;
   }
 

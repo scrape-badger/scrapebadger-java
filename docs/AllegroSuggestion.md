@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**completionText** | **String** |  |  [optional] |
 |**imageSize** | **String** |  |  [optional] |
-|**imageAspect** | **BigDecimal** |  |  [optional] |
+|**imageAspect** | **Double** |  |  [optional] |
 |**groupType** | **String** |  |  |
 |**displayType** | **String** |  |  |
 |**query** | **String** |  |  |

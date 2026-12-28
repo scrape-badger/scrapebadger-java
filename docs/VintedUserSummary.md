@@ -8,7 +8,7 @@ Seller as nested in an item response.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **Integer** |  |  |
+|**id** | **Long** |  |  |
 |**login** | **String** |  |  |
 |**photoUrl** | **String** |  |  [optional] |
 |**business** | **Boolean** |  |  [optional] |

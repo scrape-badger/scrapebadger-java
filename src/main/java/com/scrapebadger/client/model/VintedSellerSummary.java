@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -57,7 +56,7 @@ public class VintedSellerSummary {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_LOGIN = "login";
   @SerializedName(SERIALIZED_NAME_LOGIN)
@@ -77,17 +76,17 @@ public class VintedSellerSummary {
   public static final String SERIALIZED_NAME_FEEDBACK_COUNT = "feedback_count";
   @SerializedName(SERIALIZED_NAME_FEEDBACK_COUNT)
   @javax.annotation.Nullable
-  private Integer feedbackCount = 0;
+  private Long feedbackCount = 0l;
 
   public static final String SERIALIZED_NAME_FEEDBACK_REPUTATION = "feedback_reputation";
   @SerializedName(SERIALIZED_NAME_FEEDBACK_REPUTATION)
   @javax.annotation.Nullable
-  private BigDecimal feedbackReputation = new BigDecimal("0.0");
+  private Double feedbackReputation = 0.0d;
 
   public static final String SERIALIZED_NAME_ITEM_COUNT = "item_count";
   @SerializedName(SERIALIZED_NAME_ITEM_COUNT)
   @javax.annotation.Nullable
-  private Integer itemCount = 0;
+  private Long itemCount = 0l;
 
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
@@ -107,7 +106,7 @@ public class VintedSellerSummary {
   public VintedSellerSummary() {
   }
 
-  public VintedSellerSummary id(@javax.annotation.Nonnull Integer id) {
+  public VintedSellerSummary id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -117,11 +116,11 @@ public class VintedSellerSummary {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -183,7 +182,7 @@ public class VintedSellerSummary {
   }
 
 
-  public VintedSellerSummary feedbackCount(@javax.annotation.Nullable Integer feedbackCount) {
+  public VintedSellerSummary feedbackCount(@javax.annotation.Nullable Long feedbackCount) {
     this.feedbackCount = feedbackCount;
     return this;
   }
@@ -193,16 +192,16 @@ public class VintedSellerSummary {
    * @return feedbackCount
    */
   @javax.annotation.Nullable
-  public Integer getFeedbackCount() {
+  public Long getFeedbackCount() {
     return feedbackCount;
   }
 
-  public void setFeedbackCount(@javax.annotation.Nullable Integer feedbackCount) {
+  public void setFeedbackCount(@javax.annotation.Nullable Long feedbackCount) {
     this.feedbackCount = feedbackCount;
   }
 
 
-  public VintedSellerSummary feedbackReputation(@javax.annotation.Nullable BigDecimal feedbackReputation) {
+  public VintedSellerSummary feedbackReputation(@javax.annotation.Nullable Double feedbackReputation) {
     this.feedbackReputation = feedbackReputation;
     return this;
   }
@@ -212,16 +211,16 @@ public class VintedSellerSummary {
    * @return feedbackReputation
    */
   @javax.annotation.Nullable
-  public BigDecimal getFeedbackReputation() {
+  public Double getFeedbackReputation() {
     return feedbackReputation;
   }
 
-  public void setFeedbackReputation(@javax.annotation.Nullable BigDecimal feedbackReputation) {
+  public void setFeedbackReputation(@javax.annotation.Nullable Double feedbackReputation) {
     this.feedbackReputation = feedbackReputation;
   }
 
 
-  public VintedSellerSummary itemCount(@javax.annotation.Nullable Integer itemCount) {
+  public VintedSellerSummary itemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
     return this;
   }
@@ -231,11 +230,11 @@ public class VintedSellerSummary {
    * @return itemCount
    */
   @javax.annotation.Nullable
-  public Integer getItemCount() {
+  public Long getItemCount() {
     return itemCount;
   }
 
-  public void setItemCount(@javax.annotation.Nullable Integer itemCount) {
+  public void setItemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
   }
 

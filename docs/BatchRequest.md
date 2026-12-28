@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**requests** | [**List&lt;BatchItem&gt;**](BatchItem.md) |  |  |
-|**callbackUrl** | **String** |  |  [optional] |
+|**callbackUrl** | **String** | Webhook for every item. |  [optional] |
 
 
 

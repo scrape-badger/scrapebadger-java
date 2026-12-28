@@ -12,10 +12,10 @@ Billing activity log entry.
 |**monitorId** | **String** |  |  |
 |**monitorName** | **String** |  |  |
 |**billedAt** | **OffsetDateTime** |  |  |
-|**numAccounts** | **Integer** |  |  |
-|**creditsDeducted** | **BigDecimal** |  |  |
+|**numAccounts** | **Long** |  |  |
+|**creditsDeducted** | **Double** |  |  |
 |**tierLabel** | **String** |  |  |
-|**rateApplied** | **BigDecimal** |  |  |
+|**rateApplied** | **Double** |  |  |
 
 
 

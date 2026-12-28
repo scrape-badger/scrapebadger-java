@@ -10,8 +10,8 @@ Create filter rule request.
 |------------ | ------------- | ------------- | -------------|
 |**tag** | **String** |  |  |
 |**query** | **String** |  |  |
-|**intervalSeconds** | **BigDecimal** |  |  |
-|**maxResultsPerPoll** | **Integer** |  |  [optional] |
+|**intervalSeconds** | **Double** |  |  |
+|**maxResultsPerPoll** | **Long** |  |  [optional] |
 |**webhookUrl** | **String** |  |  [optional] |
 |**webhookSecret** | **String** |  |  [optional] |
 

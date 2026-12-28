@@ -19,47 +19,10 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
-import com.scrapebadger.client.model.Age;
-import com.scrapebadger.client.model.Article;
-import com.scrapebadger.client.model.Book;
-import com.scrapebadger.client.model.Cluster;
-import com.scrapebadger.client.model.Confidence;
-import com.scrapebadger.client.model.Data;
-import com.scrapebadger.client.model.DeepResults;
-import com.scrapebadger.client.model.Description;
-import com.scrapebadger.client.model.DisplayUrl;
-import com.scrapebadger.client.model.FamilyFriendly;
-import com.scrapebadger.client.model.Faq;
-import com.scrapebadger.client.model.IsLive;
-import com.scrapebadger.client.model.Language1;
-import com.scrapebadger.client.model.Location1;
-import com.scrapebadger.client.model.MetaUrl;
-import com.scrapebadger.client.model.Organization;
-import com.scrapebadger.client.model.PageAge;
-import com.scrapebadger.client.model.PageFetched;
-import com.scrapebadger.client.model.PageFetchedAt;
-import com.scrapebadger.client.model.PageFetchedUtc;
-import com.scrapebadger.client.model.Product1;
-import com.scrapebadger.client.model.ProductCluster;
-import com.scrapebadger.client.model.Profile;
-import com.scrapebadger.client.model.Properties;
-import com.scrapebadger.client.model.PublishedAt;
-import com.scrapebadger.client.model.PublishedUtc;
-import com.scrapebadger.client.model.Qa;
-import com.scrapebadger.client.model.Rating;
-import com.scrapebadger.client.model.Recipe;
-import com.scrapebadger.client.model.Review1;
-import com.scrapebadger.client.model.SiteName;
-import com.scrapebadger.client.model.Snippet;
-import com.scrapebadger.client.model.Software;
-import com.scrapebadger.client.model.Source;
-import com.scrapebadger.client.model.Subtype;
-import com.scrapebadger.client.model.Thumbnail;
-import com.scrapebadger.client.model.Type;
-import com.scrapebadger.client.model.Video;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import org.openapitools.jackson.nullable.JsonNullable;
@@ -95,7 +58,7 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_POSITION = "position";
   @SerializedName(SERIALIZED_NAME_POSITION)
   @javax.annotation.Nonnull
-  private Integer position;
+  private Long position;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -110,92 +73,92 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_SNIPPET = "snippet";
   @SerializedName(SERIALIZED_NAME_SNIPPET)
   @javax.annotation.Nullable
-  private Snippet snippet;
+  private String snippet;
 
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)
   @javax.annotation.Nullable
-  private Description description;
+  private String description;
 
   public static final String SERIALIZED_NAME_DISPLAY_URL = "display_url";
   @SerializedName(SERIALIZED_NAME_DISPLAY_URL)
   @javax.annotation.Nullable
-  private DisplayUrl displayUrl;
+  private String displayUrl;
 
   public static final String SERIALIZED_NAME_SITE_NAME = "site_name";
   @SerializedName(SERIALIZED_NAME_SITE_NAME)
   @javax.annotation.Nullable
-  private SiteName siteName;
+  private String siteName;
 
   public static final String SERIALIZED_NAME_LANGUAGE = "language";
   @SerializedName(SERIALIZED_NAME_LANGUAGE)
   @javax.annotation.Nullable
-  private Language1 language;
+  private String language;
 
   public static final String SERIALIZED_NAME_TYPE = "type";
   @SerializedName(SERIALIZED_NAME_TYPE)
   @javax.annotation.Nullable
-  private Type type;
+  private String type;
 
   public static final String SERIALIZED_NAME_SUBTYPE = "subtype";
   @SerializedName(SERIALIZED_NAME_SUBTYPE)
   @javax.annotation.Nullable
-  private Subtype subtype;
+  private String subtype;
 
   public static final String SERIALIZED_NAME_IS_LIVE = "is_live";
   @SerializedName(SERIALIZED_NAME_IS_LIVE)
   @javax.annotation.Nullable
-  private IsLive isLive;
+  private Boolean isLive;
 
   public static final String SERIALIZED_NAME_PROFILE = "profile";
   @SerializedName(SERIALIZED_NAME_PROFILE)
   @javax.annotation.Nullable
-  private Profile profile;
+  private Map<String, Object> profile;
 
   public static final String SERIALIZED_NAME_META_URL = "meta_url";
   @SerializedName(SERIALIZED_NAME_META_URL)
   @javax.annotation.Nullable
-  private MetaUrl metaUrl;
+  private Map<String, Object> metaUrl;
 
   public static final String SERIALIZED_NAME_THUMBNAIL = "thumbnail";
   @SerializedName(SERIALIZED_NAME_THUMBNAIL)
   @javax.annotation.Nullable
-  private Thumbnail thumbnail;
+  private Map<String, Object> thumbnail;
 
   public static final String SERIALIZED_NAME_AGE = "age";
   @SerializedName(SERIALIZED_NAME_AGE)
   @javax.annotation.Nullable
-  private Age age;
+  private String age;
 
   public static final String SERIALIZED_NAME_PAGE_AGE = "page_age";
   @SerializedName(SERIALIZED_NAME_PAGE_AGE)
   @javax.annotation.Nullable
-  private PageAge pageAge;
+  private String pageAge;
 
   public static final String SERIALIZED_NAME_PUBLISHED_AT = "published_at";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_AT)
   @javax.annotation.Nullable
-  private PublishedAt publishedAt;
+  private String publishedAt;
 
   public static final String SERIALIZED_NAME_PUBLISHED_UTC = "published_utc";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nullable
-  private PublishedUtc publishedUtc;
+  private Double publishedUtc;
 
   public static final String SERIALIZED_NAME_PAGE_FETCHED = "page_fetched";
   @SerializedName(SERIALIZED_NAME_PAGE_FETCHED)
   @javax.annotation.Nullable
-  private PageFetched pageFetched;
+  private String pageFetched;
 
   public static final String SERIALIZED_NAME_PAGE_FETCHED_AT = "page_fetched_at";
   @SerializedName(SERIALIZED_NAME_PAGE_FETCHED_AT)
   @javax.annotation.Nullable
-  private PageFetchedAt pageFetchedAt;
+  private String pageFetchedAt;
 
   public static final String SERIALIZED_NAME_PAGE_FETCHED_UTC = "page_fetched_utc";
   @SerializedName(SERIALIZED_NAME_PAGE_FETCHED_UTC)
   @javax.annotation.Nullable
-  private PageFetchedUtc pageFetchedUtc;
+  private Double pageFetchedUtc;
 
   public static final String SERIALIZED_NAME_SITELINKS = "sitelinks";
   @SerializedName(SERIALIZED_NAME_SITELINKS)
@@ -205,107 +168,107 @@ public class BraveResult {
   public static final String SERIALIZED_NAME_ARTICLE = "article";
   @SerializedName(SERIALIZED_NAME_ARTICLE)
   @javax.annotation.Nullable
-  private Article article;
+  private Map<String, Object> article;
 
   public static final String SERIALIZED_NAME_BOOK = "book";
   @SerializedName(SERIALIZED_NAME_BOOK)
   @javax.annotation.Nullable
-  private Book book;
+  private Map<String, Object> book;
 
   public static final String SERIALIZED_NAME_ORGANIZATION = "organization";
   @SerializedName(SERIALIZED_NAME_ORGANIZATION)
   @javax.annotation.Nullable
-  private Organization organization;
+  private Map<String, Object> organization;
 
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
   @javax.annotation.Nullable
-  private Location1 location;
+  private Map<String, Object> location;
 
   public static final String SERIALIZED_NAME_PRODUCT = "product";
   @SerializedName(SERIALIZED_NAME_PRODUCT)
   @javax.annotation.Nullable
-  private Product1 product;
+  private Map<String, Object> product;
 
   public static final String SERIALIZED_NAME_PRODUCT_CLUSTER = "product_cluster";
   @SerializedName(SERIALIZED_NAME_PRODUCT_CLUSTER)
   @javax.annotation.Nullable
-  private ProductCluster productCluster;
+  private List<Map<String, Object>> productCluster;
 
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nullable
-  private Rating rating;
+  private Map<String, Object> rating;
 
   public static final String SERIALIZED_NAME_RECIPE = "recipe";
   @SerializedName(SERIALIZED_NAME_RECIPE)
   @javax.annotation.Nullable
-  private Recipe recipe;
+  private Map<String, Object> recipe;
 
   public static final String SERIALIZED_NAME_REVIEW = "review";
   @SerializedName(SERIALIZED_NAME_REVIEW)
   @javax.annotation.Nullable
-  private Review1 review;
+  private Map<String, Object> review;
 
   public static final String SERIALIZED_NAME_SOFTWARE = "software";
   @SerializedName(SERIALIZED_NAME_SOFTWARE)
   @javax.annotation.Nullable
-  private Software software;
+  private Map<String, Object> software;
 
   public static final String SERIALIZED_NAME_FAQ = "faq";
   @SerializedName(SERIALIZED_NAME_FAQ)
   @javax.annotation.Nullable
-  private Faq faq;
+  private Object faq = null;
 
   public static final String SERIALIZED_NAME_QA = "qa";
   @SerializedName(SERIALIZED_NAME_QA)
   @javax.annotation.Nullable
-  private Qa qa;
+  private Map<String, Object> qa;
 
   public static final String SERIALIZED_NAME_DEEP_RESULTS = "deep_results";
   @SerializedName(SERIALIZED_NAME_DEEP_RESULTS)
   @javax.annotation.Nullable
-  private DeepResults deepResults;
+  private Map<String, Object> deepResults;
 
   public static final String SERIALIZED_NAME_CLUSTER = "cluster";
   @SerializedName(SERIALIZED_NAME_CLUSTER)
   @javax.annotation.Nullable
-  private Cluster cluster;
+  private List<Map<String, Object>> cluster;
 
   public static final String SERIALIZED_NAME_VIDEO = "video";
   @SerializedName(SERIALIZED_NAME_VIDEO)
   @javax.annotation.Nullable
-  private Video video;
+  private Map<String, Object> video;
 
   public static final String SERIALIZED_NAME_PROPERTIES = "properties";
   @SerializedName(SERIALIZED_NAME_PROPERTIES)
   @javax.annotation.Nullable
-  private Properties properties;
+  private Map<String, Object> properties;
 
   public static final String SERIALIZED_NAME_DATA = "data";
   @SerializedName(SERIALIZED_NAME_DATA)
   @javax.annotation.Nullable
-  private Data data;
+  private Map<String, Object> data;
 
   public static final String SERIALIZED_NAME_FAMILY_FRIENDLY = "family_friendly";
   @SerializedName(SERIALIZED_NAME_FAMILY_FRIENDLY)
   @javax.annotation.Nullable
-  private FamilyFriendly familyFriendly;
+  private Boolean familyFriendly;
 
   public static final String SERIALIZED_NAME_CONFIDENCE = "confidence";
   @SerializedName(SERIALIZED_NAME_CONFIDENCE)
   @javax.annotation.Nullable
-  private Confidence confidence;
+  private String confidence;
 
   public static final String SERIALIZED_NAME_SOURCE = "source";
   @SerializedName(SERIALIZED_NAME_SOURCE)
   @javax.annotation.Nullable
-  private Source source;
+  private String source;
 
   public BraveResult() {
   }
 
-  public BraveResult position(@javax.annotation.Nonnull Integer position) {
+  public BraveResult position(@javax.annotation.Nonnull Long position) {
     this.position = position;
     return this;
   }
@@ -315,11 +278,11 @@ public class BraveResult {
    * @return position
    */
   @javax.annotation.Nonnull
-  public Integer getPosition() {
+  public Long getPosition() {
     return position;
   }
 
-  public void setPosition(@javax.annotation.Nonnull Integer position) {
+  public void setPosition(@javax.annotation.Nonnull Long position) {
     this.position = position;
   }
 
@@ -362,7 +325,7 @@ public class BraveResult {
   }
 
 
-  public BraveResult snippet(@javax.annotation.Nullable Snippet snippet) {
+  public BraveResult snippet(@javax.annotation.Nullable String snippet) {
     this.snippet = snippet;
     return this;
   }
@@ -372,16 +335,16 @@ public class BraveResult {
    * @return snippet
    */
   @javax.annotation.Nullable
-  public Snippet getSnippet() {
+  public String getSnippet() {
     return snippet;
   }
 
-  public void setSnippet(@javax.annotation.Nullable Snippet snippet) {
+  public void setSnippet(@javax.annotation.Nullable String snippet) {
     this.snippet = snippet;
   }
 
 
-  public BraveResult description(@javax.annotation.Nullable Description description) {
+  public BraveResult description(@javax.annotation.Nullable String description) {
     this.description = description;
     return this;
   }
@@ -391,16 +354,16 @@ public class BraveResult {
    * @return description
    */
   @javax.annotation.Nullable
-  public Description getDescription() {
+  public String getDescription() {
     return description;
   }
 
-  public void setDescription(@javax.annotation.Nullable Description description) {
+  public void setDescription(@javax.annotation.Nullable String description) {
     this.description = description;
   }
 
 
-  public BraveResult displayUrl(@javax.annotation.Nullable DisplayUrl displayUrl) {
+  public BraveResult displayUrl(@javax.annotation.Nullable String displayUrl) {
     this.displayUrl = displayUrl;
     return this;
   }
@@ -410,16 +373,16 @@ public class BraveResult {
    * @return displayUrl
    */
   @javax.annotation.Nullable
-  public DisplayUrl getDisplayUrl() {
+  public String getDisplayUrl() {
     return displayUrl;
   }
 
-  public void setDisplayUrl(@javax.annotation.Nullable DisplayUrl displayUrl) {
+  public void setDisplayUrl(@javax.annotation.Nullable String displayUrl) {
     this.displayUrl = displayUrl;
   }
 
 
-  public BraveResult siteName(@javax.annotation.Nullable SiteName siteName) {
+  public BraveResult siteName(@javax.annotation.Nullable String siteName) {
     this.siteName = siteName;
     return this;
   }
@@ -429,16 +392,16 @@ public class BraveResult {
    * @return siteName
    */
   @javax.annotation.Nullable
-  public SiteName getSiteName() {
+  public String getSiteName() {
     return siteName;
   }
 
-  public void setSiteName(@javax.annotation.Nullable SiteName siteName) {
+  public void setSiteName(@javax.annotation.Nullable String siteName) {
     this.siteName = siteName;
   }
 
 
-  public BraveResult language(@javax.annotation.Nullable Language1 language) {
+  public BraveResult language(@javax.annotation.Nullable String language) {
     this.language = language;
     return this;
   }
@@ -448,16 +411,16 @@ public class BraveResult {
    * @return language
    */
   @javax.annotation.Nullable
-  public Language1 getLanguage() {
+  public String getLanguage() {
     return language;
   }
 
-  public void setLanguage(@javax.annotation.Nullable Language1 language) {
+  public void setLanguage(@javax.annotation.Nullable String language) {
     this.language = language;
   }
 
 
-  public BraveResult type(@javax.annotation.Nullable Type type) {
+  public BraveResult type(@javax.annotation.Nullable String type) {
     this.type = type;
     return this;
   }
@@ -467,16 +430,16 @@ public class BraveResult {
    * @return type
    */
   @javax.annotation.Nullable
-  public Type getType() {
+  public String getType() {
     return type;
   }
 
-  public void setType(@javax.annotation.Nullable Type type) {
+  public void setType(@javax.annotation.Nullable String type) {
     this.type = type;
   }
 
 
-  public BraveResult subtype(@javax.annotation.Nullable Subtype subtype) {
+  public BraveResult subtype(@javax.annotation.Nullable String subtype) {
     this.subtype = subtype;
     return this;
   }
@@ -486,16 +449,16 @@ public class BraveResult {
    * @return subtype
    */
   @javax.annotation.Nullable
-  public Subtype getSubtype() {
+  public String getSubtype() {
     return subtype;
   }
 
-  public void setSubtype(@javax.annotation.Nullable Subtype subtype) {
+  public void setSubtype(@javax.annotation.Nullable String subtype) {
     this.subtype = subtype;
   }
 
 
-  public BraveResult isLive(@javax.annotation.Nullable IsLive isLive) {
+  public BraveResult isLive(@javax.annotation.Nullable Boolean isLive) {
     this.isLive = isLive;
     return this;
   }
@@ -505,17 +468,25 @@ public class BraveResult {
    * @return isLive
    */
   @javax.annotation.Nullable
-  public IsLive getIsLive() {
+  public Boolean getIsLive() {
     return isLive;
   }
 
-  public void setIsLive(@javax.annotation.Nullable IsLive isLive) {
+  public void setIsLive(@javax.annotation.Nullable Boolean isLive) {
     this.isLive = isLive;
   }
 
 
-  public BraveResult profile(@javax.annotation.Nullable Profile profile) {
+  public BraveResult profile(@javax.annotation.Nullable Map<String, Object> profile) {
     this.profile = profile;
+    return this;
+  }
+
+  public BraveResult putProfileItem(String key, Object profileItem) {
+    if (this.profile == null) {
+      this.profile = new HashMap<>();
+    }
+    this.profile.put(key, profileItem);
     return this;
   }
 
@@ -524,17 +495,25 @@ public class BraveResult {
    * @return profile
    */
   @javax.annotation.Nullable
-  public Profile getProfile() {
+  public Map<String, Object> getProfile() {
     return profile;
   }
 
-  public void setProfile(@javax.annotation.Nullable Profile profile) {
+  public void setProfile(@javax.annotation.Nullable Map<String, Object> profile) {
     this.profile = profile;
   }
 
 
-  public BraveResult metaUrl(@javax.annotation.Nullable MetaUrl metaUrl) {
+  public BraveResult metaUrl(@javax.annotation.Nullable Map<String, Object> metaUrl) {
     this.metaUrl = metaUrl;
+    return this;
+  }
+
+  public BraveResult putMetaUrlItem(String key, Object metaUrlItem) {
+    if (this.metaUrl == null) {
+      this.metaUrl = new HashMap<>();
+    }
+    this.metaUrl.put(key, metaUrlItem);
     return this;
   }
 
@@ -543,17 +522,25 @@ public class BraveResult {
    * @return metaUrl
    */
   @javax.annotation.Nullable
-  public MetaUrl getMetaUrl() {
+  public Map<String, Object> getMetaUrl() {
     return metaUrl;
   }
 
-  public void setMetaUrl(@javax.annotation.Nullable MetaUrl metaUrl) {
+  public void setMetaUrl(@javax.annotation.Nullable Map<String, Object> metaUrl) {
     this.metaUrl = metaUrl;
   }
 
 
-  public BraveResult thumbnail(@javax.annotation.Nullable Thumbnail thumbnail) {
+  public BraveResult thumbnail(@javax.annotation.Nullable Map<String, Object> thumbnail) {
     this.thumbnail = thumbnail;
+    return this;
+  }
+
+  public BraveResult putThumbnailItem(String key, Object thumbnailItem) {
+    if (this.thumbnail == null) {
+      this.thumbnail = new HashMap<>();
+    }
+    this.thumbnail.put(key, thumbnailItem);
     return this;
   }
 
@@ -562,16 +549,16 @@ public class BraveResult {
    * @return thumbnail
    */
   @javax.annotation.Nullable
-  public Thumbnail getThumbnail() {
+  public Map<String, Object> getThumbnail() {
     return thumbnail;
   }
 
-  public void setThumbnail(@javax.annotation.Nullable Thumbnail thumbnail) {
+  public void setThumbnail(@javax.annotation.Nullable Map<String, Object> thumbnail) {
     this.thumbnail = thumbnail;
   }
 
 
-  public BraveResult age(@javax.annotation.Nullable Age age) {
+  public BraveResult age(@javax.annotation.Nullable String age) {
     this.age = age;
     return this;
   }
@@ -581,16 +568,16 @@ public class BraveResult {
    * @return age
    */
   @javax.annotation.Nullable
-  public Age getAge() {
+  public String getAge() {
     return age;
   }
 
-  public void setAge(@javax.annotation.Nullable Age age) {
+  public void setAge(@javax.annotation.Nullable String age) {
     this.age = age;
   }
 
 
-  public BraveResult pageAge(@javax.annotation.Nullable PageAge pageAge) {
+  public BraveResult pageAge(@javax.annotation.Nullable String pageAge) {
     this.pageAge = pageAge;
     return this;
   }
@@ -600,16 +587,16 @@ public class BraveResult {
    * @return pageAge
    */
   @javax.annotation.Nullable
-  public PageAge getPageAge() {
+  public String getPageAge() {
     return pageAge;
   }
 
-  public void setPageAge(@javax.annotation.Nullable PageAge pageAge) {
+  public void setPageAge(@javax.annotation.Nullable String pageAge) {
     this.pageAge = pageAge;
   }
 
 
-  public BraveResult publishedAt(@javax.annotation.Nullable PublishedAt publishedAt) {
+  public BraveResult publishedAt(@javax.annotation.Nullable String publishedAt) {
     this.publishedAt = publishedAt;
     return this;
   }
@@ -619,16 +606,16 @@ public class BraveResult {
    * @return publishedAt
    */
   @javax.annotation.Nullable
-  public PublishedAt getPublishedAt() {
+  public String getPublishedAt() {
     return publishedAt;
   }
 
-  public void setPublishedAt(@javax.annotation.Nullable PublishedAt publishedAt) {
+  public void setPublishedAt(@javax.annotation.Nullable String publishedAt) {
     this.publishedAt = publishedAt;
   }
 
 
-  public BraveResult publishedUtc(@javax.annotation.Nullable PublishedUtc publishedUtc) {
+  public BraveResult publishedUtc(@javax.annotation.Nullable Double publishedUtc) {
     this.publishedUtc = publishedUtc;
     return this;
   }
@@ -638,16 +625,16 @@ public class BraveResult {
    * @return publishedUtc
    */
   @javax.annotation.Nullable
-  public PublishedUtc getPublishedUtc() {
+  public Double getPublishedUtc() {
     return publishedUtc;
   }
 
-  public void setPublishedUtc(@javax.annotation.Nullable PublishedUtc publishedUtc) {
+  public void setPublishedUtc(@javax.annotation.Nullable Double publishedUtc) {
     this.publishedUtc = publishedUtc;
   }
 
 
-  public BraveResult pageFetched(@javax.annotation.Nullable PageFetched pageFetched) {
+  public BraveResult pageFetched(@javax.annotation.Nullable String pageFetched) {
     this.pageFetched = pageFetched;
     return this;
   }
@@ -657,16 +644,16 @@ public class BraveResult {
    * @return pageFetched
    */
   @javax.annotation.Nullable
-  public PageFetched getPageFetched() {
+  public String getPageFetched() {
     return pageFetched;
   }
 
-  public void setPageFetched(@javax.annotation.Nullable PageFetched pageFetched) {
+  public void setPageFetched(@javax.annotation.Nullable String pageFetched) {
     this.pageFetched = pageFetched;
   }
 
 
-  public BraveResult pageFetchedAt(@javax.annotation.Nullable PageFetchedAt pageFetchedAt) {
+  public BraveResult pageFetchedAt(@javax.annotation.Nullable String pageFetchedAt) {
     this.pageFetchedAt = pageFetchedAt;
     return this;
   }
@@ -676,16 +663,16 @@ public class BraveResult {
    * @return pageFetchedAt
    */
   @javax.annotation.Nullable
-  public PageFetchedAt getPageFetchedAt() {
+  public String getPageFetchedAt() {
     return pageFetchedAt;
   }
 
-  public void setPageFetchedAt(@javax.annotation.Nullable PageFetchedAt pageFetchedAt) {
+  public void setPageFetchedAt(@javax.annotation.Nullable String pageFetchedAt) {
     this.pageFetchedAt = pageFetchedAt;
   }
 
 
-  public BraveResult pageFetchedUtc(@javax.annotation.Nullable PageFetchedUtc pageFetchedUtc) {
+  public BraveResult pageFetchedUtc(@javax.annotation.Nullable Double pageFetchedUtc) {
     this.pageFetchedUtc = pageFetchedUtc;
     return this;
   }
@@ -695,11 +682,11 @@ public class BraveResult {
    * @return pageFetchedUtc
    */
   @javax.annotation.Nullable
-  public PageFetchedUtc getPageFetchedUtc() {
+  public Double getPageFetchedUtc() {
     return pageFetchedUtc;
   }
 
-  public void setPageFetchedUtc(@javax.annotation.Nullable PageFetchedUtc pageFetchedUtc) {
+  public void setPageFetchedUtc(@javax.annotation.Nullable Double pageFetchedUtc) {
     this.pageFetchedUtc = pageFetchedUtc;
   }
 
@@ -731,8 +718,16 @@ public class BraveResult {
   }
 
 
-  public BraveResult article(@javax.annotation.Nullable Article article) {
+  public BraveResult article(@javax.annotation.Nullable Map<String, Object> article) {
     this.article = article;
+    return this;
+  }
+
+  public BraveResult putArticleItem(String key, Object articleItem) {
+    if (this.article == null) {
+      this.article = new HashMap<>();
+    }
+    this.article.put(key, articleItem);
     return this;
   }
 
@@ -741,17 +736,25 @@ public class BraveResult {
    * @return article
    */
   @javax.annotation.Nullable
-  public Article getArticle() {
+  public Map<String, Object> getArticle() {
     return article;
   }
 
-  public void setArticle(@javax.annotation.Nullable Article article) {
+  public void setArticle(@javax.annotation.Nullable Map<String, Object> article) {
     this.article = article;
   }
 
 
-  public BraveResult book(@javax.annotation.Nullable Book book) {
+  public BraveResult book(@javax.annotation.Nullable Map<String, Object> book) {
     this.book = book;
+    return this;
+  }
+
+  public BraveResult putBookItem(String key, Object bookItem) {
+    if (this.book == null) {
+      this.book = new HashMap<>();
+    }
+    this.book.put(key, bookItem);
     return this;
   }
 
@@ -760,17 +763,25 @@ public class BraveResult {
    * @return book
    */
   @javax.annotation.Nullable
-  public Book getBook() {
+  public Map<String, Object> getBook() {
     return book;
   }
 
-  public void setBook(@javax.annotation.Nullable Book book) {
+  public void setBook(@javax.annotation.Nullable Map<String, Object> book) {
     this.book = book;
   }
 
 
-  public BraveResult organization(@javax.annotation.Nullable Organization organization) {
+  public BraveResult organization(@javax.annotation.Nullable Map<String, Object> organization) {
     this.organization = organization;
+    return this;
+  }
+
+  public BraveResult putOrganizationItem(String key, Object organizationItem) {
+    if (this.organization == null) {
+      this.organization = new HashMap<>();
+    }
+    this.organization.put(key, organizationItem);
     return this;
   }
 
@@ -779,17 +790,25 @@ public class BraveResult {
    * @return organization
    */
   @javax.annotation.Nullable
-  public Organization getOrganization() {
+  public Map<String, Object> getOrganization() {
     return organization;
   }
 
-  public void setOrganization(@javax.annotation.Nullable Organization organization) {
+  public void setOrganization(@javax.annotation.Nullable Map<String, Object> organization) {
     this.organization = organization;
   }
 
 
-  public BraveResult location(@javax.annotation.Nullable Location1 location) {
+  public BraveResult location(@javax.annotation.Nullable Map<String, Object> location) {
     this.location = location;
+    return this;
+  }
+
+  public BraveResult putLocationItem(String key, Object locationItem) {
+    if (this.location == null) {
+      this.location = new HashMap<>();
+    }
+    this.location.put(key, locationItem);
     return this;
   }
 
@@ -798,17 +817,25 @@ public class BraveResult {
    * @return location
    */
   @javax.annotation.Nullable
-  public Location1 getLocation() {
+  public Map<String, Object> getLocation() {
     return location;
   }
 
-  public void setLocation(@javax.annotation.Nullable Location1 location) {
+  public void setLocation(@javax.annotation.Nullable Map<String, Object> location) {
     this.location = location;
   }
 
 
-  public BraveResult product(@javax.annotation.Nullable Product1 product) {
+  public BraveResult product(@javax.annotation.Nullable Map<String, Object> product) {
     this.product = product;
+    return this;
+  }
+
+  public BraveResult putProductItem(String key, Object productItem) {
+    if (this.product == null) {
+      this.product = new HashMap<>();
+    }
+    this.product.put(key, productItem);
     return this;
   }
 
@@ -817,17 +844,25 @@ public class BraveResult {
    * @return product
    */
   @javax.annotation.Nullable
-  public Product1 getProduct() {
+  public Map<String, Object> getProduct() {
     return product;
   }
 
-  public void setProduct(@javax.annotation.Nullable Product1 product) {
+  public void setProduct(@javax.annotation.Nullable Map<String, Object> product) {
     this.product = product;
   }
 
 
-  public BraveResult productCluster(@javax.annotation.Nullable ProductCluster productCluster) {
+  public BraveResult productCluster(@javax.annotation.Nullable List<Map<String, Object>> productCluster) {
     this.productCluster = productCluster;
+    return this;
+  }
+
+  public BraveResult addProductClusterItem(Map<String, Object> productClusterItem) {
+    if (this.productCluster == null) {
+      this.productCluster = new ArrayList<>();
+    }
+    this.productCluster.add(productClusterItem);
     return this;
   }
 
@@ -836,17 +871,25 @@ public class BraveResult {
    * @return productCluster
    */
   @javax.annotation.Nullable
-  public ProductCluster getProductCluster() {
+  public List<Map<String, Object>> getProductCluster() {
     return productCluster;
   }
 
-  public void setProductCluster(@javax.annotation.Nullable ProductCluster productCluster) {
+  public void setProductCluster(@javax.annotation.Nullable List<Map<String, Object>> productCluster) {
     this.productCluster = productCluster;
   }
 
 
-  public BraveResult rating(@javax.annotation.Nullable Rating rating) {
+  public BraveResult rating(@javax.annotation.Nullable Map<String, Object> rating) {
     this.rating = rating;
+    return this;
+  }
+
+  public BraveResult putRatingItem(String key, Object ratingItem) {
+    if (this.rating == null) {
+      this.rating = new HashMap<>();
+    }
+    this.rating.put(key, ratingItem);
     return this;
   }
 
@@ -855,17 +898,25 @@ public class BraveResult {
    * @return rating
    */
   @javax.annotation.Nullable
-  public Rating getRating() {
+  public Map<String, Object> getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nullable Rating rating) {
+  public void setRating(@javax.annotation.Nullable Map<String, Object> rating) {
     this.rating = rating;
   }
 
 
-  public BraveResult recipe(@javax.annotation.Nullable Recipe recipe) {
+  public BraveResult recipe(@javax.annotation.Nullable Map<String, Object> recipe) {
     this.recipe = recipe;
+    return this;
+  }
+
+  public BraveResult putRecipeItem(String key, Object recipeItem) {
+    if (this.recipe == null) {
+      this.recipe = new HashMap<>();
+    }
+    this.recipe.put(key, recipeItem);
     return this;
   }
 
@@ -874,17 +925,25 @@ public class BraveResult {
    * @return recipe
    */
   @javax.annotation.Nullable
-  public Recipe getRecipe() {
+  public Map<String, Object> getRecipe() {
     return recipe;
   }
 
-  public void setRecipe(@javax.annotation.Nullable Recipe recipe) {
+  public void setRecipe(@javax.annotation.Nullable Map<String, Object> recipe) {
     this.recipe = recipe;
   }
 
 
-  public BraveResult review(@javax.annotation.Nullable Review1 review) {
+  public BraveResult review(@javax.annotation.Nullable Map<String, Object> review) {
     this.review = review;
+    return this;
+  }
+
+  public BraveResult putReviewItem(String key, Object reviewItem) {
+    if (this.review == null) {
+      this.review = new HashMap<>();
+    }
+    this.review.put(key, reviewItem);
     return this;
   }
 
@@ -893,17 +952,25 @@ public class BraveResult {
    * @return review
    */
   @javax.annotation.Nullable
-  public Review1 getReview() {
+  public Map<String, Object> getReview() {
     return review;
   }
 
-  public void setReview(@javax.annotation.Nullable Review1 review) {
+  public void setReview(@javax.annotation.Nullable Map<String, Object> review) {
     this.review = review;
   }
 
 
-  public BraveResult software(@javax.annotation.Nullable Software software) {
+  public BraveResult software(@javax.annotation.Nullable Map<String, Object> software) {
     this.software = software;
+    return this;
+  }
+
+  public BraveResult putSoftwareItem(String key, Object softwareItem) {
+    if (this.software == null) {
+      this.software = new HashMap<>();
+    }
+    this.software.put(key, softwareItem);
     return this;
   }
 
@@ -912,16 +979,16 @@ public class BraveResult {
    * @return software
    */
   @javax.annotation.Nullable
-  public Software getSoftware() {
+  public Map<String, Object> getSoftware() {
     return software;
   }
 
-  public void setSoftware(@javax.annotation.Nullable Software software) {
+  public void setSoftware(@javax.annotation.Nullable Map<String, Object> software) {
     this.software = software;
   }
 
 
-  public BraveResult faq(@javax.annotation.Nullable Faq faq) {
+  public BraveResult faq(@javax.annotation.Nullable Object faq) {
     this.faq = faq;
     return this;
   }
@@ -931,17 +998,25 @@ public class BraveResult {
    * @return faq
    */
   @javax.annotation.Nullable
-  public Faq getFaq() {
+  public Object getFaq() {
     return faq;
   }
 
-  public void setFaq(@javax.annotation.Nullable Faq faq) {
+  public void setFaq(@javax.annotation.Nullable Object faq) {
     this.faq = faq;
   }
 
 
-  public BraveResult qa(@javax.annotation.Nullable Qa qa) {
+  public BraveResult qa(@javax.annotation.Nullable Map<String, Object> qa) {
     this.qa = qa;
+    return this;
+  }
+
+  public BraveResult putQaItem(String key, Object qaItem) {
+    if (this.qa == null) {
+      this.qa = new HashMap<>();
+    }
+    this.qa.put(key, qaItem);
     return this;
   }
 
@@ -950,17 +1025,25 @@ public class BraveResult {
    * @return qa
    */
   @javax.annotation.Nullable
-  public Qa getQa() {
+  public Map<String, Object> getQa() {
     return qa;
   }
 
-  public void setQa(@javax.annotation.Nullable Qa qa) {
+  public void setQa(@javax.annotation.Nullable Map<String, Object> qa) {
     this.qa = qa;
   }
 
 
-  public BraveResult deepResults(@javax.annotation.Nullable DeepResults deepResults) {
+  public BraveResult deepResults(@javax.annotation.Nullable Map<String, Object> deepResults) {
     this.deepResults = deepResults;
+    return this;
+  }
+
+  public BraveResult putDeepResultsItem(String key, Object deepResultsItem) {
+    if (this.deepResults == null) {
+      this.deepResults = new HashMap<>();
+    }
+    this.deepResults.put(key, deepResultsItem);
     return this;
   }
 
@@ -969,17 +1052,25 @@ public class BraveResult {
    * @return deepResults
    */
   @javax.annotation.Nullable
-  public DeepResults getDeepResults() {
+  public Map<String, Object> getDeepResults() {
     return deepResults;
   }
 
-  public void setDeepResults(@javax.annotation.Nullable DeepResults deepResults) {
+  public void setDeepResults(@javax.annotation.Nullable Map<String, Object> deepResults) {
     this.deepResults = deepResults;
   }
 
 
-  public BraveResult cluster(@javax.annotation.Nullable Cluster cluster) {
+  public BraveResult cluster(@javax.annotation.Nullable List<Map<String, Object>> cluster) {
     this.cluster = cluster;
+    return this;
+  }
+
+  public BraveResult addClusterItem(Map<String, Object> clusterItem) {
+    if (this.cluster == null) {
+      this.cluster = new ArrayList<>();
+    }
+    this.cluster.add(clusterItem);
     return this;
   }
 
@@ -988,17 +1079,25 @@ public class BraveResult {
    * @return cluster
    */
   @javax.annotation.Nullable
-  public Cluster getCluster() {
+  public List<Map<String, Object>> getCluster() {
     return cluster;
   }
 
-  public void setCluster(@javax.annotation.Nullable Cluster cluster) {
+  public void setCluster(@javax.annotation.Nullable List<Map<String, Object>> cluster) {
     this.cluster = cluster;
   }
 
 
-  public BraveResult video(@javax.annotation.Nullable Video video) {
+  public BraveResult video(@javax.annotation.Nullable Map<String, Object> video) {
     this.video = video;
+    return this;
+  }
+
+  public BraveResult putVideoItem(String key, Object videoItem) {
+    if (this.video == null) {
+      this.video = new HashMap<>();
+    }
+    this.video.put(key, videoItem);
     return this;
   }
 
@@ -1007,17 +1106,25 @@ public class BraveResult {
    * @return video
    */
   @javax.annotation.Nullable
-  public Video getVideo() {
+  public Map<String, Object> getVideo() {
     return video;
   }
 
-  public void setVideo(@javax.annotation.Nullable Video video) {
+  public void setVideo(@javax.annotation.Nullable Map<String, Object> video) {
     this.video = video;
   }
 
 
-  public BraveResult properties(@javax.annotation.Nullable Properties properties) {
+  public BraveResult properties(@javax.annotation.Nullable Map<String, Object> properties) {
     this.properties = properties;
+    return this;
+  }
+
+  public BraveResult putPropertiesItem(String key, Object propertiesItem) {
+    if (this.properties == null) {
+      this.properties = new HashMap<>();
+    }
+    this.properties.put(key, propertiesItem);
     return this;
   }
 
@@ -1026,17 +1133,25 @@ public class BraveResult {
    * @return properties
    */
   @javax.annotation.Nullable
-  public Properties getProperties() {
+  public Map<String, Object> getProperties() {
     return properties;
   }
 
-  public void setProperties(@javax.annotation.Nullable Properties properties) {
+  public void setProperties(@javax.annotation.Nullable Map<String, Object> properties) {
     this.properties = properties;
   }
 
 
-  public BraveResult data(@javax.annotation.Nullable Data data) {
+  public BraveResult data(@javax.annotation.Nullable Map<String, Object> data) {
     this.data = data;
+    return this;
+  }
+
+  public BraveResult putDataItem(String key, Object dataItem) {
+    if (this.data == null) {
+      this.data = new HashMap<>();
+    }
+    this.data.put(key, dataItem);
     return this;
   }
 
@@ -1045,16 +1160,16 @@ public class BraveResult {
    * @return data
    */
   @javax.annotation.Nullable
-  public Data getData() {
+  public Map<String, Object> getData() {
     return data;
   }
 
-  public void setData(@javax.annotation.Nullable Data data) {
+  public void setData(@javax.annotation.Nullable Map<String, Object> data) {
     this.data = data;
   }
 
 
-  public BraveResult familyFriendly(@javax.annotation.Nullable FamilyFriendly familyFriendly) {
+  public BraveResult familyFriendly(@javax.annotation.Nullable Boolean familyFriendly) {
     this.familyFriendly = familyFriendly;
     return this;
   }
@@ -1064,16 +1179,16 @@ public class BraveResult {
    * @return familyFriendly
    */
   @javax.annotation.Nullable
-  public FamilyFriendly getFamilyFriendly() {
+  public Boolean getFamilyFriendly() {
     return familyFriendly;
   }
 
-  public void setFamilyFriendly(@javax.annotation.Nullable FamilyFriendly familyFriendly) {
+  public void setFamilyFriendly(@javax.annotation.Nullable Boolean familyFriendly) {
     this.familyFriendly = familyFriendly;
   }
 
 
-  public BraveResult confidence(@javax.annotation.Nullable Confidence confidence) {
+  public BraveResult confidence(@javax.annotation.Nullable String confidence) {
     this.confidence = confidence;
     return this;
   }
@@ -1083,16 +1198,16 @@ public class BraveResult {
    * @return confidence
    */
   @javax.annotation.Nullable
-  public Confidence getConfidence() {
+  public String getConfidence() {
     return confidence;
   }
 
-  public void setConfidence(@javax.annotation.Nullable Confidence confidence) {
+  public void setConfidence(@javax.annotation.Nullable String confidence) {
     this.confidence = confidence;
   }
 
 
-  public BraveResult source(@javax.annotation.Nullable Source source) {
+  public BraveResult source(@javax.annotation.Nullable String source) {
     this.source = source;
     return this;
   }
@@ -1102,11 +1217,11 @@ public class BraveResult {
    * @return source
    */
   @javax.annotation.Nullable
-  public Source getSource() {
+  public String getSource() {
     return source;
   }
 
-  public void setSource(@javax.annotation.Nullable Source source) {
+  public void setSource(@javax.annotation.Nullable String source) {
     this.source = source;
   }
 
@@ -1371,161 +1486,59 @@ public class BraveResult {
       if (!jsonObj.get("url").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("url").toString()));
       }
-      // validate the optional field `snippet`
-      if (jsonObj.get("snippet") != null && !jsonObj.get("snippet").isJsonNull()) {
-        Snippet.validateJsonElement(jsonObj.get("snippet"));
+      if ((jsonObj.get("snippet") != null && !jsonObj.get("snippet").isJsonNull()) && !jsonObj.get("snippet").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `snippet` to be a primitive type in the JSON string but got `%s`", jsonObj.get("snippet").toString()));
       }
-      // validate the optional field `description`
-      if (jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) {
-        Description.validateJsonElement(jsonObj.get("description"));
+      if ((jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) && !jsonObj.get("description").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `description` to be a primitive type in the JSON string but got `%s`", jsonObj.get("description").toString()));
       }
-      // validate the optional field `display_url`
-      if (jsonObj.get("display_url") != null && !jsonObj.get("display_url").isJsonNull()) {
-        DisplayUrl.validateJsonElement(jsonObj.get("display_url"));
+      if ((jsonObj.get("display_url") != null && !jsonObj.get("display_url").isJsonNull()) && !jsonObj.get("display_url").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `display_url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("display_url").toString()));
       }
-      // validate the optional field `site_name`
-      if (jsonObj.get("site_name") != null && !jsonObj.get("site_name").isJsonNull()) {
-        SiteName.validateJsonElement(jsonObj.get("site_name"));
+      if ((jsonObj.get("site_name") != null && !jsonObj.get("site_name").isJsonNull()) && !jsonObj.get("site_name").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `site_name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("site_name").toString()));
       }
-      // validate the optional field `language`
-      if (jsonObj.get("language") != null && !jsonObj.get("language").isJsonNull()) {
-        Language1.validateJsonElement(jsonObj.get("language"));
+      if ((jsonObj.get("language") != null && !jsonObj.get("language").isJsonNull()) && !jsonObj.get("language").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `language` to be a primitive type in the JSON string but got `%s`", jsonObj.get("language").toString()));
       }
-      // validate the optional field `type`
-      if (jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) {
-        Type.validateJsonElement(jsonObj.get("type"));
+      if ((jsonObj.get("type") != null && !jsonObj.get("type").isJsonNull()) && !jsonObj.get("type").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `type` to be a primitive type in the JSON string but got `%s`", jsonObj.get("type").toString()));
       }
-      // validate the optional field `subtype`
-      if (jsonObj.get("subtype") != null && !jsonObj.get("subtype").isJsonNull()) {
-        Subtype.validateJsonElement(jsonObj.get("subtype"));
+      if ((jsonObj.get("subtype") != null && !jsonObj.get("subtype").isJsonNull()) && !jsonObj.get("subtype").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `subtype` to be a primitive type in the JSON string but got `%s`", jsonObj.get("subtype").toString()));
       }
-      // validate the optional field `is_live`
-      if (jsonObj.get("is_live") != null && !jsonObj.get("is_live").isJsonNull()) {
-        IsLive.validateJsonElement(jsonObj.get("is_live"));
+      if ((jsonObj.get("age") != null && !jsonObj.get("age").isJsonNull()) && !jsonObj.get("age").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `age` to be a primitive type in the JSON string but got `%s`", jsonObj.get("age").toString()));
       }
-      // validate the optional field `profile`
-      if (jsonObj.get("profile") != null && !jsonObj.get("profile").isJsonNull()) {
-        Profile.validateJsonElement(jsonObj.get("profile"));
+      if ((jsonObj.get("page_age") != null && !jsonObj.get("page_age").isJsonNull()) && !jsonObj.get("page_age").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `page_age` to be a primitive type in the JSON string but got `%s`", jsonObj.get("page_age").toString()));
       }
-      // validate the optional field `meta_url`
-      if (jsonObj.get("meta_url") != null && !jsonObj.get("meta_url").isJsonNull()) {
-        MetaUrl.validateJsonElement(jsonObj.get("meta_url"));
+      if ((jsonObj.get("published_at") != null && !jsonObj.get("published_at").isJsonNull()) && !jsonObj.get("published_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `published_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("published_at").toString()));
       }
-      // validate the optional field `thumbnail`
-      if (jsonObj.get("thumbnail") != null && !jsonObj.get("thumbnail").isJsonNull()) {
-        Thumbnail.validateJsonElement(jsonObj.get("thumbnail"));
+      if ((jsonObj.get("page_fetched") != null && !jsonObj.get("page_fetched").isJsonNull()) && !jsonObj.get("page_fetched").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `page_fetched` to be a primitive type in the JSON string but got `%s`", jsonObj.get("page_fetched").toString()));
       }
-      // validate the optional field `age`
-      if (jsonObj.get("age") != null && !jsonObj.get("age").isJsonNull()) {
-        Age.validateJsonElement(jsonObj.get("age"));
-      }
-      // validate the optional field `page_age`
-      if (jsonObj.get("page_age") != null && !jsonObj.get("page_age").isJsonNull()) {
-        PageAge.validateJsonElement(jsonObj.get("page_age"));
-      }
-      // validate the optional field `published_at`
-      if (jsonObj.get("published_at") != null && !jsonObj.get("published_at").isJsonNull()) {
-        PublishedAt.validateJsonElement(jsonObj.get("published_at"));
-      }
-      // validate the optional field `published_utc`
-      if (jsonObj.get("published_utc") != null && !jsonObj.get("published_utc").isJsonNull()) {
-        PublishedUtc.validateJsonElement(jsonObj.get("published_utc"));
-      }
-      // validate the optional field `page_fetched`
-      if (jsonObj.get("page_fetched") != null && !jsonObj.get("page_fetched").isJsonNull()) {
-        PageFetched.validateJsonElement(jsonObj.get("page_fetched"));
-      }
-      // validate the optional field `page_fetched_at`
-      if (jsonObj.get("page_fetched_at") != null && !jsonObj.get("page_fetched_at").isJsonNull()) {
-        PageFetchedAt.validateJsonElement(jsonObj.get("page_fetched_at"));
-      }
-      // validate the optional field `page_fetched_utc`
-      if (jsonObj.get("page_fetched_utc") != null && !jsonObj.get("page_fetched_utc").isJsonNull()) {
-        PageFetchedUtc.validateJsonElement(jsonObj.get("page_fetched_utc"));
+      if ((jsonObj.get("page_fetched_at") != null && !jsonObj.get("page_fetched_at").isJsonNull()) && !jsonObj.get("page_fetched_at").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `page_fetched_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("page_fetched_at").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("sitelinks") != null && !jsonObj.get("sitelinks").isJsonNull() && !jsonObj.get("sitelinks").isJsonArray()) {
         throw new IllegalArgumentException(String.format("Expected the field `sitelinks` to be an array in the JSON string but got `%s`", jsonObj.get("sitelinks").toString()));
       }
-      // validate the optional field `article`
-      if (jsonObj.get("article") != null && !jsonObj.get("article").isJsonNull()) {
-        Article.validateJsonElement(jsonObj.get("article"));
+      // ensure the optional json data is an array if present
+      if (jsonObj.get("product_cluster") != null && !jsonObj.get("product_cluster").isJsonNull() && !jsonObj.get("product_cluster").isJsonArray()) {
+        throw new IllegalArgumentException(String.format("Expected the field `product_cluster` to be an array in the JSON string but got `%s`", jsonObj.get("product_cluster").toString()));
       }
-      // validate the optional field `book`
-      if (jsonObj.get("book") != null && !jsonObj.get("book").isJsonNull()) {
-        Book.validateJsonElement(jsonObj.get("book"));
+      // ensure the optional json data is an array if present
+      if (jsonObj.get("cluster") != null && !jsonObj.get("cluster").isJsonNull() && !jsonObj.get("cluster").isJsonArray()) {
+        throw new IllegalArgumentException(String.format("Expected the field `cluster` to be an array in the JSON string but got `%s`", jsonObj.get("cluster").toString()));
       }
-      // validate the optional field `organization`
-      if (jsonObj.get("organization") != null && !jsonObj.get("organization").isJsonNull()) {
-        Organization.validateJsonElement(jsonObj.get("organization"));
+      if ((jsonObj.get("confidence") != null && !jsonObj.get("confidence").isJsonNull()) && !jsonObj.get("confidence").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `confidence` to be a primitive type in the JSON string but got `%s`", jsonObj.get("confidence").toString()));
       }
-      // validate the optional field `location`
-      if (jsonObj.get("location") != null && !jsonObj.get("location").isJsonNull()) {
-        Location1.validateJsonElement(jsonObj.get("location"));
-      }
-      // validate the optional field `product`
-      if (jsonObj.get("product") != null && !jsonObj.get("product").isJsonNull()) {
-        Product1.validateJsonElement(jsonObj.get("product"));
-      }
-      // validate the optional field `product_cluster`
-      if (jsonObj.get("product_cluster") != null && !jsonObj.get("product_cluster").isJsonNull()) {
-        ProductCluster.validateJsonElement(jsonObj.get("product_cluster"));
-      }
-      // validate the optional field `rating`
-      if (jsonObj.get("rating") != null && !jsonObj.get("rating").isJsonNull()) {
-        Rating.validateJsonElement(jsonObj.get("rating"));
-      }
-      // validate the optional field `recipe`
-      if (jsonObj.get("recipe") != null && !jsonObj.get("recipe").isJsonNull()) {
-        Recipe.validateJsonElement(jsonObj.get("recipe"));
-      }
-      // validate the optional field `review`
-      if (jsonObj.get("review") != null && !jsonObj.get("review").isJsonNull()) {
-        Review1.validateJsonElement(jsonObj.get("review"));
-      }
-      // validate the optional field `software`
-      if (jsonObj.get("software") != null && !jsonObj.get("software").isJsonNull()) {
-        Software.validateJsonElement(jsonObj.get("software"));
-      }
-      // validate the optional field `faq`
-      if (jsonObj.get("faq") != null && !jsonObj.get("faq").isJsonNull()) {
-        Faq.validateJsonElement(jsonObj.get("faq"));
-      }
-      // validate the optional field `qa`
-      if (jsonObj.get("qa") != null && !jsonObj.get("qa").isJsonNull()) {
-        Qa.validateJsonElement(jsonObj.get("qa"));
-      }
-      // validate the optional field `deep_results`
-      if (jsonObj.get("deep_results") != null && !jsonObj.get("deep_results").isJsonNull()) {
-        DeepResults.validateJsonElement(jsonObj.get("deep_results"));
-      }
-      // validate the optional field `cluster`
-      if (jsonObj.get("cluster") != null && !jsonObj.get("cluster").isJsonNull()) {
-        Cluster.validateJsonElement(jsonObj.get("cluster"));
-      }
-      // validate the optional field `video`
-      if (jsonObj.get("video") != null && !jsonObj.get("video").isJsonNull()) {
-        Video.validateJsonElement(jsonObj.get("video"));
-      }
-      // validate the optional field `properties`
-      if (jsonObj.get("properties") != null && !jsonObj.get("properties").isJsonNull()) {
-        Properties.validateJsonElement(jsonObj.get("properties"));
-      }
-      // validate the optional field `data`
-      if (jsonObj.get("data") != null && !jsonObj.get("data").isJsonNull()) {
-        Data.validateJsonElement(jsonObj.get("data"));
-      }
-      // validate the optional field `family_friendly`
-      if (jsonObj.get("family_friendly") != null && !jsonObj.get("family_friendly").isJsonNull()) {
-        FamilyFriendly.validateJsonElement(jsonObj.get("family_friendly"));
-      }
-      // validate the optional field `confidence`
-      if (jsonObj.get("confidence") != null && !jsonObj.get("confidence").isJsonNull()) {
-        Confidence.validateJsonElement(jsonObj.get("confidence"));
-      }
-      // validate the optional field `source`
-      if (jsonObj.get("source") != null && !jsonObj.get("source").isJsonNull()) {
-        Source.validateJsonElement(jsonObj.get("source"));
+      if ((jsonObj.get("source") != null && !jsonObj.get("source").isJsonNull()) && !jsonObj.get("source").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `source` to be a primitive type in the JSON string but got `%s`", jsonObj.get("source").toString()));
       }
   }
 

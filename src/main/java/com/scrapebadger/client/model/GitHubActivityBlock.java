@@ -67,7 +67,7 @@ public class GitHubActivityBlock {
   public static final String SERIALIZED_NAME_COUNT = "count";
   @SerializedName(SERIALIZED_NAME_COUNT)
   @javax.annotation.Nullable
-  private Integer count;
+  private Long count;
 
   public static final String SERIALIZED_NAME_ROWS = "rows";
   @SerializedName(SERIALIZED_NAME_ROWS)
@@ -115,7 +115,7 @@ public class GitHubActivityBlock {
   }
 
 
-  public GitHubActivityBlock count(@javax.annotation.Nullable Integer count) {
+  public GitHubActivityBlock count(@javax.annotation.Nullable Long count) {
     this.count = count;
     return this;
   }
@@ -125,11 +125,11 @@ public class GitHubActivityBlock {
    * @return count
    */
   @javax.annotation.Nullable
-  public Integer getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(@javax.annotation.Nullable Integer count) {
+  public void setCount(@javax.annotation.Nullable Long count) {
     this.count = count;
   }
 

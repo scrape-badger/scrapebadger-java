@@ -23,7 +23,6 @@ import com.scrapebadger.client.model.VintedPhoto;
 import com.scrapebadger.client.model.VintedPrice;
 import com.scrapebadger.client.model.VintedUserSummary;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -60,7 +59,7 @@ public class VintedItemSummary {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -120,12 +119,12 @@ public class VintedItemSummary {
   public static final String SERIALIZED_NAME_FAVOURITE_COUNT = "favourite_count";
   @SerializedName(SERIALIZED_NAME_FAVOURITE_COUNT)
   @javax.annotation.Nullable
-  private Integer favouriteCount = 0;
+  private Long favouriteCount = 0l;
 
   public static final String SERIALIZED_NAME_VIEW_COUNT = "view_count";
   @SerializedName(SERIALIZED_NAME_VIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer viewCount = 0;
+  private Long viewCount = 0l;
 
   public static final String SERIALIZED_NAME_SERVICE_FEE = "service_fee";
   @SerializedName(SERIALIZED_NAME_SERVICE_FEE)
@@ -150,7 +149,7 @@ public class VintedItemSummary {
   public static final String SERIALIZED_NAME_SIMILARITY_SCORE = "similarity_score";
   @SerializedName(SERIALIZED_NAME_SIMILARITY_SCORE)
   @javax.annotation.Nullable
-  private BigDecimal similarityScore;
+  private Double similarityScore;
 
   public static final String SERIALIZED_NAME_USER = "user";
   @SerializedName(SERIALIZED_NAME_USER)
@@ -170,7 +169,7 @@ public class VintedItemSummary {
   public VintedItemSummary() {
   }
 
-  public VintedItemSummary id(@javax.annotation.Nonnull Integer id) {
+  public VintedItemSummary id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -180,11 +179,11 @@ public class VintedItemSummary {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -398,7 +397,7 @@ public class VintedItemSummary {
   }
 
 
-  public VintedItemSummary favouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public VintedItemSummary favouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
     return this;
   }
@@ -408,16 +407,16 @@ public class VintedItemSummary {
    * @return favouriteCount
    */
   @javax.annotation.Nullable
-  public Integer getFavouriteCount() {
+  public Long getFavouriteCount() {
     return favouriteCount;
   }
 
-  public void setFavouriteCount(@javax.annotation.Nullable Integer favouriteCount) {
+  public void setFavouriteCount(@javax.annotation.Nullable Long favouriteCount) {
     this.favouriteCount = favouriteCount;
   }
 
 
-  public VintedItemSummary viewCount(@javax.annotation.Nullable Integer viewCount) {
+  public VintedItemSummary viewCount(@javax.annotation.Nullable Long viewCount) {
     this.viewCount = viewCount;
     return this;
   }
@@ -427,11 +426,11 @@ public class VintedItemSummary {
    * @return viewCount
    */
   @javax.annotation.Nullable
-  public Integer getViewCount() {
+  public Long getViewCount() {
     return viewCount;
   }
 
-  public void setViewCount(@javax.annotation.Nullable Integer viewCount) {
+  public void setViewCount(@javax.annotation.Nullable Long viewCount) {
     this.viewCount = viewCount;
   }
 
@@ -499,7 +498,7 @@ public class VintedItemSummary {
   }
 
   /**
-   * Get sellerCountryCode
+   * Physical country of the seller, ISO-2 upper-case. Populated only when a search requests seller-country enrichment via the seller_country filter.
    * @return sellerCountryCode
    */
   @javax.annotation.Nullable
@@ -512,21 +511,21 @@ public class VintedItemSummary {
   }
 
 
-  public VintedItemSummary similarityScore(@javax.annotation.Nullable BigDecimal similarityScore) {
+  public VintedItemSummary similarityScore(@javax.annotation.Nullable Double similarityScore) {
     this.similarityScore = similarityScore;
     return this;
   }
 
   /**
-   * Get similarityScore
+   * Visual similarity to the query image, on Vinted&#39;s own scale, which has no fixed range and can change without notice. Use it only to rank items within the same response, never against a fixed threshold or across responses. Set only by search_by_image, and only when Vinted ranks the call; null otherwise, which says nothing about the item.
    * @return similarityScore
    */
   @javax.annotation.Nullable
-  public BigDecimal getSimilarityScore() {
+  public Double getSimilarityScore() {
     return similarityScore;
   }
 
-  public void setSimilarityScore(@javax.annotation.Nullable BigDecimal similarityScore) {
+  public void setSimilarityScore(@javax.annotation.Nullable Double similarityScore) {
     this.similarityScore = similarityScore;
   }
 

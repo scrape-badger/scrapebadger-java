@@ -19,24 +19,12 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
-import com.scrapebadger.client.model.Brandid;
-import com.scrapebadger.client.model.Brandname;
-import com.scrapebadger.client.model.Colour;
-import com.scrapebadger.client.model.Colourwayid;
-import com.scrapebadger.client.model.Description1;
-import com.scrapebadger.client.model.Gender;
-import com.scrapebadger.client.model.Imageurl;
-import com.scrapebadger.client.model.Isinstock;
-import com.scrapebadger.client.model.Isrestockingsoon;
-import com.scrapebadger.client.model.Issellingfast;
-import com.scrapebadger.client.model.ProductPrice;
-import com.scrapebadger.client.model.Productcode;
-import com.scrapebadger.client.model.Ratings;
-import com.scrapebadger.client.model.Url;
+import com.scrapebadger.client.model.Price;
 import com.scrapebadger.client.model.Variant;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import org.openapitools.jackson.nullable.JsonNullable;
@@ -72,7 +60,7 @@ public class Product {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)
@@ -82,42 +70,42 @@ public class Product {
   public static final String SERIALIZED_NAME_PRODUCT_CODE = "productCode";
   @SerializedName(SERIALIZED_NAME_PRODUCT_CODE)
   @javax.annotation.Nullable
-  private Productcode productCode;
+  private Object productCode = null;
 
   public static final String SERIALIZED_NAME_BRAND_NAME = "brandName";
   @SerializedName(SERIALIZED_NAME_BRAND_NAME)
   @javax.annotation.Nullable
-  private Brandname brandName;
+  private String brandName;
 
   public static final String SERIALIZED_NAME_BRAND_ID = "brandId";
   @SerializedName(SERIALIZED_NAME_BRAND_ID)
   @javax.annotation.Nullable
-  private Brandid brandId;
+  private Long brandId;
 
   public static final String SERIALIZED_NAME_COLOUR = "colour";
   @SerializedName(SERIALIZED_NAME_COLOUR)
   @javax.annotation.Nullable
-  private Colour colour;
+  private String colour;
 
   public static final String SERIALIZED_NAME_COLOUR_WAY_ID = "colourWayId";
   @SerializedName(SERIALIZED_NAME_COLOUR_WAY_ID)
   @javax.annotation.Nullable
-  private Colourwayid colourWayId;
+  private Long colourWayId;
 
   public static final String SERIALIZED_NAME_PRICE = "price";
   @SerializedName(SERIALIZED_NAME_PRICE)
   @javax.annotation.Nullable
-  private ProductPrice price;
+  private Price price;
 
   public static final String SERIALIZED_NAME_URL = "url";
   @SerializedName(SERIALIZED_NAME_URL)
   @javax.annotation.Nullable
-  private Url url;
+  private String url;
 
   public static final String SERIALIZED_NAME_IMAGE_URL = "imageUrl";
   @SerializedName(SERIALIZED_NAME_IMAGE_URL)
   @javax.annotation.Nullable
-  private Imageurl imageUrl;
+  private String imageUrl;
 
   public static final String SERIALIZED_NAME_ADDITIONAL_IMAGE_URLS = "additionalImageUrls";
   @SerializedName(SERIALIZED_NAME_ADDITIONAL_IMAGE_URLS)
@@ -137,32 +125,32 @@ public class Product {
   public static final String SERIALIZED_NAME_IS_SELLING_FAST = "isSellingFast";
   @SerializedName(SERIALIZED_NAME_IS_SELLING_FAST)
   @javax.annotation.Nullable
-  private Issellingfast isSellingFast;
+  private Boolean isSellingFast;
 
   public static final String SERIALIZED_NAME_IS_RESTOCKING_SOON = "isRestockingSoon";
   @SerializedName(SERIALIZED_NAME_IS_RESTOCKING_SOON)
   @javax.annotation.Nullable
-  private Isrestockingsoon isRestockingSoon;
+  private Boolean isRestockingSoon;
 
   public static final String SERIALIZED_NAME_IS_IN_STOCK = "isInStock";
   @SerializedName(SERIALIZED_NAME_IS_IN_STOCK)
   @javax.annotation.Nullable
-  private Isinstock isInStock;
+  private Boolean isInStock;
 
   public static final String SERIALIZED_NAME_GENDER = "gender";
   @SerializedName(SERIALIZED_NAME_GENDER)
   @javax.annotation.Nullable
-  private Gender gender;
+  private String gender;
 
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)
   @javax.annotation.Nullable
-  private Description1 description;
+  private Map<String, Object> description;
 
   public static final String SERIALIZED_NAME_RATINGS = "ratings";
   @SerializedName(SERIALIZED_NAME_RATINGS)
   @javax.annotation.Nullable
-  private Ratings ratings;
+  private Map<String, Object> ratings;
 
   public static final String SERIALIZED_NAME_BREADCRUMBS = "breadcrumbs";
   @SerializedName(SERIALIZED_NAME_BREADCRUMBS)
@@ -172,7 +160,7 @@ public class Product {
   public Product() {
   }
 
-  public Product id(@javax.annotation.Nonnull Integer id) {
+  public Product id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -182,11 +170,11 @@ public class Product {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -210,7 +198,7 @@ public class Product {
   }
 
 
-  public Product productCode(@javax.annotation.Nullable Productcode productCode) {
+  public Product productCode(@javax.annotation.Nullable Object productCode) {
     this.productCode = productCode;
     return this;
   }
@@ -220,16 +208,16 @@ public class Product {
    * @return productCode
    */
   @javax.annotation.Nullable
-  public Productcode getProductCode() {
+  public Object getProductCode() {
     return productCode;
   }
 
-  public void setProductCode(@javax.annotation.Nullable Productcode productCode) {
+  public void setProductCode(@javax.annotation.Nullable Object productCode) {
     this.productCode = productCode;
   }
 
 
-  public Product brandName(@javax.annotation.Nullable Brandname brandName) {
+  public Product brandName(@javax.annotation.Nullable String brandName) {
     this.brandName = brandName;
     return this;
   }
@@ -239,16 +227,16 @@ public class Product {
    * @return brandName
    */
   @javax.annotation.Nullable
-  public Brandname getBrandName() {
+  public String getBrandName() {
     return brandName;
   }
 
-  public void setBrandName(@javax.annotation.Nullable Brandname brandName) {
+  public void setBrandName(@javax.annotation.Nullable String brandName) {
     this.brandName = brandName;
   }
 
 
-  public Product brandId(@javax.annotation.Nullable Brandid brandId) {
+  public Product brandId(@javax.annotation.Nullable Long brandId) {
     this.brandId = brandId;
     return this;
   }
@@ -258,16 +246,16 @@ public class Product {
    * @return brandId
    */
   @javax.annotation.Nullable
-  public Brandid getBrandId() {
+  public Long getBrandId() {
     return brandId;
   }
 
-  public void setBrandId(@javax.annotation.Nullable Brandid brandId) {
+  public void setBrandId(@javax.annotation.Nullable Long brandId) {
     this.brandId = brandId;
   }
 
 
-  public Product colour(@javax.annotation.Nullable Colour colour) {
+  public Product colour(@javax.annotation.Nullable String colour) {
     this.colour = colour;
     return this;
   }
@@ -277,16 +265,16 @@ public class Product {
    * @return colour
    */
   @javax.annotation.Nullable
-  public Colour getColour() {
+  public String getColour() {
     return colour;
   }
 
-  public void setColour(@javax.annotation.Nullable Colour colour) {
+  public void setColour(@javax.annotation.Nullable String colour) {
     this.colour = colour;
   }
 
 
-  public Product colourWayId(@javax.annotation.Nullable Colourwayid colourWayId) {
+  public Product colourWayId(@javax.annotation.Nullable Long colourWayId) {
     this.colourWayId = colourWayId;
     return this;
   }
@@ -296,16 +284,16 @@ public class Product {
    * @return colourWayId
    */
   @javax.annotation.Nullable
-  public Colourwayid getColourWayId() {
+  public Long getColourWayId() {
     return colourWayId;
   }
 
-  public void setColourWayId(@javax.annotation.Nullable Colourwayid colourWayId) {
+  public void setColourWayId(@javax.annotation.Nullable Long colourWayId) {
     this.colourWayId = colourWayId;
   }
 
 
-  public Product price(@javax.annotation.Nullable ProductPrice price) {
+  public Product price(@javax.annotation.Nullable Price price) {
     this.price = price;
     return this;
   }
@@ -315,16 +303,16 @@ public class Product {
    * @return price
    */
   @javax.annotation.Nullable
-  public ProductPrice getPrice() {
+  public Price getPrice() {
     return price;
   }
 
-  public void setPrice(@javax.annotation.Nullable ProductPrice price) {
+  public void setPrice(@javax.annotation.Nullable Price price) {
     this.price = price;
   }
 
 
-  public Product url(@javax.annotation.Nullable Url url) {
+  public Product url(@javax.annotation.Nullable String url) {
     this.url = url;
     return this;
   }
@@ -334,16 +322,16 @@ public class Product {
    * @return url
    */
   @javax.annotation.Nullable
-  public Url getUrl() {
+  public String getUrl() {
     return url;
   }
 
-  public void setUrl(@javax.annotation.Nullable Url url) {
+  public void setUrl(@javax.annotation.Nullable String url) {
     this.url = url;
   }
 
 
-  public Product imageUrl(@javax.annotation.Nullable Imageurl imageUrl) {
+  public Product imageUrl(@javax.annotation.Nullable String imageUrl) {
     this.imageUrl = imageUrl;
     return this;
   }
@@ -353,11 +341,11 @@ public class Product {
    * @return imageUrl
    */
   @javax.annotation.Nullable
-  public Imageurl getImageUrl() {
+  public String getImageUrl() {
     return imageUrl;
   }
 
-  public void setImageUrl(@javax.annotation.Nullable Imageurl imageUrl) {
+  public void setImageUrl(@javax.annotation.Nullable String imageUrl) {
     this.imageUrl = imageUrl;
   }
 
@@ -443,7 +431,7 @@ public class Product {
   }
 
 
-  public Product isSellingFast(@javax.annotation.Nullable Issellingfast isSellingFast) {
+  public Product isSellingFast(@javax.annotation.Nullable Boolean isSellingFast) {
     this.isSellingFast = isSellingFast;
     return this;
   }
@@ -453,16 +441,16 @@ public class Product {
    * @return isSellingFast
    */
   @javax.annotation.Nullable
-  public Issellingfast getIsSellingFast() {
+  public Boolean getIsSellingFast() {
     return isSellingFast;
   }
 
-  public void setIsSellingFast(@javax.annotation.Nullable Issellingfast isSellingFast) {
+  public void setIsSellingFast(@javax.annotation.Nullable Boolean isSellingFast) {
     this.isSellingFast = isSellingFast;
   }
 
 
-  public Product isRestockingSoon(@javax.annotation.Nullable Isrestockingsoon isRestockingSoon) {
+  public Product isRestockingSoon(@javax.annotation.Nullable Boolean isRestockingSoon) {
     this.isRestockingSoon = isRestockingSoon;
     return this;
   }
@@ -472,16 +460,16 @@ public class Product {
    * @return isRestockingSoon
    */
   @javax.annotation.Nullable
-  public Isrestockingsoon getIsRestockingSoon() {
+  public Boolean getIsRestockingSoon() {
     return isRestockingSoon;
   }
 
-  public void setIsRestockingSoon(@javax.annotation.Nullable Isrestockingsoon isRestockingSoon) {
+  public void setIsRestockingSoon(@javax.annotation.Nullable Boolean isRestockingSoon) {
     this.isRestockingSoon = isRestockingSoon;
   }
 
 
-  public Product isInStock(@javax.annotation.Nullable Isinstock isInStock) {
+  public Product isInStock(@javax.annotation.Nullable Boolean isInStock) {
     this.isInStock = isInStock;
     return this;
   }
@@ -491,16 +479,16 @@ public class Product {
    * @return isInStock
    */
   @javax.annotation.Nullable
-  public Isinstock getIsInStock() {
+  public Boolean getIsInStock() {
     return isInStock;
   }
 
-  public void setIsInStock(@javax.annotation.Nullable Isinstock isInStock) {
+  public void setIsInStock(@javax.annotation.Nullable Boolean isInStock) {
     this.isInStock = isInStock;
   }
 
 
-  public Product gender(@javax.annotation.Nullable Gender gender) {
+  public Product gender(@javax.annotation.Nullable String gender) {
     this.gender = gender;
     return this;
   }
@@ -510,17 +498,25 @@ public class Product {
    * @return gender
    */
   @javax.annotation.Nullable
-  public Gender getGender() {
+  public String getGender() {
     return gender;
   }
 
-  public void setGender(@javax.annotation.Nullable Gender gender) {
+  public void setGender(@javax.annotation.Nullable String gender) {
     this.gender = gender;
   }
 
 
-  public Product description(@javax.annotation.Nullable Description1 description) {
+  public Product description(@javax.annotation.Nullable Map<String, Object> description) {
     this.description = description;
+    return this;
+  }
+
+  public Product putDescriptionItem(String key, Object descriptionItem) {
+    if (this.description == null) {
+      this.description = new HashMap<>();
+    }
+    this.description.put(key, descriptionItem);
     return this;
   }
 
@@ -529,17 +525,25 @@ public class Product {
    * @return description
    */
   @javax.annotation.Nullable
-  public Description1 getDescription() {
+  public Map<String, Object> getDescription() {
     return description;
   }
 
-  public void setDescription(@javax.annotation.Nullable Description1 description) {
+  public void setDescription(@javax.annotation.Nullable Map<String, Object> description) {
     this.description = description;
   }
 
 
-  public Product ratings(@javax.annotation.Nullable Ratings ratings) {
+  public Product ratings(@javax.annotation.Nullable Map<String, Object> ratings) {
     this.ratings = ratings;
+    return this;
+  }
+
+  public Product putRatingsItem(String key, Object ratingsItem) {
+    if (this.ratings == null) {
+      this.ratings = new HashMap<>();
+    }
+    this.ratings.put(key, ratingsItem);
     return this;
   }
 
@@ -548,11 +552,11 @@ public class Product {
    * @return ratings
    */
   @javax.annotation.Nullable
-  public Ratings getRatings() {
+  public Map<String, Object> getRatings() {
     return ratings;
   }
 
-  public void setRatings(@javax.annotation.Nullable Ratings ratings) {
+  public void setRatings(@javax.annotation.Nullable Map<String, Object> ratings) {
     this.ratings = ratings;
   }
 
@@ -774,37 +778,17 @@ public class Product {
       if (!jsonObj.get("name").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `name` to be a primitive type in the JSON string but got `%s`", jsonObj.get("name").toString()));
       }
-      // validate the optional field `productCode`
-      if (jsonObj.get("productCode") != null && !jsonObj.get("productCode").isJsonNull()) {
-        Productcode.validateJsonElement(jsonObj.get("productCode"));
+      if ((jsonObj.get("brandName") != null && !jsonObj.get("brandName").isJsonNull()) && !jsonObj.get("brandName").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `brandName` to be a primitive type in the JSON string but got `%s`", jsonObj.get("brandName").toString()));
       }
-      // validate the optional field `brandName`
-      if (jsonObj.get("brandName") != null && !jsonObj.get("brandName").isJsonNull()) {
-        Brandname.validateJsonElement(jsonObj.get("brandName"));
+      if ((jsonObj.get("colour") != null && !jsonObj.get("colour").isJsonNull()) && !jsonObj.get("colour").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `colour` to be a primitive type in the JSON string but got `%s`", jsonObj.get("colour").toString()));
       }
-      // validate the optional field `brandId`
-      if (jsonObj.get("brandId") != null && !jsonObj.get("brandId").isJsonNull()) {
-        Brandid.validateJsonElement(jsonObj.get("brandId"));
+      if ((jsonObj.get("url") != null && !jsonObj.get("url").isJsonNull()) && !jsonObj.get("url").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("url").toString()));
       }
-      // validate the optional field `colour`
-      if (jsonObj.get("colour") != null && !jsonObj.get("colour").isJsonNull()) {
-        Colour.validateJsonElement(jsonObj.get("colour"));
-      }
-      // validate the optional field `colourWayId`
-      if (jsonObj.get("colourWayId") != null && !jsonObj.get("colourWayId").isJsonNull()) {
-        Colourwayid.validateJsonElement(jsonObj.get("colourWayId"));
-      }
-      // validate the optional field `price`
-      if (jsonObj.get("price") != null && !jsonObj.get("price").isJsonNull()) {
-        ProductPrice.validateJsonElement(jsonObj.get("price"));
-      }
-      // validate the optional field `url`
-      if (jsonObj.get("url") != null && !jsonObj.get("url").isJsonNull()) {
-        Url.validateJsonElement(jsonObj.get("url"));
-      }
-      // validate the optional field `imageUrl`
-      if (jsonObj.get("imageUrl") != null && !jsonObj.get("imageUrl").isJsonNull()) {
-        Imageurl.validateJsonElement(jsonObj.get("imageUrl"));
+      if ((jsonObj.get("imageUrl") != null && !jsonObj.get("imageUrl").isJsonNull()) && !jsonObj.get("imageUrl").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `imageUrl` to be a primitive type in the JSON string but got `%s`", jsonObj.get("imageUrl").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("additionalImageUrls") != null && !jsonObj.get("additionalImageUrls").isJsonNull() && !jsonObj.get("additionalImageUrls").isJsonArray()) {
@@ -818,29 +802,8 @@ public class Product {
       if (jsonObj.get("variants") != null && !jsonObj.get("variants").isJsonNull() && !jsonObj.get("variants").isJsonArray()) {
         throw new IllegalArgumentException(String.format("Expected the field `variants` to be an array in the JSON string but got `%s`", jsonObj.get("variants").toString()));
       }
-      // validate the optional field `isSellingFast`
-      if (jsonObj.get("isSellingFast") != null && !jsonObj.get("isSellingFast").isJsonNull()) {
-        Issellingfast.validateJsonElement(jsonObj.get("isSellingFast"));
-      }
-      // validate the optional field `isRestockingSoon`
-      if (jsonObj.get("isRestockingSoon") != null && !jsonObj.get("isRestockingSoon").isJsonNull()) {
-        Isrestockingsoon.validateJsonElement(jsonObj.get("isRestockingSoon"));
-      }
-      // validate the optional field `isInStock`
-      if (jsonObj.get("isInStock") != null && !jsonObj.get("isInStock").isJsonNull()) {
-        Isinstock.validateJsonElement(jsonObj.get("isInStock"));
-      }
-      // validate the optional field `gender`
-      if (jsonObj.get("gender") != null && !jsonObj.get("gender").isJsonNull()) {
-        Gender.validateJsonElement(jsonObj.get("gender"));
-      }
-      // validate the optional field `description`
-      if (jsonObj.get("description") != null && !jsonObj.get("description").isJsonNull()) {
-        Description1.validateJsonElement(jsonObj.get("description"));
-      }
-      // validate the optional field `ratings`
-      if (jsonObj.get("ratings") != null && !jsonObj.get("ratings").isJsonNull()) {
-        Ratings.validateJsonElement(jsonObj.get("ratings"));
+      if ((jsonObj.get("gender") != null && !jsonObj.get("gender").isJsonNull()) && !jsonObj.get("gender").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `gender` to be a primitive type in the JSON string but got `%s`", jsonObj.get("gender").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("breadcrumbs") != null && !jsonObj.get("breadcrumbs").isJsonNull() && !jsonObj.get("breadcrumbs").isJsonArray()) {

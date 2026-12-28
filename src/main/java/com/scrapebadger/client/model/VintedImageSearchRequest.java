@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -70,22 +69,22 @@ public class VintedImageSearchRequest {
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nullable
-  private Integer page = 1;
+  private Long page = 1l;
 
   public static final String SERIALIZED_NAME_PER_PAGE = "per_page";
   @SerializedName(SERIALIZED_NAME_PER_PAGE)
   @javax.annotation.Nullable
-  private Integer perPage = 20;
+  private Long perPage = 20l;
 
   public static final String SERIALIZED_NAME_PRICE_FROM = "price_from";
   @SerializedName(SERIALIZED_NAME_PRICE_FROM)
   @javax.annotation.Nullable
-  private BigDecimal priceFrom;
+  private Double priceFrom;
 
   public static final String SERIALIZED_NAME_PRICE_TO = "price_to";
   @SerializedName(SERIALIZED_NAME_PRICE_TO)
   @javax.annotation.Nullable
-  private BigDecimal priceTo;
+  private Double priceTo;
 
   public static final String SERIALIZED_NAME_BRAND_IDS = "brand_ids";
   @SerializedName(SERIALIZED_NAME_BRAND_IDS)
@@ -120,7 +119,7 @@ public class VintedImageSearchRequest {
   public static final String SERIALIZED_NAME_TIME = "time";
   @SerializedName(SERIALIZED_NAME_TIME)
   @javax.annotation.Nullable
-  private Integer time;
+  private Long time;
 
   public static final String SERIALIZED_NAME_SEARCH_SESSION_ID = "search_session_id";
   @SerializedName(SERIALIZED_NAME_SEARCH_SESSION_ID)
@@ -136,7 +135,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get imageUrl
+   * Public HTTP(S) image URL. Supply exactly one of image_url or image_base64.
    * @return imageUrl
    */
   @javax.annotation.Nullable
@@ -155,7 +154,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get imageBase64
+   * JPEG, PNG or WebP, at most 5 MiB decoded. Bare base64 or a data:image/...;base64 URL.
    * @return imageBase64
    */
   @javax.annotation.Nullable
@@ -187,7 +186,7 @@ public class VintedImageSearchRequest {
   }
 
 
-  public VintedImageSearchRequest page(@javax.annotation.Nullable Integer page) {
+  public VintedImageSearchRequest page(@javax.annotation.Nullable Long page) {
     this.page = page;
     return this;
   }
@@ -198,16 +197,16 @@ public class VintedImageSearchRequest {
    * @return page
    */
   @javax.annotation.Nullable
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nullable Integer page) {
+  public void setPage(@javax.annotation.Nullable Long page) {
     this.page = page;
   }
 
 
-  public VintedImageSearchRequest perPage(@javax.annotation.Nullable Integer perPage) {
+  public VintedImageSearchRequest perPage(@javax.annotation.Nullable Long perPage) {
     this.perPage = perPage;
     return this;
   }
@@ -219,16 +218,16 @@ public class VintedImageSearchRequest {
    * @return perPage
    */
   @javax.annotation.Nullable
-  public Integer getPerPage() {
+  public Long getPerPage() {
     return perPage;
   }
 
-  public void setPerPage(@javax.annotation.Nullable Integer perPage) {
+  public void setPerPage(@javax.annotation.Nullable Long perPage) {
     this.perPage = perPage;
   }
 
 
-  public VintedImageSearchRequest priceFrom(@javax.annotation.Nullable BigDecimal priceFrom) {
+  public VintedImageSearchRequest priceFrom(@javax.annotation.Nullable Double priceFrom) {
     this.priceFrom = priceFrom;
     return this;
   }
@@ -239,16 +238,16 @@ public class VintedImageSearchRequest {
    * @return priceFrom
    */
   @javax.annotation.Nullable
-  public BigDecimal getPriceFrom() {
+  public Double getPriceFrom() {
     return priceFrom;
   }
 
-  public void setPriceFrom(@javax.annotation.Nullable BigDecimal priceFrom) {
+  public void setPriceFrom(@javax.annotation.Nullable Double priceFrom) {
     this.priceFrom = priceFrom;
   }
 
 
-  public VintedImageSearchRequest priceTo(@javax.annotation.Nullable BigDecimal priceTo) {
+  public VintedImageSearchRequest priceTo(@javax.annotation.Nullable Double priceTo) {
     this.priceTo = priceTo;
     return this;
   }
@@ -259,11 +258,11 @@ public class VintedImageSearchRequest {
    * @return priceTo
    */
   @javax.annotation.Nullable
-  public BigDecimal getPriceTo() {
+  public Double getPriceTo() {
     return priceTo;
   }
 
-  public void setPriceTo(@javax.annotation.Nullable BigDecimal priceTo) {
+  public void setPriceTo(@javax.annotation.Nullable Double priceTo) {
     this.priceTo = priceTo;
   }
 
@@ -274,7 +273,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get brandIds
+   * Comma-separated brand IDs
    * @return brandIds
    */
   @javax.annotation.Nullable
@@ -293,7 +292,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get catalogIds
+   * Comma-separated category IDs
    * @return catalogIds
    */
   @javax.annotation.Nullable
@@ -312,7 +311,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get colorIds
+   * Comma-separated color IDs
    * @return colorIds
    */
   @javax.annotation.Nullable
@@ -331,7 +330,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get sizeIds
+   * Comma-separated size IDs
    * @return sizeIds
    */
   @javax.annotation.Nullable
@@ -350,7 +349,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get materialIds
+   * Comma-separated material IDs
    * @return materialIds
    */
   @javax.annotation.Nullable
@@ -369,7 +368,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get statusIds
+   * Comma-separated condition IDs
    * @return statusIds
    */
   @javax.annotation.Nullable
@@ -382,22 +381,22 @@ public class VintedImageSearchRequest {
   }
 
 
-  public VintedImageSearchRequest time(@javax.annotation.Nullable Integer time) {
+  public VintedImageSearchRequest time(@javax.annotation.Nullable Long time) {
     this.time = time;
     return this;
   }
 
   /**
-   * Get time
+   * Pagination time from the preceding page
    * minimum: 0
    * @return time
    */
   @javax.annotation.Nullable
-  public Integer getTime() {
+  public Long getTime() {
     return time;
   }
 
-  public void setTime(@javax.annotation.Nullable Integer time) {
+  public void setTime(@javax.annotation.Nullable Long time) {
     this.time = time;
   }
 
@@ -408,7 +407,7 @@ public class VintedImageSearchRequest {
   }
 
   /**
-   * Get searchSessionId
+   * Reuse across pages of one search
    * @return searchSessionId
    */
   @javax.annotation.Nullable
@@ -420,50 +419,6 @@ public class VintedImageSearchRequest {
     this.searchSessionId = searchSessionId;
   }
 
-  /**
-   * A container for additional, undeclared properties.
-   * This is a holder for any undeclared properties as specified with
-   * the 'additionalProperties' keyword in the OAS document.
-   */
-  private Map<String, Object> additionalProperties;
-
-  /**
-   * Set the additional (undeclared) property with the specified name and value.
-   * If the property does not already exist, create it otherwise replace it.
-   *
-   * @param key name of the property
-   * @param value value of the property
-   * @return the VintedImageSearchRequest instance itself
-   */
-  public VintedImageSearchRequest putAdditionalProperty(String key, Object value) {
-    if (this.additionalProperties == null) {
-        this.additionalProperties = new HashMap<String, Object>();
-    }
-    this.additionalProperties.put(key, value);
-    return this;
-  }
-
-  /**
-   * Return the additional (undeclared) property.
-   *
-   * @return a map of objects
-   */
-  public Map<String, Object> getAdditionalProperties() {
-    return additionalProperties;
-  }
-
-  /**
-   * Return the additional (undeclared) property with the specified name.
-   *
-   * @param key name of the property
-   * @return an object
-   */
-  public Object getAdditionalProperty(String key) {
-    if (this.additionalProperties == null) {
-        return null;
-    }
-    return this.additionalProperties.get(key);
-  }
 
 
   @Override
@@ -489,8 +444,7 @@ public class VintedImageSearchRequest {
         Objects.equals(this.materialIds, vintedImageSearchRequest.materialIds) &&
         Objects.equals(this.statusIds, vintedImageSearchRequest.statusIds) &&
         Objects.equals(this.time, vintedImageSearchRequest.time) &&
-        Objects.equals(this.searchSessionId, vintedImageSearchRequest.searchSessionId)&&
-        Objects.equals(this.additionalProperties, vintedImageSearchRequest.additionalProperties);
+        Objects.equals(this.searchSessionId, vintedImageSearchRequest.searchSessionId);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -499,7 +453,7 @@ public class VintedImageSearchRequest {
 
   @Override
   public int hashCode() {
-    return Objects.hash(imageUrl, imageBase64, market, page, perPage, priceFrom, priceTo, brandIds, catalogIds, colorIds, sizeIds, materialIds, statusIds, time, searchSessionId, additionalProperties);
+    return Objects.hash(imageUrl, imageBase64, market, page, perPage, priceFrom, priceTo, brandIds, catalogIds, colorIds, sizeIds, materialIds, statusIds, time, searchSessionId);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -528,7 +482,6 @@ public class VintedImageSearchRequest {
     sb.append("    statusIds: ").append(toIndentedString(statusIds)).append("\n");
     sb.append("    time: ").append(toIndentedString(time)).append("\n");
     sb.append("    searchSessionId: ").append(toIndentedString(searchSessionId)).append("\n");
-    sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -583,6 +536,14 @@ public class VintedImageSearchRequest {
           throw new IllegalArgumentException(String.format("The required field(s) %s in VintedImageSearchRequest is not found in the empty JSON string", VintedImageSearchRequest.openapiRequiredFields.toString()));
         }
       }
+
+      Set<Map.Entry<String, JsonElement>> entries = jsonElement.getAsJsonObject().entrySet();
+      // check to see if the JSON string contains additional fields
+      for (Map.Entry<String, JsonElement> entry : entries) {
+        if (!VintedImageSearchRequest.openapiFields.contains(entry.getKey())) {
+          throw new IllegalArgumentException(String.format("The field `%s` in the JSON string is not defined in the `VintedImageSearchRequest` properties. JSON: %s", entry.getKey(), jsonElement.toString()));
+        }
+      }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
       if ((jsonObj.get("image_url") != null && !jsonObj.get("image_url").isJsonNull()) && !jsonObj.get("image_url").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `image_url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("image_url").toString()));
@@ -631,28 +592,6 @@ public class VintedImageSearchRequest {
            @Override
            public void write(JsonWriter out, VintedImageSearchRequest value) throws IOException {
              JsonObject obj = thisAdapter.toJsonTree(value).getAsJsonObject();
-             obj.remove("additionalProperties");
-             // serialize additional properties
-             if (value.getAdditionalProperties() != null) {
-               for (Map.Entry<String, Object> entry : value.getAdditionalProperties().entrySet()) {
-                 if (entry.getValue() instanceof String)
-                   obj.addProperty(entry.getKey(), (String) entry.getValue());
-                 else if (entry.getValue() instanceof Number)
-                   obj.addProperty(entry.getKey(), (Number) entry.getValue());
-                 else if (entry.getValue() instanceof Boolean)
-                   obj.addProperty(entry.getKey(), (Boolean) entry.getValue());
-                 else if (entry.getValue() instanceof Character)
-                   obj.addProperty(entry.getKey(), (Character) entry.getValue());
-                 else {
-                   JsonElement jsonElement = gson.toJsonTree(entry.getValue());
-                   if (jsonElement.isJsonArray()) {
-                     obj.add(entry.getKey(), jsonElement.getAsJsonArray());
-                   } else {
-                     obj.add(entry.getKey(), jsonElement.getAsJsonObject());
-                   }
-                 }
-               }
-             }
              elementAdapter.write(out, obj);
            }
 
@@ -660,28 +599,7 @@ public class VintedImageSearchRequest {
            public VintedImageSearchRequest read(JsonReader in) throws IOException {
              JsonElement jsonElement = elementAdapter.read(in);
              validateJsonElement(jsonElement);
-             JsonObject jsonObj = jsonElement.getAsJsonObject();
-             // store additional fields in the deserialized instance
-             VintedImageSearchRequest instance = thisAdapter.fromJsonTree(jsonObj);
-             for (Map.Entry<String, JsonElement> entry : jsonObj.entrySet()) {
-               if (!openapiFields.contains(entry.getKey())) {
-                 if (entry.getValue().isJsonPrimitive()) { // primitive type
-                   if (entry.getValue().getAsJsonPrimitive().isString())
-                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsString());
-                   else if (entry.getValue().getAsJsonPrimitive().isNumber())
-                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsNumber());
-                   else if (entry.getValue().getAsJsonPrimitive().isBoolean())
-                     instance.putAdditionalProperty(entry.getKey(), entry.getValue().getAsBoolean());
-                   else
-                     throw new IllegalArgumentException(String.format("The field `%s` has unknown primitive type. Value: %s", entry.getKey(), entry.getValue().toString()));
-                 } else if (entry.getValue().isJsonArray()) {
-                     instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), List.class));
-                 } else { // JSON object
-                     instance.putAdditionalProperty(entry.getKey(), gson.fromJson(entry.getValue(), HashMap.class));
-                 }
-               }
-             }
-             return instance;
+             return thisAdapter.fromJsonTree(jsonElement);
            }
 
        }.nullSafe();

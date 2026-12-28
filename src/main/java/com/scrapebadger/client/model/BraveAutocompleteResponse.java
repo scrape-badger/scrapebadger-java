@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.BraveSuggestion;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -72,7 +71,7 @@ public class BraveAutocompleteResponse {
   public static final String SERIALIZED_NAME_RESULT_COUNT = "result_count";
   @SerializedName(SERIALIZED_NAME_RESULT_COUNT)
   @javax.annotation.Nonnull
-  private Integer resultCount;
+  private Long resultCount;
 
   public static final String SERIALIZED_NAME_SOURCE_URL = "source_url";
   @SerializedName(SERIALIZED_NAME_SOURCE_URL)
@@ -87,7 +86,7 @@ public class BraveAutocompleteResponse {
   public static final String SERIALIZED_NAME_FETCHED_UTC = "fetched_utc";
   @SerializedName(SERIALIZED_NAME_FETCHED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal fetchedUtc;
+  private Double fetchedUtc;
 
   public BraveAutocompleteResponse() {
   }
@@ -157,7 +156,7 @@ public class BraveAutocompleteResponse {
   }
 
 
-  public BraveAutocompleteResponse resultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public BraveAutocompleteResponse resultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
     return this;
   }
@@ -167,11 +166,11 @@ public class BraveAutocompleteResponse {
    * @return resultCount
    */
   @javax.annotation.Nonnull
-  public Integer getResultCount() {
+  public Long getResultCount() {
     return resultCount;
   }
 
-  public void setResultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public void setResultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
   }
 
@@ -214,7 +213,7 @@ public class BraveAutocompleteResponse {
   }
 
 
-  public BraveAutocompleteResponse fetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public BraveAutocompleteResponse fetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
     return this;
   }
@@ -224,11 +223,11 @@ public class BraveAutocompleteResponse {
    * @return fetchedUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getFetchedUtc() {
+  public Double getFetchedUtc() {
     return fetchedUtc;
   }
 
-  public void setFetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public void setFetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
   }
 

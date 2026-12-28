@@ -69,7 +69,7 @@ public class GitHubAchievement {
   public static final String SERIALIZED_NAME_COUNT = "count";
   @SerializedName(SERIALIZED_NAME_COUNT)
   @javax.annotation.Nullable
-  private Integer count;
+  private Long count;
 
   public GitHubAchievement() {
   }
@@ -131,7 +131,7 @@ public class GitHubAchievement {
   }
 
 
-  public GitHubAchievement count(@javax.annotation.Nullable Integer count) {
+  public GitHubAchievement count(@javax.annotation.Nullable Long count) {
     this.count = count;
     return this;
   }
@@ -141,11 +141,11 @@ public class GitHubAchievement {
    * @return count
    */
   @javax.annotation.Nullable
-  public Integer getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(@javax.annotation.Nullable Integer count) {
+  public void setCount(@javax.annotation.Nullable Long count) {
     this.count = count;
   }
 

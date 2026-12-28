@@ -8,13 +8,13 @@ Richer seller block carried on item detail.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **Integer** |  |  |
+|**id** | **Long** |  |  |
 |**login** | **String** |  |  [optional] |
 |**photoUrl** | **String** |  |  [optional] |
 |**business** | **Boolean** |  |  [optional] |
-|**feedbackCount** | **Integer** |  |  [optional] |
-|**feedbackReputation** | **BigDecimal** |  |  [optional] |
-|**itemCount** | **Integer** |  |  [optional] |
+|**feedbackCount** | **Long** |  |  [optional] |
+|**feedbackReputation** | **Double** |  |  [optional] |
+|**itemCount** | **Long** |  |  [optional] |
 |**location** | **String** |  |  [optional] |
 |**lastSeen** | **String** |  |  [optional] |
 |**badges** | **List&lt;String&gt;** |  |  [optional] |

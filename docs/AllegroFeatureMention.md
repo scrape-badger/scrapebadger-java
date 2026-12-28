@@ -8,8 +8,8 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**source** | **String** |  |  |
-|**start** | **Integer** |  |  |
-|**end** | **Integer** |  |  |
+|**start** | **Long** |  |  |
+|**end** | **Long** |  |  |
 
 
 

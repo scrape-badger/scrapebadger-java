@@ -26,7 +26,6 @@ import com.scrapebadger.client.model.AllegroRatingBucket;
 import com.scrapebadger.client.model.AllegroReview;
 import com.scrapebadger.client.model.AllegroShippingOption;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -110,12 +109,12 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nullable
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_RATING_COUNT = "rating_count";
   @SerializedName(SERIALIZED_NAME_RATING_COUNT)
   @javax.annotation.Nullable
-  private Integer ratingCount;
+  private Long ratingCount;
 
   public static final String SERIALIZED_NAME_PARAMETERS = "parameters";
   @SerializedName(SERIALIZED_NAME_PARAMETERS)
@@ -140,12 +139,12 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_BUYER_COUNT = "buyer_count";
   @SerializedName(SERIALIZED_NAME_BUYER_COUNT)
   @javax.annotation.Nullable
-  private Integer buyerCount;
+  private Long buyerCount;
 
   public static final String SERIALIZED_NAME_OFFER_COUNT = "offer_count";
   @SerializedName(SERIALIZED_NAME_OFFER_COUNT)
   @javax.annotation.Nullable
-  private Integer offerCount;
+  private Long offerCount;
 
   public static final String SERIALIZED_NAME_PRODUCT_OFFERS_URL = "product_offers_url";
   @SerializedName(SERIALIZED_NAME_PRODUCT_OFFERS_URL)
@@ -220,22 +219,22 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_SELLER_POSITIVE_COUNT_LAST_YEAR = "seller_positive_count_last_year";
   @SerializedName(SERIALIZED_NAME_SELLER_POSITIVE_COUNT_LAST_YEAR)
   @javax.annotation.Nullable
-  private Integer sellerPositiveCountLastYear;
+  private Long sellerPositiveCountLastYear;
 
   public static final String SERIALIZED_NAME_SELLER_NEGATIVE_COUNT_LAST_YEAR = "seller_negative_count_last_year";
   @SerializedName(SERIALIZED_NAME_SELLER_NEGATIVE_COUNT_LAST_YEAR)
   @javax.annotation.Nullable
-  private Integer sellerNegativeCountLastYear;
+  private Long sellerNegativeCountLastYear;
 
   public static final String SERIALIZED_NAME_SELLER_POSITIVE_PERCENT_LAST_YEAR = "seller_positive_percent_last_year";
   @SerializedName(SERIALIZED_NAME_SELLER_POSITIVE_PERCENT_LAST_YEAR)
   @javax.annotation.Nullable
-  private BigDecimal sellerPositivePercentLastYear;
+  private Double sellerPositivePercentLastYear;
 
   public static final String SERIALIZED_NAME_SELLER_NEGATIVE_PERCENT_LAST_YEAR = "seller_negative_percent_last_year";
   @SerializedName(SERIALIZED_NAME_SELLER_NEGATIVE_PERCENT_LAST_YEAR)
   @javax.annotation.Nullable
-  private BigDecimal sellerNegativePercentLastYear;
+  private Double sellerNegativePercentLastYear;
 
   public static final String SERIALIZED_NAME_STARTED_AT = "started_at";
   @SerializedName(SERIALIZED_NAME_STARTED_AT)
@@ -245,7 +244,7 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_STARTED_UTC = "started_utc";
   @SerializedName(SERIALIZED_NAME_STARTED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal startedUtc;
+  private Double startedUtc;
 
   public static final String SERIALIZED_NAME_ENDING_AT = "ending_at";
   @SerializedName(SERIALIZED_NAME_ENDING_AT)
@@ -255,7 +254,7 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_ENDING_UTC = "ending_utc";
   @SerializedName(SERIALIZED_NAME_ENDING_UTC)
   @javax.annotation.Nullable
-  private BigDecimal endingUtc;
+  private Double endingUtc;
 
   public static final String SERIALIZED_NAME_ENDED_AT = "ended_at";
   @SerializedName(SERIALIZED_NAME_ENDED_AT)
@@ -265,7 +264,7 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_ENDED_UTC = "ended_utc";
   @SerializedName(SERIALIZED_NAME_ENDED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal endedUtc;
+  private Double endedUtc;
 
   public static final String SERIALIZED_NAME_PRODUCT_NAME = "product_name";
   @SerializedName(SERIALIZED_NAME_PRODUCT_NAME)
@@ -355,7 +354,7 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_PURCHASE_LIMIT = "purchase_limit";
   @SerializedName(SERIALIZED_NAME_PURCHASE_LIMIT)
   @javax.annotation.Nullable
-  private Integer purchaseLimit;
+  private Long purchaseLimit;
 
   public static final String SERIALIZED_NAME_VERIFIED_INTERNATIONAL_SELLER = "verified_international_seller";
   @SerializedName(SERIALIZED_NAME_VERIFIED_INTERNATIONAL_SELLER)
@@ -370,12 +369,12 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public static final String SERIALIZED_NAME_DELETED_RATING_COUNT = "deleted_rating_count";
   @SerializedName(SERIALIZED_NAME_DELETED_RATING_COUNT)
   @javax.annotation.Nullable
-  private Integer deletedRatingCount;
+  private Long deletedRatingCount;
 
   public static final String SERIALIZED_NAME_RATING_DISTRIBUTION = "rating_distribution";
   @SerializedName(SERIALIZED_NAME_RATING_DISTRIBUTION)
@@ -445,12 +444,12 @@ public class AllegroDetail {
   public static final String SERIALIZED_NAME_STOCK = "stock";
   @SerializedName(SERIALIZED_NAME_STOCK)
   @javax.annotation.Nullable
-  private Integer stock;
+  private Long stock;
 
   public static final String SERIALIZED_NAME_RETURN_DAYS = "return_days";
   @SerializedName(SERIALIZED_NAME_RETURN_DAYS)
   @javax.annotation.Nullable
-  private Integer returnDays;
+  private Long returnDays;
 
   public static final String SERIALIZED_NAME_SELLER_RATING = "seller_rating";
   @SerializedName(SERIALIZED_NAME_SELLER_RATING)
@@ -636,7 +635,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail rating(@javax.annotation.Nullable BigDecimal rating) {
+  public AllegroDetail rating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
     return this;
   }
@@ -646,16 +645,16 @@ public class AllegroDetail {
    * @return rating
    */
   @javax.annotation.Nullable
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nullable BigDecimal rating) {
+  public void setRating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
   }
 
 
-  public AllegroDetail ratingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public AllegroDetail ratingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
     return this;
   }
@@ -665,11 +664,11 @@ public class AllegroDetail {
    * @return ratingCount
    */
   @javax.annotation.Nullable
-  public Integer getRatingCount() {
+  public Long getRatingCount() {
     return ratingCount;
   }
 
-  public void setRatingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public void setRatingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
   }
 
@@ -758,7 +757,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail buyerCount(@javax.annotation.Nullable Integer buyerCount) {
+  public AllegroDetail buyerCount(@javax.annotation.Nullable Long buyerCount) {
     this.buyerCount = buyerCount;
     return this;
   }
@@ -768,16 +767,16 @@ public class AllegroDetail {
    * @return buyerCount
    */
   @javax.annotation.Nullable
-  public Integer getBuyerCount() {
+  public Long getBuyerCount() {
     return buyerCount;
   }
 
-  public void setBuyerCount(@javax.annotation.Nullable Integer buyerCount) {
+  public void setBuyerCount(@javax.annotation.Nullable Long buyerCount) {
     this.buyerCount = buyerCount;
   }
 
 
-  public AllegroDetail offerCount(@javax.annotation.Nullable Integer offerCount) {
+  public AllegroDetail offerCount(@javax.annotation.Nullable Long offerCount) {
     this.offerCount = offerCount;
     return this;
   }
@@ -787,11 +786,11 @@ public class AllegroDetail {
    * @return offerCount
    */
   @javax.annotation.Nullable
-  public Integer getOfferCount() {
+  public Long getOfferCount() {
     return offerCount;
   }
 
-  public void setOfferCount(@javax.annotation.Nullable Integer offerCount) {
+  public void setOfferCount(@javax.annotation.Nullable Long offerCount) {
     this.offerCount = offerCount;
   }
 
@@ -1062,7 +1061,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail sellerPositiveCountLastYear(@javax.annotation.Nullable Integer sellerPositiveCountLastYear) {
+  public AllegroDetail sellerPositiveCountLastYear(@javax.annotation.Nullable Long sellerPositiveCountLastYear) {
     this.sellerPositiveCountLastYear = sellerPositiveCountLastYear;
     return this;
   }
@@ -1072,16 +1071,16 @@ public class AllegroDetail {
    * @return sellerPositiveCountLastYear
    */
   @javax.annotation.Nullable
-  public Integer getSellerPositiveCountLastYear() {
+  public Long getSellerPositiveCountLastYear() {
     return sellerPositiveCountLastYear;
   }
 
-  public void setSellerPositiveCountLastYear(@javax.annotation.Nullable Integer sellerPositiveCountLastYear) {
+  public void setSellerPositiveCountLastYear(@javax.annotation.Nullable Long sellerPositiveCountLastYear) {
     this.sellerPositiveCountLastYear = sellerPositiveCountLastYear;
   }
 
 
-  public AllegroDetail sellerNegativeCountLastYear(@javax.annotation.Nullable Integer sellerNegativeCountLastYear) {
+  public AllegroDetail sellerNegativeCountLastYear(@javax.annotation.Nullable Long sellerNegativeCountLastYear) {
     this.sellerNegativeCountLastYear = sellerNegativeCountLastYear;
     return this;
   }
@@ -1091,16 +1090,16 @@ public class AllegroDetail {
    * @return sellerNegativeCountLastYear
    */
   @javax.annotation.Nullable
-  public Integer getSellerNegativeCountLastYear() {
+  public Long getSellerNegativeCountLastYear() {
     return sellerNegativeCountLastYear;
   }
 
-  public void setSellerNegativeCountLastYear(@javax.annotation.Nullable Integer sellerNegativeCountLastYear) {
+  public void setSellerNegativeCountLastYear(@javax.annotation.Nullable Long sellerNegativeCountLastYear) {
     this.sellerNegativeCountLastYear = sellerNegativeCountLastYear;
   }
 
 
-  public AllegroDetail sellerPositivePercentLastYear(@javax.annotation.Nullable BigDecimal sellerPositivePercentLastYear) {
+  public AllegroDetail sellerPositivePercentLastYear(@javax.annotation.Nullable Double sellerPositivePercentLastYear) {
     this.sellerPositivePercentLastYear = sellerPositivePercentLastYear;
     return this;
   }
@@ -1110,16 +1109,16 @@ public class AllegroDetail {
    * @return sellerPositivePercentLastYear
    */
   @javax.annotation.Nullable
-  public BigDecimal getSellerPositivePercentLastYear() {
+  public Double getSellerPositivePercentLastYear() {
     return sellerPositivePercentLastYear;
   }
 
-  public void setSellerPositivePercentLastYear(@javax.annotation.Nullable BigDecimal sellerPositivePercentLastYear) {
+  public void setSellerPositivePercentLastYear(@javax.annotation.Nullable Double sellerPositivePercentLastYear) {
     this.sellerPositivePercentLastYear = sellerPositivePercentLastYear;
   }
 
 
-  public AllegroDetail sellerNegativePercentLastYear(@javax.annotation.Nullable BigDecimal sellerNegativePercentLastYear) {
+  public AllegroDetail sellerNegativePercentLastYear(@javax.annotation.Nullable Double sellerNegativePercentLastYear) {
     this.sellerNegativePercentLastYear = sellerNegativePercentLastYear;
     return this;
   }
@@ -1129,11 +1128,11 @@ public class AllegroDetail {
    * @return sellerNegativePercentLastYear
    */
   @javax.annotation.Nullable
-  public BigDecimal getSellerNegativePercentLastYear() {
+  public Double getSellerNegativePercentLastYear() {
     return sellerNegativePercentLastYear;
   }
 
-  public void setSellerNegativePercentLastYear(@javax.annotation.Nullable BigDecimal sellerNegativePercentLastYear) {
+  public void setSellerNegativePercentLastYear(@javax.annotation.Nullable Double sellerNegativePercentLastYear) {
     this.sellerNegativePercentLastYear = sellerNegativePercentLastYear;
   }
 
@@ -1157,7 +1156,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail startedUtc(@javax.annotation.Nullable BigDecimal startedUtc) {
+  public AllegroDetail startedUtc(@javax.annotation.Nullable Double startedUtc) {
     this.startedUtc = startedUtc;
     return this;
   }
@@ -1167,11 +1166,11 @@ public class AllegroDetail {
    * @return startedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getStartedUtc() {
+  public Double getStartedUtc() {
     return startedUtc;
   }
 
-  public void setStartedUtc(@javax.annotation.Nullable BigDecimal startedUtc) {
+  public void setStartedUtc(@javax.annotation.Nullable Double startedUtc) {
     this.startedUtc = startedUtc;
   }
 
@@ -1195,7 +1194,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail endingUtc(@javax.annotation.Nullable BigDecimal endingUtc) {
+  public AllegroDetail endingUtc(@javax.annotation.Nullable Double endingUtc) {
     this.endingUtc = endingUtc;
     return this;
   }
@@ -1205,11 +1204,11 @@ public class AllegroDetail {
    * @return endingUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getEndingUtc() {
+  public Double getEndingUtc() {
     return endingUtc;
   }
 
-  public void setEndingUtc(@javax.annotation.Nullable BigDecimal endingUtc) {
+  public void setEndingUtc(@javax.annotation.Nullable Double endingUtc) {
     this.endingUtc = endingUtc;
   }
 
@@ -1233,7 +1232,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail endedUtc(@javax.annotation.Nullable BigDecimal endedUtc) {
+  public AllegroDetail endedUtc(@javax.annotation.Nullable Double endedUtc) {
     this.endedUtc = endedUtc;
     return this;
   }
@@ -1243,11 +1242,11 @@ public class AllegroDetail {
    * @return endedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getEndedUtc() {
+  public Double getEndedUtc() {
     return endedUtc;
   }
 
-  public void setEndedUtc(@javax.annotation.Nullable BigDecimal endedUtc) {
+  public void setEndedUtc(@javax.annotation.Nullable Double endedUtc) {
     this.endedUtc = endedUtc;
   }
 
@@ -1599,7 +1598,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail purchaseLimit(@javax.annotation.Nullable Integer purchaseLimit) {
+  public AllegroDetail purchaseLimit(@javax.annotation.Nullable Long purchaseLimit) {
     this.purchaseLimit = purchaseLimit;
     return this;
   }
@@ -1609,11 +1608,11 @@ public class AllegroDetail {
    * @return purchaseLimit
    */
   @javax.annotation.Nullable
-  public Integer getPurchaseLimit() {
+  public Long getPurchaseLimit() {
     return purchaseLimit;
   }
 
-  public void setPurchaseLimit(@javax.annotation.Nullable Integer purchaseLimit) {
+  public void setPurchaseLimit(@javax.annotation.Nullable Long purchaseLimit) {
     this.purchaseLimit = purchaseLimit;
   }
 
@@ -1656,7 +1655,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail reviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public AllegroDetail reviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -1666,16 +1665,16 @@ public class AllegroDetail {
    * @return reviewCount
    */
   @javax.annotation.Nullable
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 
 
-  public AllegroDetail deletedRatingCount(@javax.annotation.Nullable Integer deletedRatingCount) {
+  public AllegroDetail deletedRatingCount(@javax.annotation.Nullable Long deletedRatingCount) {
     this.deletedRatingCount = deletedRatingCount;
     return this;
   }
@@ -1685,11 +1684,11 @@ public class AllegroDetail {
    * @return deletedRatingCount
    */
   @javax.annotation.Nullable
-  public Integer getDeletedRatingCount() {
+  public Long getDeletedRatingCount() {
     return deletedRatingCount;
   }
 
-  public void setDeletedRatingCount(@javax.annotation.Nullable Integer deletedRatingCount) {
+  public void setDeletedRatingCount(@javax.annotation.Nullable Long deletedRatingCount) {
     this.deletedRatingCount = deletedRatingCount;
   }
 
@@ -1973,7 +1972,7 @@ public class AllegroDetail {
   }
 
 
-  public AllegroDetail stock(@javax.annotation.Nullable Integer stock) {
+  public AllegroDetail stock(@javax.annotation.Nullable Long stock) {
     this.stock = stock;
     return this;
   }
@@ -1983,16 +1982,16 @@ public class AllegroDetail {
    * @return stock
    */
   @javax.annotation.Nullable
-  public Integer getStock() {
+  public Long getStock() {
     return stock;
   }
 
-  public void setStock(@javax.annotation.Nullable Integer stock) {
+  public void setStock(@javax.annotation.Nullable Long stock) {
     this.stock = stock;
   }
 
 
-  public AllegroDetail returnDays(@javax.annotation.Nullable Integer returnDays) {
+  public AllegroDetail returnDays(@javax.annotation.Nullable Long returnDays) {
     this.returnDays = returnDays;
     return this;
   }
@@ -2002,11 +2001,11 @@ public class AllegroDetail {
    * @return returnDays
    */
   @javax.annotation.Nullable
-  public Integer getReturnDays() {
+  public Long getReturnDays() {
     return returnDays;
   }
 
-  public void setReturnDays(@javax.annotation.Nullable Integer returnDays) {
+  public void setReturnDays(@javax.annotation.Nullable Long returnDays) {
     this.returnDays = returnDays;
   }
 

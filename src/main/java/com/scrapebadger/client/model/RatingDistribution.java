@@ -53,32 +53,32 @@ public class RatingDistribution {
   public static final String SERIALIZED_NAME_ONE = "one";
   @SerializedName(SERIALIZED_NAME_ONE)
   @javax.annotation.Nonnull
-  private Integer one;
+  private Long one;
 
   public static final String SERIALIZED_NAME_TWO = "two";
   @SerializedName(SERIALIZED_NAME_TWO)
   @javax.annotation.Nonnull
-  private Integer two;
+  private Long two;
 
   public static final String SERIALIZED_NAME_THREE = "three";
   @SerializedName(SERIALIZED_NAME_THREE)
   @javax.annotation.Nonnull
-  private Integer three;
+  private Long three;
 
   public static final String SERIALIZED_NAME_FOUR = "four";
   @SerializedName(SERIALIZED_NAME_FOUR)
   @javax.annotation.Nonnull
-  private Integer four;
+  private Long four;
 
   public static final String SERIALIZED_NAME_FIVE = "five";
   @SerializedName(SERIALIZED_NAME_FIVE)
   @javax.annotation.Nonnull
-  private Integer five;
+  private Long five;
 
   public RatingDistribution() {
   }
 
-  public RatingDistribution one(@javax.annotation.Nonnull Integer one) {
+  public RatingDistribution one(@javax.annotation.Nonnull Long one) {
     this.one = one;
     return this;
   }
@@ -88,16 +88,16 @@ public class RatingDistribution {
    * @return one
    */
   @javax.annotation.Nonnull
-  public Integer getOne() {
+  public Long getOne() {
     return one;
   }
 
-  public void setOne(@javax.annotation.Nonnull Integer one) {
+  public void setOne(@javax.annotation.Nonnull Long one) {
     this.one = one;
   }
 
 
-  public RatingDistribution two(@javax.annotation.Nonnull Integer two) {
+  public RatingDistribution two(@javax.annotation.Nonnull Long two) {
     this.two = two;
     return this;
   }
@@ -107,16 +107,16 @@ public class RatingDistribution {
    * @return two
    */
   @javax.annotation.Nonnull
-  public Integer getTwo() {
+  public Long getTwo() {
     return two;
   }
 
-  public void setTwo(@javax.annotation.Nonnull Integer two) {
+  public void setTwo(@javax.annotation.Nonnull Long two) {
     this.two = two;
   }
 
 
-  public RatingDistribution three(@javax.annotation.Nonnull Integer three) {
+  public RatingDistribution three(@javax.annotation.Nonnull Long three) {
     this.three = three;
     return this;
   }
@@ -126,16 +126,16 @@ public class RatingDistribution {
    * @return three
    */
   @javax.annotation.Nonnull
-  public Integer getThree() {
+  public Long getThree() {
     return three;
   }
 
-  public void setThree(@javax.annotation.Nonnull Integer three) {
+  public void setThree(@javax.annotation.Nonnull Long three) {
     this.three = three;
   }
 
 
-  public RatingDistribution four(@javax.annotation.Nonnull Integer four) {
+  public RatingDistribution four(@javax.annotation.Nonnull Long four) {
     this.four = four;
     return this;
   }
@@ -145,16 +145,16 @@ public class RatingDistribution {
    * @return four
    */
   @javax.annotation.Nonnull
-  public Integer getFour() {
+  public Long getFour() {
     return four;
   }
 
-  public void setFour(@javax.annotation.Nonnull Integer four) {
+  public void setFour(@javax.annotation.Nonnull Long four) {
     this.four = four;
   }
 
 
-  public RatingDistribution five(@javax.annotation.Nonnull Integer five) {
+  public RatingDistribution five(@javax.annotation.Nonnull Long five) {
     this.five = five;
     return this;
   }
@@ -164,11 +164,11 @@ public class RatingDistribution {
    * @return five
    */
   @javax.annotation.Nonnull
-  public Integer getFive() {
+  public Long getFive() {
     return five;
   }
 
-  public void setFive(@javax.annotation.Nonnull Integer five) {
+  public void setFive(@javax.annotation.Nonnull Long five) {
     this.five = five;
   }
 

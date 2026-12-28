@@ -69,7 +69,7 @@ public class AutoScout24ListingResponse {
   public static final String SERIALIZED_NAME_LATENCY_MS = "latency_ms";
   @SerializedName(SERIALIZED_NAME_LATENCY_MS)
   @javax.annotation.Nonnull
-  private Integer latencyMs;
+  private Long latencyMs;
 
   public AutoScout24ListingResponse() {
   }
@@ -131,7 +131,7 @@ public class AutoScout24ListingResponse {
   }
 
 
-  public AutoScout24ListingResponse latencyMs(@javax.annotation.Nonnull Integer latencyMs) {
+  public AutoScout24ListingResponse latencyMs(@javax.annotation.Nonnull Long latencyMs) {
     this.latencyMs = latencyMs;
     return this;
   }
@@ -141,11 +141,11 @@ public class AutoScout24ListingResponse {
    * @return latencyMs
    */
   @javax.annotation.Nonnull
-  public Integer getLatencyMs() {
+  public Long getLatencyMs() {
     return latencyMs;
   }
 
-  public void setLatencyMs(@javax.annotation.Nonnull Integer latencyMs) {
+  public void setLatencyMs(@javax.annotation.Nonnull Long latencyMs) {
     this.latencyMs = latencyMs;
   }
 

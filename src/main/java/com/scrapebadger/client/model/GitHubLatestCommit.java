@@ -22,7 +22,7 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.GitHubCommitActor;
 import com.scrapebadger.client.model.GitHubCommitChecks;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -89,22 +89,22 @@ public class GitHubLatestCommit {
   public static final String SERIALIZED_NAME_COMMITTED_AT = "committed_at";
   @SerializedName(SERIALIZED_NAME_COMMITTED_AT)
   @javax.annotation.Nullable
-  private String committedAt;
+  private OffsetDateTime committedAt;
 
   public static final String SERIALIZED_NAME_COMMITTED_UTC = "committed_utc";
   @SerializedName(SERIALIZED_NAME_COMMITTED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal committedUtc;
+  private Double committedUtc;
 
   public static final String SERIALIZED_NAME_PUSHED_AT = "pushed_at";
   @SerializedName(SERIALIZED_NAME_PUSHED_AT)
   @javax.annotation.Nullable
-  private String pushedAt;
+  private OffsetDateTime pushedAt;
 
   public static final String SERIALIZED_NAME_PUSHED_UTC = "pushed_utc";
   @SerializedName(SERIALIZED_NAME_PUSHED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal pushedUtc;
+  private Double pushedUtc;
 
   public static final String SERIALIZED_NAME_AUTHORS = "authors";
   @SerializedName(SERIALIZED_NAME_AUTHORS)
@@ -248,7 +248,7 @@ public class GitHubLatestCommit {
   }
 
 
-  public GitHubLatestCommit committedAt(@javax.annotation.Nullable String committedAt) {
+  public GitHubLatestCommit committedAt(@javax.annotation.Nullable OffsetDateTime committedAt) {
     this.committedAt = committedAt;
     return this;
   }
@@ -258,16 +258,16 @@ public class GitHubLatestCommit {
    * @return committedAt
    */
   @javax.annotation.Nullable
-  public String getCommittedAt() {
+  public OffsetDateTime getCommittedAt() {
     return committedAt;
   }
 
-  public void setCommittedAt(@javax.annotation.Nullable String committedAt) {
+  public void setCommittedAt(@javax.annotation.Nullable OffsetDateTime committedAt) {
     this.committedAt = committedAt;
   }
 
 
-  public GitHubLatestCommit committedUtc(@javax.annotation.Nullable BigDecimal committedUtc) {
+  public GitHubLatestCommit committedUtc(@javax.annotation.Nullable Double committedUtc) {
     this.committedUtc = committedUtc;
     return this;
   }
@@ -277,16 +277,16 @@ public class GitHubLatestCommit {
    * @return committedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCommittedUtc() {
+  public Double getCommittedUtc() {
     return committedUtc;
   }
 
-  public void setCommittedUtc(@javax.annotation.Nullable BigDecimal committedUtc) {
+  public void setCommittedUtc(@javax.annotation.Nullable Double committedUtc) {
     this.committedUtc = committedUtc;
   }
 
 
-  public GitHubLatestCommit pushedAt(@javax.annotation.Nullable String pushedAt) {
+  public GitHubLatestCommit pushedAt(@javax.annotation.Nullable OffsetDateTime pushedAt) {
     this.pushedAt = pushedAt;
     return this;
   }
@@ -296,16 +296,16 @@ public class GitHubLatestCommit {
    * @return pushedAt
    */
   @javax.annotation.Nullable
-  public String getPushedAt() {
+  public OffsetDateTime getPushedAt() {
     return pushedAt;
   }
 
-  public void setPushedAt(@javax.annotation.Nullable String pushedAt) {
+  public void setPushedAt(@javax.annotation.Nullable OffsetDateTime pushedAt) {
     this.pushedAt = pushedAt;
   }
 
 
-  public GitHubLatestCommit pushedUtc(@javax.annotation.Nullable BigDecimal pushedUtc) {
+  public GitHubLatestCommit pushedUtc(@javax.annotation.Nullable Double pushedUtc) {
     this.pushedUtc = pushedUtc;
     return this;
   }
@@ -315,11 +315,11 @@ public class GitHubLatestCommit {
    * @return pushedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getPushedUtc() {
+  public Double getPushedUtc() {
     return pushedUtc;
   }
 
-  public void setPushedUtc(@javax.annotation.Nullable BigDecimal pushedUtc) {
+  public void setPushedUtc(@javax.annotation.Nullable Double pushedUtc) {
     this.pushedUtc = pushedUtc;
   }
 
@@ -617,12 +617,6 @@ public class GitHubLatestCommit {
       }
       if ((jsonObj.get("body_html") != null && !jsonObj.get("body_html").isJsonNull()) && !jsonObj.get("body_html").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `body_html` to be a primitive type in the JSON string but got `%s`", jsonObj.get("body_html").toString()));
-      }
-      if ((jsonObj.get("committed_at") != null && !jsonObj.get("committed_at").isJsonNull()) && !jsonObj.get("committed_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `committed_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("committed_at").toString()));
-      }
-      if ((jsonObj.get("pushed_at") != null && !jsonObj.get("pushed_at").isJsonNull()) && !jsonObj.get("pushed_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `pushed_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("pushed_at").toString()));
       }
       // ensure the optional json data is an array if present
       if (jsonObj.get("authors") != null && !jsonObj.get("authors").isJsonNull() && !jsonObj.get("authors").isJsonArray()) {

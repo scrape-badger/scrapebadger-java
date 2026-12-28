@@ -8,9 +8,9 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**name** | **String** |  |  |
-|**percentage** | **BigDecimal** |  |  [optional] |
+|**percentage** | **Double** |  |  [optional] |
 |**color** | **String** |  |  [optional] |
-|**bytes** | **Integer** |  |  [optional] |
+|**bytes** | **Long** |  |  [optional] |
 
 
 

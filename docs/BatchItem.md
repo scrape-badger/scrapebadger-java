@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**method** | [**MethodEnum**](#MethodEnum) |  |  [optional] |
 |**path** | **String** |  |  |
-|**query** | [**Map&lt;String, BatchItemQueryValue&gt;**](BatchItemQueryValue.md) |  |  [optional] |
+|**query** | **Map&lt;String, Object&gt;** |  |  [optional] |
 
 
 

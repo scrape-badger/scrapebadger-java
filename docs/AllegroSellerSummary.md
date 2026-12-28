@@ -12,19 +12,19 @@
 |**login** | **String** |  |  |
 |**company** | **Boolean** |  |  |
 |**superSeller** | **Boolean** |  |  |
-|**recommended** | **Integer** |  |  |
-|**notRecommended** | **Integer** |  |  |
-|**uniqueRecommended** | **Integer** |  |  |
-|**uniqueNotRecommended** | **Integer** |  |  |
-|**recommendedPercent** | **BigDecimal** |  |  |
-|**received** | **Integer** |  |  |
-|**removed** | **Integer** |  |  |
-|**removedByAdmin** | **Integer** |  |  |
-|**removedByBuyer** | **Integer** |  |  |
-|**removedAfterCompensation** | **Integer** |  |  |
-|**excluded** | **Integer** |  |  |
+|**recommended** | **Long** |  |  |
+|**notRecommended** | **Long** |  |  |
+|**uniqueRecommended** | **Long** |  |  |
+|**uniqueNotRecommended** | **Long** |  |  |
+|**recommendedPercent** | **Double** |  |  |
+|**received** | **Long** |  |  |
+|**removed** | **Long** |  |  |
+|**removedByAdmin** | **Long** |  |  |
+|**removedByBuyer** | **Long** |  |  |
+|**removedAfterCompensation** | **Long** |  |  |
+|**excluded** | **Long** |  |  |
 |**createdAt** | **String** |  |  |
-|**createdUtc** | **BigDecimal** |  |  |
+|**createdUtc** | **Double** |  |  |
 
 
 

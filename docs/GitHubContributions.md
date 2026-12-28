@@ -7,17 +7,17 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**total** | **Integer** |  |  |
+|**total** | **Long** |  |  |
 |**calendar** | **List&lt;GitHubCalendarDay&gt;** |  |  |
 |**from** | **LocalDate** |  |  |
 |**to** | **LocalDate** |  |  |
 |**activityOverview** | **GitHubActivityOverview** |  |  [optional] |
 |**activity** | **List&lt;GitHubActivityBlock&gt;** |  |  [optional] |
-|**privateContributions** | **Integer** |  |  [optional] |
+|**privateContributions** | **Long** |  |  [optional] |
 |**activityFrom** | **String** |  |  [optional] |
 |**activityTo** | **String** |  |  [optional] |
 |**previousActivityUrl** | **String** |  |  [optional] |
-|**years** | **List&lt;Integer&gt;** |  |  [optional] |
+|**years** | **List&lt;Long&gt;** |  |  [optional] |
 
 
 

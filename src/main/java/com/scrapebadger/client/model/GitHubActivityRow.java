@@ -21,7 +21,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.GitHubTextLink;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -63,7 +63,7 @@ public class GitHubActivityRow {
   public static final String SERIALIZED_NAME_COUNT = "count";
   @SerializedName(SERIALIZED_NAME_COUNT)
   @javax.annotation.Nullable
-  private Integer count;
+  private Long count;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -93,12 +93,12 @@ public class GitHubActivityRow {
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
   @javax.annotation.Nullable
-  private String createdAt;
+  private OffsetDateTime createdAt;
 
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public GitHubActivityRow() {
   }
@@ -122,7 +122,7 @@ public class GitHubActivityRow {
   }
 
 
-  public GitHubActivityRow count(@javax.annotation.Nullable Integer count) {
+  public GitHubActivityRow count(@javax.annotation.Nullable Long count) {
     this.count = count;
     return this;
   }
@@ -132,11 +132,11 @@ public class GitHubActivityRow {
    * @return count
    */
   @javax.annotation.Nullable
-  public Integer getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(@javax.annotation.Nullable Integer count) {
+  public void setCount(@javax.annotation.Nullable Long count) {
     this.count = count;
   }
 
@@ -244,7 +244,7 @@ public class GitHubActivityRow {
   }
 
 
-  public GitHubActivityRow createdAt(@javax.annotation.Nullable String createdAt) {
+  public GitHubActivityRow createdAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
     return this;
   }
@@ -254,16 +254,16 @@ public class GitHubActivityRow {
    * @return createdAt
    */
   @javax.annotation.Nullable
-  public String getCreatedAt() {
+  public OffsetDateTime getCreatedAt() {
     return createdAt;
   }
 
-  public void setCreatedAt(@javax.annotation.Nullable String createdAt) {
+  public void setCreatedAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
   }
 
 
-  public GitHubActivityRow createdUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public GitHubActivityRow createdUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -273,11 +273,11 @@ public class GitHubActivityRow {
    * @return createdUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 
@@ -453,9 +453,6 @@ public class GitHubActivityRow {
       // ensure the optional json data is an array if present
       if (jsonObj.get("links") != null && !jsonObj.get("links").isJsonNull() && !jsonObj.get("links").isJsonArray()) {
         throw new IllegalArgumentException(String.format("Expected the field `links` to be an array in the JSON string but got `%s`", jsonObj.get("links").toString()));
-      }
-      if ((jsonObj.get("created_at") != null && !jsonObj.get("created_at").isJsonNull()) && !jsonObj.get("created_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `created_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("created_at").toString()));
       }
   }
 

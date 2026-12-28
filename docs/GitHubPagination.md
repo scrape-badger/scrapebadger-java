@@ -8,11 +8,11 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**hasNext** | **Boolean** |  |  |
-|**page** | **Integer** |  |  [optional] |
-|**nextPage** | **Integer** |  |  [optional] |
-|**nextPageToken** | **String** |  |  [optional] |
-|**total** | **Integer** |  |  [optional] |
-|**pageCount** | **Integer** |  |  [optional] |
+|**page** | **Long** |  |  [optional] |
+|**nextPage** | **Long** |  |  [optional] |
+|**nextPageToken** | **String** | Opaque cursor for the stars tab only. |  [optional] |
+|**total** | **Long** |  |  [optional] |
+|**pageCount** | **Long** |  |  [optional] |
 
 
 

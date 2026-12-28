@@ -100,7 +100,7 @@ public class BatchRequest {
   }
 
   /**
-   * Get callbackUrl
+   * Webhook for every item.
    * @return callbackUrl
    */
   @javax.annotation.Nullable

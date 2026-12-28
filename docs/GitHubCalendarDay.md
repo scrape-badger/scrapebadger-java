@@ -8,8 +8,8 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**date** | **LocalDate** |  |  |
-|**count** | **Integer** |  |  |
-|**level** | **Integer** |  |  |
+|**count** | **Long** |  |  |
+|**level** | **Long** |  |  |
 
 
 

@@ -68,7 +68,7 @@ public class GitHubRepositoryFunding {
   public static final String SERIALIZED_NAME_SPONSORABLE_COUNT = "sponsorable_count";
   @SerializedName(SERIALIZED_NAME_SPONSORABLE_COUNT)
   @javax.annotation.Nullable
-  private Integer sponsorableCount;
+  private Long sponsorableCount;
 
   public static final String SERIALIZED_NAME_SPONSORS_LINK = "sponsors_link";
   @SerializedName(SERIALIZED_NAME_SPONSORS_LINK)
@@ -132,7 +132,7 @@ public class GitHubRepositoryFunding {
   }
 
 
-  public GitHubRepositoryFunding sponsorableCount(@javax.annotation.Nullable Integer sponsorableCount) {
+  public GitHubRepositoryFunding sponsorableCount(@javax.annotation.Nullable Long sponsorableCount) {
     this.sponsorableCount = sponsorableCount;
     return this;
   }
@@ -142,11 +142,11 @@ public class GitHubRepositoryFunding {
    * @return sponsorableCount
    */
   @javax.annotation.Nullable
-  public Integer getSponsorableCount() {
+  public Long getSponsorableCount() {
     return sponsorableCount;
   }
 
-  public void setSponsorableCount(@javax.annotation.Nullable Integer sponsorableCount) {
+  public void setSponsorableCount(@javax.annotation.Nullable Long sponsorableCount) {
     this.sponsorableCount = sponsorableCount;
   }
 

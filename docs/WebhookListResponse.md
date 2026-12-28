@@ -9,7 +9,7 @@ List of webhooks.
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**webhooks** | [**List&lt;WebhookListItem&gt;**](WebhookListItem.md) |  |  |
-|**total** | **Integer** |  |  |
+|**total** | **Long** |  |  |
 
 
 

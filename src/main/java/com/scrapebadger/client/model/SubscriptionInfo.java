@@ -95,7 +95,7 @@ public class SubscriptionInfo {
   public static final String SERIALIZED_NAME_MONTHLY_CREDITS = "monthly_credits";
   @SerializedName(SERIALIZED_NAME_MONTHLY_CREDITS)
   @javax.annotation.Nullable
-  private Integer monthlyCredits = 0;
+  private Long monthlyCredits = 0l;
 
   public static final String SERIALIZED_NAME_PENDING_PLAN_CODE = "pending_plan_code";
   @SerializedName(SERIALIZED_NAME_PENDING_PLAN_CODE)
@@ -267,7 +267,7 @@ public class SubscriptionInfo {
   }
 
 
-  public SubscriptionInfo monthlyCredits(@javax.annotation.Nullable Integer monthlyCredits) {
+  public SubscriptionInfo monthlyCredits(@javax.annotation.Nullable Long monthlyCredits) {
     this.monthlyCredits = monthlyCredits;
     return this;
   }
@@ -277,11 +277,11 @@ public class SubscriptionInfo {
    * @return monthlyCredits
    */
   @javax.annotation.Nullable
-  public Integer getMonthlyCredits() {
+  public Long getMonthlyCredits() {
     return monthlyCredits;
   }
 
-  public void setMonthlyCredits(@javax.annotation.Nullable Integer monthlyCredits) {
+  public void setMonthlyCredits(@javax.annotation.Nullable Long monthlyCredits) {
     this.monthlyCredits = monthlyCredits;
   }
 

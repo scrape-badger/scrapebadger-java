@@ -101,12 +101,12 @@ public class GitHubProfileResponse {
   public static final String SERIALIZED_NAME_ADDITIONAL_SPONSORS_COUNT = "additional_sponsors_count";
   @SerializedName(SERIALIZED_NAME_ADDITIONAL_SPONSORS_COUNT)
   @javax.annotation.Nullable
-  private Integer additionalSponsorsCount;
+  private Long additionalSponsorsCount;
 
   public static final String SERIALIZED_NAME_ADDITIONAL_SPONSORING_COUNT = "additional_sponsoring_count";
   @SerializedName(SERIALIZED_NAME_ADDITIONAL_SPONSORING_COUNT)
   @javax.annotation.Nullable
-  private Integer additionalSponsoringCount;
+  private Long additionalSponsoringCount;
 
   public static final String SERIALIZED_NAME_ACHIEVEMENTS = "achievements";
   @SerializedName(SERIALIZED_NAME_ACHIEVEMENTS)
@@ -339,7 +339,7 @@ public class GitHubProfileResponse {
   }
 
 
-  public GitHubProfileResponse additionalSponsorsCount(@javax.annotation.Nullable Integer additionalSponsorsCount) {
+  public GitHubProfileResponse additionalSponsorsCount(@javax.annotation.Nullable Long additionalSponsorsCount) {
     this.additionalSponsorsCount = additionalSponsorsCount;
     return this;
   }
@@ -349,16 +349,16 @@ public class GitHubProfileResponse {
    * @return additionalSponsorsCount
    */
   @javax.annotation.Nullable
-  public Integer getAdditionalSponsorsCount() {
+  public Long getAdditionalSponsorsCount() {
     return additionalSponsorsCount;
   }
 
-  public void setAdditionalSponsorsCount(@javax.annotation.Nullable Integer additionalSponsorsCount) {
+  public void setAdditionalSponsorsCount(@javax.annotation.Nullable Long additionalSponsorsCount) {
     this.additionalSponsorsCount = additionalSponsorsCount;
   }
 
 
-  public GitHubProfileResponse additionalSponsoringCount(@javax.annotation.Nullable Integer additionalSponsoringCount) {
+  public GitHubProfileResponse additionalSponsoringCount(@javax.annotation.Nullable Long additionalSponsoringCount) {
     this.additionalSponsoringCount = additionalSponsoringCount;
     return this;
   }
@@ -368,11 +368,11 @@ public class GitHubProfileResponse {
    * @return additionalSponsoringCount
    */
   @javax.annotation.Nullable
-  public Integer getAdditionalSponsoringCount() {
+  public Long getAdditionalSponsoringCount() {
     return additionalSponsoringCount;
   }
 
-  public void setAdditionalSponsoringCount(@javax.annotation.Nullable Integer additionalSponsoringCount) {
+  public void setAdditionalSponsoringCount(@javax.annotation.Nullable Long additionalSponsoringCount) {
     this.additionalSponsoringCount = additionalSponsoringCount;
   }
 
@@ -437,7 +437,7 @@ public class GitHubProfileResponse {
   }
 
   /**
-   * Get contributions
+   * Public user overview only; omitted for organizations and other tabs.
    * @return contributions
    */
   @javax.annotation.Nullable

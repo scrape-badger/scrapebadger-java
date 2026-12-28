@@ -62,7 +62,7 @@ public class GoogleResolveResponse {
   public static final String SERIALIZED_NAME_RETRY_AFTER_SECONDS = "retry_after_seconds";
   @SerializedName(SERIALIZED_NAME_RETRY_AFTER_SECONDS)
   @javax.annotation.Nullable
-  private Integer retryAfterSeconds;
+  private Long retryAfterSeconds;
 
   public GoogleResolveResponse() {
   }
@@ -94,21 +94,21 @@ public class GoogleResolveResponse {
   }
 
 
-  public GoogleResolveResponse retryAfterSeconds(@javax.annotation.Nullable Integer retryAfterSeconds) {
+  public GoogleResolveResponse retryAfterSeconds(@javax.annotation.Nullable Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
     return this;
   }
 
   /**
-   * Get retryAfterSeconds
+   * The smallest &#x60;retry_after_seconds&#x60; among the rows that are not ready. Null when every row is resolved or failed.
    * @return retryAfterSeconds
    */
   @javax.annotation.Nullable
-  public Integer getRetryAfterSeconds() {
+  public Long getRetryAfterSeconds() {
     return retryAfterSeconds;
   }
 
-  public void setRetryAfterSeconds(@javax.annotation.Nullable Integer retryAfterSeconds) {
+  public void setRetryAfterSeconds(@javax.annotation.Nullable Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
   }
 

@@ -53,7 +53,7 @@ public class GitHubReadmeHeading {
   public static final String SERIALIZED_NAME_LEVEL = "level";
   @SerializedName(SERIALIZED_NAME_LEVEL)
   @javax.annotation.Nonnull
-  private Integer level;
+  private Long level;
 
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)
@@ -68,7 +68,7 @@ public class GitHubReadmeHeading {
   public GitHubReadmeHeading() {
   }
 
-  public GitHubReadmeHeading level(@javax.annotation.Nonnull Integer level) {
+  public GitHubReadmeHeading level(@javax.annotation.Nonnull Long level) {
     this.level = level;
     return this;
   }
@@ -78,11 +78,11 @@ public class GitHubReadmeHeading {
    * @return level
    */
   @javax.annotation.Nonnull
-  public Integer getLevel() {
+  public Long getLevel() {
     return level;
   }
 
-  public void setLevel(@javax.annotation.Nonnull Integer level) {
+  public void setLevel(@javax.annotation.Nonnull Long level) {
     this.level = level;
   }
 

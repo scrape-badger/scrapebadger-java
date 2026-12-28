@@ -53,7 +53,7 @@ public class TrustpilotApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         BusinessResponse response = api.trustpilotGetBusiness(domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -70,7 +70,7 @@ public class TrustpilotApiTest {
     @Test
     public void trustpilotGetBusinessReviewsTest() throws ApiException {
         String domain = null;
-        Integer page = null;
+        Long page = null;
         String stars = null;
         String languages = null;
         String sort = null;
@@ -83,7 +83,7 @@ public class TrustpilotApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         ReviewsResponse response = api.trustpilotGetBusinessReviews(domain, page, stars, languages, sort, date, verified, replies, search, topics, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -101,7 +101,7 @@ public class TrustpilotApiTest {
     public void trustpilotGetCategoryBusinessesTest() throws ApiException {
         String categoryId = null;
         String country = null;
-        Integer page = null;
+        Long page = null;
         String sort = null;
         String minStars = null;
         Boolean claimed = null;
@@ -109,7 +109,7 @@ public class TrustpilotApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         CategoryResponse response = api.trustpilotGetCategoryBusinesses(categoryId, country, page, sort, minStars, claimed, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -130,7 +130,7 @@ public class TrustpilotApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         ReviewResponse response = api.trustpilotGetReview(reviewId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -150,7 +150,7 @@ public class TrustpilotApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         CategoriesResponse response = api.trustpilotListCategories(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -168,13 +168,13 @@ public class TrustpilotApiTest {
     public void trustpilotSearchBusinessesTest() throws ApiException {
         String query = null;
         String country = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         PortalApiRoutersV1TrustpilotSearchResponse response = api.trustpilotSearchBusinesses(query, country, page, pageSize, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

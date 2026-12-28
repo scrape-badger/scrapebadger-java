@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**languages** | **String** |  |  |
-|**stars** | **List&lt;Integer&gt;** |  |  |
+|**stars** | **List&lt;Long&gt;** |  |  |
 |**date** | **String** |  |  [optional] |
 |**sort** | **String** |  |  |
 |**verified** | **Boolean** |  |  |

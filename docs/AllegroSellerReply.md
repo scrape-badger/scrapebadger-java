@@ -12,7 +12,7 @@
 |**translatedText** | **String** |  |  |
 |**translationLanguage** | **String** |  |  |
 |**createdAt** | **String** |  |  |
-|**createdUtc** | **BigDecimal** |  |  |
+|**createdUtc** | **Double** |  |  |
 
 
 

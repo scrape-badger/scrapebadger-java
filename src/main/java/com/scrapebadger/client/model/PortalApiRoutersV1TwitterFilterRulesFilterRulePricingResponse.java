@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 
 import com.google.gson.Gson;
@@ -54,17 +53,17 @@ public class PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse {
   public static final String SERIALIZED_NAME_CREDITS_PER_EMPTY_CALL = "credits_per_empty_call";
   @SerializedName(SERIALIZED_NAME_CREDITS_PER_EMPTY_CALL)
   @javax.annotation.Nonnull
-  private BigDecimal creditsPerEmptyCall;
+  private Double creditsPerEmptyCall;
 
   public static final String SERIALIZED_NAME_CREDITS_PER_TWEET_RETURNED = "credits_per_tweet_returned";
   @SerializedName(SERIALIZED_NAME_CREDITS_PER_TWEET_RETURNED)
   @javax.annotation.Nonnull
-  private BigDecimal creditsPerTweetReturned;
+  private Double creditsPerTweetReturned;
 
   public PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse() {
   }
 
-  public PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse creditsPerEmptyCall(@javax.annotation.Nonnull BigDecimal creditsPerEmptyCall) {
+  public PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse creditsPerEmptyCall(@javax.annotation.Nonnull Double creditsPerEmptyCall) {
     this.creditsPerEmptyCall = creditsPerEmptyCall;
     return this;
   }
@@ -74,16 +73,16 @@ public class PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse {
    * @return creditsPerEmptyCall
    */
   @javax.annotation.Nonnull
-  public BigDecimal getCreditsPerEmptyCall() {
+  public Double getCreditsPerEmptyCall() {
     return creditsPerEmptyCall;
   }
 
-  public void setCreditsPerEmptyCall(@javax.annotation.Nonnull BigDecimal creditsPerEmptyCall) {
+  public void setCreditsPerEmptyCall(@javax.annotation.Nonnull Double creditsPerEmptyCall) {
     this.creditsPerEmptyCall = creditsPerEmptyCall;
   }
 
 
-  public PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse creditsPerTweetReturned(@javax.annotation.Nonnull BigDecimal creditsPerTweetReturned) {
+  public PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse creditsPerTweetReturned(@javax.annotation.Nonnull Double creditsPerTweetReturned) {
     this.creditsPerTweetReturned = creditsPerTweetReturned;
     return this;
   }
@@ -93,11 +92,11 @@ public class PortalApiRoutersV1TwitterFilterRulesFilterRulePricingResponse {
    * @return creditsPerTweetReturned
    */
   @javax.annotation.Nonnull
-  public BigDecimal getCreditsPerTweetReturned() {
+  public Double getCreditsPerTweetReturned() {
     return creditsPerTweetReturned;
   }
 
-  public void setCreditsPerTweetReturned(@javax.annotation.Nonnull BigDecimal creditsPerTweetReturned) {
+  public void setCreditsPerTweetReturned(@javax.annotation.Nonnull Double creditsPerTweetReturned) {
     this.creditsPerTweetReturned = creditsPerTweetReturned;
   }
 

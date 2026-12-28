@@ -64,7 +64,7 @@ public class GitHubNamedLink {
   public static final String SERIALIZED_NAME_REPOSITORY_COUNT = "repository_count";
   @SerializedName(SERIALIZED_NAME_REPOSITORY_COUNT)
   @javax.annotation.Nullable
-  private Integer repositoryCount;
+  private Long repositoryCount;
 
   public GitHubNamedLink() {
   }
@@ -107,22 +107,22 @@ public class GitHubNamedLink {
   }
 
 
-  public GitHubNamedLink repositoryCount(@javax.annotation.Nullable Integer repositoryCount) {
+  public GitHubNamedLink repositoryCount(@javax.annotation.Nullable Long repositoryCount) {
     this.repositoryCount = repositoryCount;
     return this;
   }
 
   /**
-   * Get repositoryCount
+   * Star lists only: how many repositories the list holds.
    * minimum: 0
    * @return repositoryCount
    */
   @javax.annotation.Nullable
-  public Integer getRepositoryCount() {
+  public Long getRepositoryCount() {
     return repositoryCount;
   }
 
-  public void setRepositoryCount(@javax.annotation.Nullable Integer repositoryCount) {
+  public void setRepositoryCount(@javax.annotation.Nullable Long repositoryCount) {
     this.repositoryCount = repositoryCount;
   }
 

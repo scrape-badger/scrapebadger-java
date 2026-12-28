@@ -22,7 +22,6 @@ import com.scrapebadger.client.model.Category;
 import com.scrapebadger.client.model.Location;
 import com.scrapebadger.client.model.RecentReview;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

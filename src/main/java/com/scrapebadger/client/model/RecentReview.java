@@ -59,7 +59,7 @@ public class RecentReview {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nonnull
-  private Integer rating;
+  private Long rating;
 
   public static final String SERIALIZED_NAME_TEXT = "text";
   @SerializedName(SERIALIZED_NAME_TEXT)
@@ -98,7 +98,7 @@ public class RecentReview {
   }
 
 
-  public RecentReview rating(@javax.annotation.Nonnull Integer rating) {
+  public RecentReview rating(@javax.annotation.Nonnull Long rating) {
     this.rating = rating;
     return this;
   }
@@ -108,11 +108,11 @@ public class RecentReview {
    * @return rating
    */
   @javax.annotation.Nonnull
-  public Integer getRating() {
+  public Long getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nonnull Integer rating) {
+  public void setRating(@javax.annotation.Nonnull Long rating) {
     this.rating = rating;
   }
 

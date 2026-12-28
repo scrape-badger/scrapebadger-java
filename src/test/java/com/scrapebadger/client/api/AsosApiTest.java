@@ -15,7 +15,6 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import com.scrapebadger.client.model.PortalApiRoutersV1AsosSearchResponse;
 import com.scrapebadger.client.model.ProductResponse;
@@ -46,7 +45,7 @@ public class AsosApiTest {
      */
     @Test
     public void asosGetProductDetailTest() throws ApiException {
-        Integer productId = null;
+        Long productId = null;
         String market = null;
         String store = null;
         String country = null;
@@ -56,7 +55,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         ProductResponse response = api.asosGetProductDetail(productId, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -82,7 +81,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         StockResponse response = api.asosGetStockAndPrices(productIds, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -108,7 +107,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.asosListCategories(gender, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -126,7 +125,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.asosListMarkets(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -143,7 +142,7 @@ public class AsosApiTest {
     @Test
     public void asosListSearchFiltersTest() throws ApiException {
         String query = null;
-        Integer categoryId = null;
+        Long categoryId = null;
         String market = null;
         String store = null;
         String country = null;
@@ -153,7 +152,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.asosListSearchFilters(query, categoryId, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -170,15 +169,15 @@ public class AsosApiTest {
     @Test
     public void asosSearchProductsTest() throws ApiException {
         String query = null;
-        Integer categoryId = null;
-        Integer offset = null;
-        Integer limit = null;
+        Long categoryId = null;
+        Long offset = null;
+        Long limit = null;
         String sort = null;
         String brand = null;
         String colour = null;
         String size = null;
-        BigDecimal minPrice = null;
-        BigDecimal maxPrice = null;
+        Double minPrice = null;
+        Double maxPrice = null;
         String market = null;
         String store = null;
         String country = null;
@@ -188,7 +187,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         PortalApiRoutersV1AsosSearchResponse response = api.asosSearchProducts(query, categoryId, offset, limit, sort, brand, colour, size, minPrice, maxPrice, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -214,7 +213,7 @@ public class AsosApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.asosSearchSuggestions(query, market, store, country, currency, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

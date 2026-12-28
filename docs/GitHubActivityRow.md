@@ -8,14 +8,14 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**text** | **String** |  |  |
-|**count** | **Integer** |  |  [optional] |
+|**count** | **Long** |  |  [optional] |
 |**title** | **String** |  |  [optional] |
 |**link** | **String** |  |  [optional] |
 |**repository** | **String** |  |  [optional] |
 |**repositoryLink** | **String** |  |  [optional] |
 |**links** | **List&lt;GitHubTextLink&gt;** |  |  [optional] |
-|**createdAt** | **String** |  |  [optional] |
-|**createdUtc** | **BigDecimal** |  |  [optional] |
+|**createdAt** | **OffsetDateTime** |  |  [optional] |
+|**createdUtc** | **Double** |  |  [optional] |
 
 
 

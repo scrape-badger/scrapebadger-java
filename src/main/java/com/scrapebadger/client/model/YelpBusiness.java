@@ -22,7 +22,6 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.YelpCategory;
 import com.scrapebadger.client.model.YelpHours;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -59,7 +58,7 @@ public class YelpBusiness {
   public static final String SERIALIZED_NAME_POSITION = "position";
   @SerializedName(SERIALIZED_NAME_POSITION)
   @javax.annotation.Nonnull
-  private Integer position;
+  private Long position;
 
   public static final String SERIALIZED_NAME_IS_AD = "is_ad";
   @SerializedName(SERIALIZED_NAME_IS_AD)
@@ -89,12 +88,12 @@ public class YelpBusiness {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nullable
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public static final String SERIALIZED_NAME_PRICE = "price";
   @SerializedName(SERIALIZED_NAME_PRICE)
@@ -104,7 +103,7 @@ public class YelpBusiness {
   public static final String SERIALIZED_NAME_PRICE_LEVEL = "price_level";
   @SerializedName(SERIALIZED_NAME_PRICE_LEVEL)
   @javax.annotation.Nullable
-  private Integer priceLevel;
+  private Long priceLevel;
 
   public static final String SERIALIZED_NAME_CATEGORIES = "categories";
   @SerializedName(SERIALIZED_NAME_CATEGORIES)
@@ -194,7 +193,7 @@ public class YelpBusiness {
   public YelpBusiness() {
   }
 
-  public YelpBusiness position(@javax.annotation.Nonnull Integer position) {
+  public YelpBusiness position(@javax.annotation.Nonnull Long position) {
     this.position = position;
     return this;
   }
@@ -204,11 +203,11 @@ public class YelpBusiness {
    * @return position
    */
   @javax.annotation.Nonnull
-  public Integer getPosition() {
+  public Long getPosition() {
     return position;
   }
 
-  public void setPosition(@javax.annotation.Nonnull Integer position) {
+  public void setPosition(@javax.annotation.Nonnull Long position) {
     this.position = position;
   }
 
@@ -308,7 +307,7 @@ public class YelpBusiness {
   }
 
 
-  public YelpBusiness rating(@javax.annotation.Nullable BigDecimal rating) {
+  public YelpBusiness rating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
     return this;
   }
@@ -318,16 +317,16 @@ public class YelpBusiness {
    * @return rating
    */
   @javax.annotation.Nullable
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nullable BigDecimal rating) {
+  public void setRating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
   }
 
 
-  public YelpBusiness reviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public YelpBusiness reviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -337,11 +336,11 @@ public class YelpBusiness {
    * @return reviewCount
    */
   @javax.annotation.Nullable
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 
@@ -352,7 +351,7 @@ public class YelpBusiness {
   }
 
   /**
-   * Get price
+   * Price symbols as shown, e.g. $$.
    * @return price
    */
   @javax.annotation.Nullable
@@ -365,7 +364,7 @@ public class YelpBusiness {
   }
 
 
-  public YelpBusiness priceLevel(@javax.annotation.Nullable Integer priceLevel) {
+  public YelpBusiness priceLevel(@javax.annotation.Nullable Long priceLevel) {
     this.priceLevel = priceLevel;
     return this;
   }
@@ -375,11 +374,11 @@ public class YelpBusiness {
    * @return priceLevel
    */
   @javax.annotation.Nullable
-  public Integer getPriceLevel() {
+  public Long getPriceLevel() {
     return priceLevel;
   }
 
-  public void setPriceLevel(@javax.annotation.Nullable Integer priceLevel) {
+  public void setPriceLevel(@javax.annotation.Nullable Long priceLevel) {
     this.priceLevel = priceLevel;
   }
 
@@ -444,7 +443,7 @@ public class YelpBusiness {
   }
 
   /**
-   * Get address
+   * Street line as shown on the card.
    * @return address
    */
   @javax.annotation.Nullable
@@ -482,7 +481,7 @@ public class YelpBusiness {
   }
 
   /**
-   * Get phone
+   * Shown on sponsored cards only.
    * @return phone
    */
   @javax.annotation.Nullable
@@ -547,7 +546,7 @@ public class YelpBusiness {
   }
 
   /**
-   * Get snippet
+   * Short excerpt, not a full review.
    * @return snippet
    */
   @javax.annotation.Nullable
@@ -750,7 +749,7 @@ public class YelpBusiness {
   }
 
   /**
-   * Get adPlacement
+   * Ads only: Yelp&#39;s ad slot.
    * @return adPlacement
    */
   @javax.annotation.Nullable

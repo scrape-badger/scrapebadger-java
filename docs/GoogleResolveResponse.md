@@ -8,7 +8,7 @@
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**results** | **List&lt;GoogleResolveRow&gt;** | One row for each result sent, in the order sent. |  |
-|**retryAfterSeconds** | **Integer** |  |  [optional] |
+|**retryAfterSeconds** | **Long** | The smallest &#x60;retry_after_seconds&#x60; among the rows that are not ready. Null when every row is resolved or failed. |  [optional] |
 
 
 

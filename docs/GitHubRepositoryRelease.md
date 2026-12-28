@@ -10,8 +10,8 @@
 |**name** | **String** |  |  |
 |**link** | **String** |  |  |
 |**tag** | **String** |  |  [optional] |
-|**publishedAt** | **String** |  |  [optional] |
-|**publishedUtc** | **BigDecimal** |  |  [optional] |
+|**publishedAt** | **OffsetDateTime** |  |  [optional] |
+|**publishedUtc** | **Double** |  |  [optional] |
 
 
 

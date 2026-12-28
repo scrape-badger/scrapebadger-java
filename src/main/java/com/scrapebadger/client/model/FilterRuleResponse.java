@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.time.OffsetDateTime;
 import java.util.Arrays;
 
@@ -70,12 +69,12 @@ public class FilterRuleResponse {
   public static final String SERIALIZED_NAME_INTERVAL_SECONDS = "interval_seconds";
   @SerializedName(SERIALIZED_NAME_INTERVAL_SECONDS)
   @javax.annotation.Nonnull
-  private BigDecimal intervalSeconds;
+  private Double intervalSeconds;
 
   public static final String SERIALIZED_NAME_MAX_RESULTS_PER_POLL = "max_results_per_poll";
   @SerializedName(SERIALIZED_NAME_MAX_RESULTS_PER_POLL)
   @javax.annotation.Nonnull
-  private Integer maxResultsPerPoll;
+  private Long maxResultsPerPoll;
 
   public static final String SERIALIZED_NAME_STATUS = "status";
   @SerializedName(SERIALIZED_NAME_STATUS)
@@ -100,7 +99,7 @@ public class FilterRuleResponse {
   public static final String SERIALIZED_NAME_TOTAL_CREDITS_BURNED = "total_credits_burned";
   @SerializedName(SERIALIZED_NAME_TOTAL_CREDITS_BURNED)
   @javax.annotation.Nonnull
-  private BigDecimal totalCreditsBurned;
+  private Double totalCreditsBurned;
 
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
@@ -172,7 +171,7 @@ public class FilterRuleResponse {
   }
 
 
-  public FilterRuleResponse intervalSeconds(@javax.annotation.Nonnull BigDecimal intervalSeconds) {
+  public FilterRuleResponse intervalSeconds(@javax.annotation.Nonnull Double intervalSeconds) {
     this.intervalSeconds = intervalSeconds;
     return this;
   }
@@ -182,16 +181,16 @@ public class FilterRuleResponse {
    * @return intervalSeconds
    */
   @javax.annotation.Nonnull
-  public BigDecimal getIntervalSeconds() {
+  public Double getIntervalSeconds() {
     return intervalSeconds;
   }
 
-  public void setIntervalSeconds(@javax.annotation.Nonnull BigDecimal intervalSeconds) {
+  public void setIntervalSeconds(@javax.annotation.Nonnull Double intervalSeconds) {
     this.intervalSeconds = intervalSeconds;
   }
 
 
-  public FilterRuleResponse maxResultsPerPoll(@javax.annotation.Nonnull Integer maxResultsPerPoll) {
+  public FilterRuleResponse maxResultsPerPoll(@javax.annotation.Nonnull Long maxResultsPerPoll) {
     this.maxResultsPerPoll = maxResultsPerPoll;
     return this;
   }
@@ -201,11 +200,11 @@ public class FilterRuleResponse {
    * @return maxResultsPerPoll
    */
   @javax.annotation.Nonnull
-  public Integer getMaxResultsPerPoll() {
+  public Long getMaxResultsPerPoll() {
     return maxResultsPerPoll;
   }
 
-  public void setMaxResultsPerPoll(@javax.annotation.Nonnull Integer maxResultsPerPoll) {
+  public void setMaxResultsPerPoll(@javax.annotation.Nonnull Long maxResultsPerPoll) {
     this.maxResultsPerPoll = maxResultsPerPoll;
   }
 
@@ -286,7 +285,7 @@ public class FilterRuleResponse {
   }
 
 
-  public FilterRuleResponse totalCreditsBurned(@javax.annotation.Nonnull BigDecimal totalCreditsBurned) {
+  public FilterRuleResponse totalCreditsBurned(@javax.annotation.Nonnull Double totalCreditsBurned) {
     this.totalCreditsBurned = totalCreditsBurned;
     return this;
   }
@@ -296,11 +295,11 @@ public class FilterRuleResponse {
    * @return totalCreditsBurned
    */
   @javax.annotation.Nonnull
-  public BigDecimal getTotalCreditsBurned() {
+  public Double getTotalCreditsBurned() {
     return totalCreditsBurned;
   }
 
-  public void setTotalCreditsBurned(@javax.annotation.Nonnull BigDecimal totalCreditsBurned) {
+  public void setTotalCreditsBurned(@javax.annotation.Nonnull Double totalCreditsBurned) {
     this.totalCreditsBurned = totalCreditsBurned;
   }
 

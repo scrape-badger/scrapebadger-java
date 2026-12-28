@@ -52,18 +52,18 @@ import com.scrapebadger.client.JSON;
 public class AccountWebhookDeliveries403Response {
   public static final String SERIALIZED_NAME_ERROR = "error";
   @SerializedName(SERIALIZED_NAME_ERROR)
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   private String error;
 
   public static final String SERIALIZED_NAME_DETAIL = "detail";
   @SerializedName(SERIALIZED_NAME_DETAIL)
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   private String detail;
 
   public AccountWebhookDeliveries403Response() {
   }
 
-  public AccountWebhookDeliveries403Response error(@javax.annotation.Nullable String error) {
+  public AccountWebhookDeliveries403Response error(@javax.annotation.Nonnull String error) {
     this.error = error;
     return this;
   }
@@ -72,17 +72,17 @@ public class AccountWebhookDeliveries403Response {
    * Get error
    * @return error
    */
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   public String getError() {
     return error;
   }
 
-  public void setError(@javax.annotation.Nullable String error) {
+  public void setError(@javax.annotation.Nonnull String error) {
     this.error = error;
   }
 
 
-  public AccountWebhookDeliveries403Response detail(@javax.annotation.Nullable String detail) {
+  public AccountWebhookDeliveries403Response detail(@javax.annotation.Nonnull String detail) {
     this.detail = detail;
     return this;
   }
@@ -91,12 +91,12 @@ public class AccountWebhookDeliveries403Response {
    * Get detail
    * @return detail
    */
-  @javax.annotation.Nullable
+  @javax.annotation.Nonnull
   public String getDetail() {
     return detail;
   }
 
-  public void setDetail(@javax.annotation.Nullable String detail) {
+  public void setDetail(@javax.annotation.Nonnull String detail) {
     this.detail = detail;
   }
 
@@ -185,10 +185,10 @@ public class AccountWebhookDeliveries403Response {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      if ((jsonObj.get("error") != null && !jsonObj.get("error").isJsonNull()) && !jsonObj.get("error").isJsonPrimitive()) {
+      if (!jsonObj.get("error").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `error` to be a primitive type in the JSON string but got `%s`", jsonObj.get("error").toString()));
       }
-      if ((jsonObj.get("detail") != null && !jsonObj.get("detail").isJsonNull()) && !jsonObj.get("detail").isJsonPrimitive()) {
+      if (!jsonObj.get("detail").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `detail` to be a primitive type in the JSON string but got `%s`", jsonObj.get("detail").toString()));
       }
   }

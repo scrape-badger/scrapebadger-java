@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**market** | **String** |  |  |
 |**products** | **List&lt;StockProduct&gt;** |  |  |
-|**missingProductIds** | **List&lt;Integer&gt;** |  |  [optional] |
+|**missingProductIds** | **List&lt;Long&gt;** |  |  [optional] |
 
 
 

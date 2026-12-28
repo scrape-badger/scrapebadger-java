@@ -8,12 +8,12 @@ One item photo.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **Integer** |  |  |
+|**id** | **Long** |  |  |
 |**url** | **String** |  |  |
 |**dominantColor** | **String** |  |  [optional] |
 |**isMain** | **Boolean** |  |  [optional] |
-|**width** | **Integer** |  |  [optional] |
-|**height** | **Integer** |  |  [optional] |
+|**width** | **Long** |  |  [optional] |
+|**height** | **Long** |  |  [optional] |
 |**fullSizeUrl** | **String** |  |  [optional] |
 
 

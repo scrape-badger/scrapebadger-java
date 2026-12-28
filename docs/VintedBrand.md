@@ -8,11 +8,11 @@ A brand, as the brand search returns it.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **Integer** |  |  |
+|**id** | **Long** |  |  |
 |**title** | **String** |  |  |
 |**slug** | **String** |  |  |
-|**itemCount** | **Integer** |  |  [optional] |
-|**favouriteCount** | **Integer** |  |  [optional] |
+|**itemCount** | **Long** |  |  [optional] |
+|**favouriteCount** | **Long** |  |  [optional] |
 |**isLuxury** | **Boolean** |  |  [optional] |
 |**url** | **String** |  |  [optional] |
 

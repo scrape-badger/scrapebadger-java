@@ -60,7 +60,7 @@ public class GitHubContributions {
   public static final String SERIALIZED_NAME_TOTAL = "total";
   @SerializedName(SERIALIZED_NAME_TOTAL)
   @javax.annotation.Nonnull
-  private Integer total;
+  private Long total;
 
   public static final String SERIALIZED_NAME_CALENDAR = "calendar";
   @SerializedName(SERIALIZED_NAME_CALENDAR)
@@ -90,7 +90,7 @@ public class GitHubContributions {
   public static final String SERIALIZED_NAME_PRIVATE_CONTRIBUTIONS = "private_contributions";
   @SerializedName(SERIALIZED_NAME_PRIVATE_CONTRIBUTIONS)
   @javax.annotation.Nullable
-  private Integer privateContributions;
+  private Long privateContributions;
 
   public static final String SERIALIZED_NAME_ACTIVITY_FROM = "activity_from";
   @SerializedName(SERIALIZED_NAME_ACTIVITY_FROM)
@@ -110,12 +110,12 @@ public class GitHubContributions {
   public static final String SERIALIZED_NAME_YEARS = "years";
   @SerializedName(SERIALIZED_NAME_YEARS)
   @javax.annotation.Nullable
-  private List<Integer> years;
+  private List<Long> years;
 
   public GitHubContributions() {
   }
 
-  public GitHubContributions total(@javax.annotation.Nonnull Integer total) {
+  public GitHubContributions total(@javax.annotation.Nonnull Long total) {
     this.total = total;
     return this;
   }
@@ -125,11 +125,11 @@ public class GitHubContributions {
    * @return total
    */
   @javax.annotation.Nonnull
-  public Integer getTotal() {
+  public Long getTotal() {
     return total;
   }
 
-  public void setTotal(@javax.annotation.Nonnull Integer total) {
+  public void setTotal(@javax.annotation.Nonnull Long total) {
     this.total = total;
   }
 
@@ -245,7 +245,7 @@ public class GitHubContributions {
   }
 
 
-  public GitHubContributions privateContributions(@javax.annotation.Nullable Integer privateContributions) {
+  public GitHubContributions privateContributions(@javax.annotation.Nullable Long privateContributions) {
     this.privateContributions = privateContributions;
     return this;
   }
@@ -255,11 +255,11 @@ public class GitHubContributions {
    * @return privateContributions
    */
   @javax.annotation.Nullable
-  public Integer getPrivateContributions() {
+  public Long getPrivateContributions() {
     return privateContributions;
   }
 
-  public void setPrivateContributions(@javax.annotation.Nullable Integer privateContributions) {
+  public void setPrivateContributions(@javax.annotation.Nullable Long privateContributions) {
     this.privateContributions = privateContributions;
   }
 
@@ -321,12 +321,12 @@ public class GitHubContributions {
   }
 
 
-  public GitHubContributions years(@javax.annotation.Nullable List<Integer> years) {
+  public GitHubContributions years(@javax.annotation.Nullable List<Long> years) {
     this.years = years;
     return this;
   }
 
-  public GitHubContributions addYearsItem(Integer yearsItem) {
+  public GitHubContributions addYearsItem(Long yearsItem) {
     if (this.years == null) {
       this.years = new ArrayList<>();
     }
@@ -339,11 +339,11 @@ public class GitHubContributions {
    * @return years
    */
   @javax.annotation.Nullable
-  public List<Integer> getYears() {
+  public List<Long> getYears() {
     return years;
   }
 
-  public void setYears(@javax.annotation.Nullable List<Integer> years) {
+  public void setYears(@javax.annotation.Nullable List<Long> years) {
     this.years = years;
   }
 

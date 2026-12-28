@@ -7,13 +7,13 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**variantId** | **Integer** |  |  [optional] |
-|**id** | **Integer** |  |  [optional] |
+|**variantId** | **Long** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**size** | **String** |  |  [optional] |
 |**brandSize** | **String** |  |  [optional] |
-|**sizeId** | **Integer** |  |  [optional] |
+|**sizeId** | **Long** |  |  [optional] |
 |**colour** | **String** |  |  [optional] |
-|**colourWayId** | **Integer** |  |  [optional] |
+|**colourWayId** | **Long** |  |  [optional] |
 |**sku** | **String** |  |  [optional] |
 |**isAvailable** | **Boolean** |  |  [optional] |
 |**isInStock** | **Boolean** |  |  [optional] |

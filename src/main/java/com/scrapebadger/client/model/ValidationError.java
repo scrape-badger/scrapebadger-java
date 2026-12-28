@@ -19,7 +19,6 @@ import com.google.gson.annotations.JsonAdapter;
 import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
-import com.scrapebadger.client.model.ValidationErrorLocInner;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -56,7 +55,7 @@ public class ValidationError {
   public static final String SERIALIZED_NAME_LOC = "loc";
   @SerializedName(SERIALIZED_NAME_LOC)
   @javax.annotation.Nonnull
-  private List<ValidationErrorLocInner> loc = new ArrayList<>();
+  private List<Object> loc = new ArrayList<>();
 
   public static final String SERIALIZED_NAME_MSG = "msg";
   @SerializedName(SERIALIZED_NAME_MSG)
@@ -71,12 +70,12 @@ public class ValidationError {
   public ValidationError() {
   }
 
-  public ValidationError loc(@javax.annotation.Nonnull List<ValidationErrorLocInner> loc) {
+  public ValidationError loc(@javax.annotation.Nonnull List<Object> loc) {
     this.loc = loc;
     return this;
   }
 
-  public ValidationError addLocItem(ValidationErrorLocInner locItem) {
+  public ValidationError addLocItem(Object locItem) {
     if (this.loc == null) {
       this.loc = new ArrayList<>();
     }
@@ -89,11 +88,11 @@ public class ValidationError {
    * @return loc
    */
   @javax.annotation.Nonnull
-  public List<ValidationErrorLocInner> getLoc() {
+  public List<Object> getLoc() {
     return loc;
   }
 
-  public void setLoc(@javax.annotation.Nonnull List<ValidationErrorLocInner> loc) {
+  public void setLoc(@javax.annotation.Nonnull List<Object> loc) {
     this.loc = loc;
   }
 
@@ -224,16 +223,12 @@ public class ValidationError {
         }
       }
         JsonObject jsonObj = jsonElement.getAsJsonObject();
-      // ensure the json data is an array
-      if (!jsonObj.get("loc").isJsonArray()) {
+      // ensure the required json array is present
+      if (jsonObj.get("loc") == null) {
+        throw new IllegalArgumentException("Expected the field `linkedContent` to be an array in the JSON string but got `null`");
+      } else if (!jsonObj.get("loc").isJsonArray()) {
         throw new IllegalArgumentException(String.format("Expected the field `loc` to be an array in the JSON string but got `%s`", jsonObj.get("loc").toString()));
       }
-
-      JsonArray jsonArrayloc = jsonObj.getAsJsonArray("loc");
-      // validate the required field `loc` (array)
-      for (int i = 0; i < jsonArrayloc.size(); i++) {
-        ValidationErrorLocInner.validateJsonElement(jsonArrayloc.get(i));
-      };
       if (!jsonObj.get("msg").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `msg` to be a primitive type in the JSON string but got `%s`", jsonObj.get("msg").toString()));
       }

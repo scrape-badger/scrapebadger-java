@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**name** | **String** |  |  |
 |**link** | **String** |  |  |
-|**repositoryCount** | **Integer** |  |  [optional] |
+|**repositoryCount** | **Long** | Star lists only: how many repositories the list holds. |  [optional] |
 
 
 

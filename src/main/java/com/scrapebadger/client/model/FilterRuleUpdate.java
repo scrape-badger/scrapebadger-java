@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -65,12 +64,12 @@ public class FilterRuleUpdate {
   public static final String SERIALIZED_NAME_INTERVAL_SECONDS = "interval_seconds";
   @SerializedName(SERIALIZED_NAME_INTERVAL_SECONDS)
   @javax.annotation.Nullable
-  private BigDecimal intervalSeconds;
+  private Double intervalSeconds;
 
   public static final String SERIALIZED_NAME_MAX_RESULTS_PER_POLL = "max_results_per_poll";
   @SerializedName(SERIALIZED_NAME_MAX_RESULTS_PER_POLL)
   @javax.annotation.Nullable
-  private Integer maxResultsPerPoll;
+  private Long maxResultsPerPoll;
 
   public static final String SERIALIZED_NAME_STATUS = "status";
   @SerializedName(SERIALIZED_NAME_STATUS)
@@ -128,7 +127,7 @@ public class FilterRuleUpdate {
   }
 
 
-  public FilterRuleUpdate intervalSeconds(@javax.annotation.Nullable BigDecimal intervalSeconds) {
+  public FilterRuleUpdate intervalSeconds(@javax.annotation.Nullable Double intervalSeconds) {
     this.intervalSeconds = intervalSeconds;
     return this;
   }
@@ -140,16 +139,16 @@ public class FilterRuleUpdate {
    * @return intervalSeconds
    */
   @javax.annotation.Nullable
-  public BigDecimal getIntervalSeconds() {
+  public Double getIntervalSeconds() {
     return intervalSeconds;
   }
 
-  public void setIntervalSeconds(@javax.annotation.Nullable BigDecimal intervalSeconds) {
+  public void setIntervalSeconds(@javax.annotation.Nullable Double intervalSeconds) {
     this.intervalSeconds = intervalSeconds;
   }
 
 
-  public FilterRuleUpdate maxResultsPerPoll(@javax.annotation.Nullable Integer maxResultsPerPoll) {
+  public FilterRuleUpdate maxResultsPerPoll(@javax.annotation.Nullable Long maxResultsPerPoll) {
     this.maxResultsPerPoll = maxResultsPerPoll;
     return this;
   }
@@ -161,11 +160,11 @@ public class FilterRuleUpdate {
    * @return maxResultsPerPoll
    */
   @javax.annotation.Nullable
-  public Integer getMaxResultsPerPoll() {
+  public Long getMaxResultsPerPoll() {
     return maxResultsPerPoll;
   }
 
-  public void setMaxResultsPerPoll(@javax.annotation.Nullable Integer maxResultsPerPoll) {
+  public void setMaxResultsPerPoll(@javax.annotation.Nullable Long maxResultsPerPoll) {
     this.maxResultsPerPoll = maxResultsPerPoll;
   }
 

@@ -22,7 +22,7 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.GitHubSocialAccount;
 import com.scrapebadger.client.model.GitHubStatus;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -74,7 +74,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nullable
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_NODE_ID = "node_id";
   @SerializedName(SERIALIZED_NAME_NODE_ID)
@@ -129,7 +129,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_UTC_OFFSET = "utc_offset";
   @SerializedName(SERIALIZED_NAME_UTC_OFFSET)
   @javax.annotation.Nullable
-  private BigDecimal utcOffset;
+  private Double utcOffset;
 
   public static final String SERIALIZED_NAME_COMPANY = "company";
   @SerializedName(SERIALIZED_NAME_COMPANY)
@@ -174,42 +174,42 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_FOLLOWERS = "followers";
   @SerializedName(SERIALIZED_NAME_FOLLOWERS)
   @javax.annotation.Nullable
-  private Integer followers;
+  private Long followers;
 
   public static final String SERIALIZED_NAME_FOLLOWING = "following";
   @SerializedName(SERIALIZED_NAME_FOLLOWING)
   @javax.annotation.Nullable
-  private Integer following;
+  private Long following;
 
   public static final String SERIALIZED_NAME_REPOS = "repos";
   @SerializedName(SERIALIZED_NAME_REPOS)
   @javax.annotation.Nullable
-  private Integer repos;
+  private Long repos;
 
   public static final String SERIALIZED_NAME_PUBLIC_REPOS = "public_repos";
   @SerializedName(SERIALIZED_NAME_PUBLIC_REPOS)
   @javax.annotation.Nullable
-  private Integer publicRepos;
+  private Long publicRepos;
 
   public static final String SERIALIZED_NAME_PUBLIC_GISTS = "public_gists";
   @SerializedName(SERIALIZED_NAME_PUBLIC_GISTS)
   @javax.annotation.Nullable
-  private Integer publicGists;
+  private Long publicGists;
 
   public static final String SERIALIZED_NAME_FOLLOWERS_DISPLAY_COUNT = "followers_display_count";
   @SerializedName(SERIALIZED_NAME_FOLLOWERS_DISPLAY_COUNT)
   @javax.annotation.Nullable
-  private Integer followersDisplayCount;
+  private Long followersDisplayCount;
 
   public static final String SERIALIZED_NAME_FOLLOWING_DISPLAY_COUNT = "following_display_count";
   @SerializedName(SERIALIZED_NAME_FOLLOWING_DISPLAY_COUNT)
   @javax.annotation.Nullable
-  private Integer followingDisplayCount;
+  private Long followingDisplayCount;
 
   public static final String SERIALIZED_NAME_REPOS_DISPLAY_COUNT = "repos_display_count";
   @SerializedName(SERIALIZED_NAME_REPOS_DISPLAY_COUNT)
   @javax.annotation.Nullable
-  private Integer reposDisplayCount;
+  private Long reposDisplayCount;
 
   public static final String SERIALIZED_NAME_FOLLOWERS_APPROXIMATE = "followers_approximate";
   @SerializedName(SERIALIZED_NAME_FOLLOWERS_APPROXIMATE)
@@ -229,7 +229,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_STARRED_COUNT = "starred_count";
   @SerializedName(SERIALIZED_NAME_STARRED_COUNT)
   @javax.annotation.Nullable
-  private Integer starredCount;
+  private Long starredCount;
 
   public static final String SERIALIZED_NAME_STARRED_COUNT_APPROXIMATE = "starred_count_approximate";
   @SerializedName(SERIALIZED_NAME_STARRED_COUNT_APPROXIMATE)
@@ -239,7 +239,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_PROJECTS_COUNT = "projects_count";
   @SerializedName(SERIALIZED_NAME_PROJECTS_COUNT)
   @javax.annotation.Nullable
-  private Integer projectsCount;
+  private Long projectsCount;
 
   public static final String SERIALIZED_NAME_PROJECTS_COUNT_APPROXIMATE = "projects_count_approximate";
   @SerializedName(SERIALIZED_NAME_PROJECTS_COUNT_APPROXIMATE)
@@ -249,7 +249,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_PACKAGES_COUNT = "packages_count";
   @SerializedName(SERIALIZED_NAME_PACKAGES_COUNT)
   @javax.annotation.Nullable
-  private Integer packagesCount;
+  private Long packagesCount;
 
   public static final String SERIALIZED_NAME_PACKAGES_COUNT_APPROXIMATE = "packages_count_approximate";
   @SerializedName(SERIALIZED_NAME_PACKAGES_COUNT_APPROXIMATE)
@@ -259,7 +259,7 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_SPONSORING_COUNT = "sponsoring_count";
   @SerializedName(SERIALIZED_NAME_SPONSORING_COUNT)
   @javax.annotation.Nullable
-  private Integer sponsoringCount;
+  private Long sponsoringCount;
 
   public static final String SERIALIZED_NAME_SPONSORING_COUNT_APPROXIMATE = "sponsoring_count_approximate";
   @SerializedName(SERIALIZED_NAME_SPONSORING_COUNT_APPROXIMATE)
@@ -294,32 +294,32 @@ public class GitHubProfile {
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
   @javax.annotation.Nullable
-  private String createdAt;
+  private OffsetDateTime createdAt;
 
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public static final String SERIALIZED_NAME_UPDATED_AT = "updated_at";
   @SerializedName(SERIALIZED_NAME_UPDATED_AT)
   @javax.annotation.Nullable
-  private String updatedAt;
+  private OffsetDateTime updatedAt;
 
   public static final String SERIALIZED_NAME_UPDATED_UTC = "updated_utc";
   @SerializedName(SERIALIZED_NAME_UPDATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal updatedUtc;
+  private Double updatedUtc;
 
   public static final String SERIALIZED_NAME_ARCHIVED_AT = "archived_at";
   @SerializedName(SERIALIZED_NAME_ARCHIVED_AT)
   @javax.annotation.Nullable
-  private String archivedAt;
+  private OffsetDateTime archivedAt;
 
   public static final String SERIALIZED_NAME_ARCHIVED_UTC = "archived_utc";
   @SerializedName(SERIALIZED_NAME_ARCHIVED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal archivedUtc;
+  private Double archivedUtc;
 
   public GitHubProfile() {
   }
@@ -381,7 +381,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile id(@javax.annotation.Nullable Integer id) {
+  public GitHubProfile id(@javax.annotation.Nullable Long id) {
     this.id = id;
     return this;
   }
@@ -391,11 +391,11 @@ public class GitHubProfile {
    * @return id
    */
   @javax.annotation.Nullable
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nullable Integer id) {
+  public void setId(@javax.annotation.Nullable Long id) {
     this.id = id;
   }
 
@@ -590,21 +590,21 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile utcOffset(@javax.annotation.Nullable BigDecimal utcOffset) {
+  public GitHubProfile utcOffset(@javax.annotation.Nullable Double utcOffset) {
     this.utcOffset = utcOffset;
     return this;
   }
 
   /**
-   * Get utcOffset
+   * Public profile UTC offset in hours.
    * @return utcOffset
    */
   @javax.annotation.Nullable
-  public BigDecimal getUtcOffset() {
+  public Double getUtcOffset() {
     return utcOffset;
   }
 
-  public void setUtcOffset(@javax.annotation.Nullable BigDecimal utcOffset) {
+  public void setUtcOffset(@javax.annotation.Nullable Double utcOffset) {
     this.utcOffset = utcOffset;
   }
 
@@ -769,26 +769,26 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile followers(@javax.annotation.Nullable Integer followers) {
+  public GitHubProfile followers(@javax.annotation.Nullable Long followers) {
     this.followers = followers;
     return this;
   }
 
   /**
-   * Get followers
+   * Exact when public metadata is available.
    * @return followers
    */
   @javax.annotation.Nullable
-  public Integer getFollowers() {
+  public Long getFollowers() {
     return followers;
   }
 
-  public void setFollowers(@javax.annotation.Nullable Integer followers) {
+  public void setFollowers(@javax.annotation.Nullable Long followers) {
     this.followers = followers;
   }
 
 
-  public GitHubProfile following(@javax.annotation.Nullable Integer following) {
+  public GitHubProfile following(@javax.annotation.Nullable Long following) {
     this.following = following;
     return this;
   }
@@ -798,16 +798,16 @@ public class GitHubProfile {
    * @return following
    */
   @javax.annotation.Nullable
-  public Integer getFollowing() {
+  public Long getFollowing() {
     return following;
   }
 
-  public void setFollowing(@javax.annotation.Nullable Integer following) {
+  public void setFollowing(@javax.annotation.Nullable Long following) {
     this.following = following;
   }
 
 
-  public GitHubProfile repos(@javax.annotation.Nullable Integer repos) {
+  public GitHubProfile repos(@javax.annotation.Nullable Long repos) {
     this.repos = repos;
     return this;
   }
@@ -817,16 +817,16 @@ public class GitHubProfile {
    * @return repos
    */
   @javax.annotation.Nullable
-  public Integer getRepos() {
+  public Long getRepos() {
     return repos;
   }
 
-  public void setRepos(@javax.annotation.Nullable Integer repos) {
+  public void setRepos(@javax.annotation.Nullable Long repos) {
     this.repos = repos;
   }
 
 
-  public GitHubProfile publicRepos(@javax.annotation.Nullable Integer publicRepos) {
+  public GitHubProfile publicRepos(@javax.annotation.Nullable Long publicRepos) {
     this.publicRepos = publicRepos;
     return this;
   }
@@ -836,16 +836,16 @@ public class GitHubProfile {
    * @return publicRepos
    */
   @javax.annotation.Nullable
-  public Integer getPublicRepos() {
+  public Long getPublicRepos() {
     return publicRepos;
   }
 
-  public void setPublicRepos(@javax.annotation.Nullable Integer publicRepos) {
+  public void setPublicRepos(@javax.annotation.Nullable Long publicRepos) {
     this.publicRepos = publicRepos;
   }
 
 
-  public GitHubProfile publicGists(@javax.annotation.Nullable Integer publicGists) {
+  public GitHubProfile publicGists(@javax.annotation.Nullable Long publicGists) {
     this.publicGists = publicGists;
     return this;
   }
@@ -855,16 +855,16 @@ public class GitHubProfile {
    * @return publicGists
    */
   @javax.annotation.Nullable
-  public Integer getPublicGists() {
+  public Long getPublicGists() {
     return publicGists;
   }
 
-  public void setPublicGists(@javax.annotation.Nullable Integer publicGists) {
+  public void setPublicGists(@javax.annotation.Nullable Long publicGists) {
     this.publicGists = publicGists;
   }
 
 
-  public GitHubProfile followersDisplayCount(@javax.annotation.Nullable Integer followersDisplayCount) {
+  public GitHubProfile followersDisplayCount(@javax.annotation.Nullable Long followersDisplayCount) {
     this.followersDisplayCount = followersDisplayCount;
     return this;
   }
@@ -874,16 +874,16 @@ public class GitHubProfile {
    * @return followersDisplayCount
    */
   @javax.annotation.Nullable
-  public Integer getFollowersDisplayCount() {
+  public Long getFollowersDisplayCount() {
     return followersDisplayCount;
   }
 
-  public void setFollowersDisplayCount(@javax.annotation.Nullable Integer followersDisplayCount) {
+  public void setFollowersDisplayCount(@javax.annotation.Nullable Long followersDisplayCount) {
     this.followersDisplayCount = followersDisplayCount;
   }
 
 
-  public GitHubProfile followingDisplayCount(@javax.annotation.Nullable Integer followingDisplayCount) {
+  public GitHubProfile followingDisplayCount(@javax.annotation.Nullable Long followingDisplayCount) {
     this.followingDisplayCount = followingDisplayCount;
     return this;
   }
@@ -893,16 +893,16 @@ public class GitHubProfile {
    * @return followingDisplayCount
    */
   @javax.annotation.Nullable
-  public Integer getFollowingDisplayCount() {
+  public Long getFollowingDisplayCount() {
     return followingDisplayCount;
   }
 
-  public void setFollowingDisplayCount(@javax.annotation.Nullable Integer followingDisplayCount) {
+  public void setFollowingDisplayCount(@javax.annotation.Nullable Long followingDisplayCount) {
     this.followingDisplayCount = followingDisplayCount;
   }
 
 
-  public GitHubProfile reposDisplayCount(@javax.annotation.Nullable Integer reposDisplayCount) {
+  public GitHubProfile reposDisplayCount(@javax.annotation.Nullable Long reposDisplayCount) {
     this.reposDisplayCount = reposDisplayCount;
     return this;
   }
@@ -912,11 +912,11 @@ public class GitHubProfile {
    * @return reposDisplayCount
    */
   @javax.annotation.Nullable
-  public Integer getReposDisplayCount() {
+  public Long getReposDisplayCount() {
     return reposDisplayCount;
   }
 
-  public void setReposDisplayCount(@javax.annotation.Nullable Integer reposDisplayCount) {
+  public void setReposDisplayCount(@javax.annotation.Nullable Long reposDisplayCount) {
     this.reposDisplayCount = reposDisplayCount;
   }
 
@@ -978,7 +978,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile starredCount(@javax.annotation.Nullable Integer starredCount) {
+  public GitHubProfile starredCount(@javax.annotation.Nullable Long starredCount) {
     this.starredCount = starredCount;
     return this;
   }
@@ -988,11 +988,11 @@ public class GitHubProfile {
    * @return starredCount
    */
   @javax.annotation.Nullable
-  public Integer getStarredCount() {
+  public Long getStarredCount() {
     return starredCount;
   }
 
-  public void setStarredCount(@javax.annotation.Nullable Integer starredCount) {
+  public void setStarredCount(@javax.annotation.Nullable Long starredCount) {
     this.starredCount = starredCount;
   }
 
@@ -1016,7 +1016,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile projectsCount(@javax.annotation.Nullable Integer projectsCount) {
+  public GitHubProfile projectsCount(@javax.annotation.Nullable Long projectsCount) {
     this.projectsCount = projectsCount;
     return this;
   }
@@ -1026,11 +1026,11 @@ public class GitHubProfile {
    * @return projectsCount
    */
   @javax.annotation.Nullable
-  public Integer getProjectsCount() {
+  public Long getProjectsCount() {
     return projectsCount;
   }
 
-  public void setProjectsCount(@javax.annotation.Nullable Integer projectsCount) {
+  public void setProjectsCount(@javax.annotation.Nullable Long projectsCount) {
     this.projectsCount = projectsCount;
   }
 
@@ -1054,7 +1054,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile packagesCount(@javax.annotation.Nullable Integer packagesCount) {
+  public GitHubProfile packagesCount(@javax.annotation.Nullable Long packagesCount) {
     this.packagesCount = packagesCount;
     return this;
   }
@@ -1064,11 +1064,11 @@ public class GitHubProfile {
    * @return packagesCount
    */
   @javax.annotation.Nullable
-  public Integer getPackagesCount() {
+  public Long getPackagesCount() {
     return packagesCount;
   }
 
-  public void setPackagesCount(@javax.annotation.Nullable Integer packagesCount) {
+  public void setPackagesCount(@javax.annotation.Nullable Long packagesCount) {
     this.packagesCount = packagesCount;
   }
 
@@ -1092,7 +1092,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile sponsoringCount(@javax.annotation.Nullable Integer sponsoringCount) {
+  public GitHubProfile sponsoringCount(@javax.annotation.Nullable Long sponsoringCount) {
     this.sponsoringCount = sponsoringCount;
     return this;
   }
@@ -1102,11 +1102,11 @@ public class GitHubProfile {
    * @return sponsoringCount
    */
   @javax.annotation.Nullable
-  public Integer getSponsoringCount() {
+  public Long getSponsoringCount() {
     return sponsoringCount;
   }
 
-  public void setSponsoringCount(@javax.annotation.Nullable Integer sponsoringCount) {
+  public void setSponsoringCount(@javax.annotation.Nullable Long sponsoringCount) {
     this.sponsoringCount = sponsoringCount;
   }
 
@@ -1225,7 +1225,7 @@ public class GitHubProfile {
   }
 
 
-  public GitHubProfile createdAt(@javax.annotation.Nullable String createdAt) {
+  public GitHubProfile createdAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
     return this;
   }
@@ -1235,16 +1235,16 @@ public class GitHubProfile {
    * @return createdAt
    */
   @javax.annotation.Nullable
-  public String getCreatedAt() {
+  public OffsetDateTime getCreatedAt() {
     return createdAt;
   }
 
-  public void setCreatedAt(@javax.annotation.Nullable String createdAt) {
+  public void setCreatedAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
   }
 
 
-  public GitHubProfile createdUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public GitHubProfile createdUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -1254,16 +1254,16 @@ public class GitHubProfile {
    * @return createdUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 
 
-  public GitHubProfile updatedAt(@javax.annotation.Nullable String updatedAt) {
+  public GitHubProfile updatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
     return this;
   }
@@ -1273,16 +1273,16 @@ public class GitHubProfile {
    * @return updatedAt
    */
   @javax.annotation.Nullable
-  public String getUpdatedAt() {
+  public OffsetDateTime getUpdatedAt() {
     return updatedAt;
   }
 
-  public void setUpdatedAt(@javax.annotation.Nullable String updatedAt) {
+  public void setUpdatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
   }
 
 
-  public GitHubProfile updatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public GitHubProfile updatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
     return this;
   }
@@ -1292,16 +1292,16 @@ public class GitHubProfile {
    * @return updatedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getUpdatedUtc() {
+  public Double getUpdatedUtc() {
     return updatedUtc;
   }
 
-  public void setUpdatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public void setUpdatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
   }
 
 
-  public GitHubProfile archivedAt(@javax.annotation.Nullable String archivedAt) {
+  public GitHubProfile archivedAt(@javax.annotation.Nullable OffsetDateTime archivedAt) {
     this.archivedAt = archivedAt;
     return this;
   }
@@ -1311,16 +1311,16 @@ public class GitHubProfile {
    * @return archivedAt
    */
   @javax.annotation.Nullable
-  public String getArchivedAt() {
+  public OffsetDateTime getArchivedAt() {
     return archivedAt;
   }
 
-  public void setArchivedAt(@javax.annotation.Nullable String archivedAt) {
+  public void setArchivedAt(@javax.annotation.Nullable OffsetDateTime archivedAt) {
     this.archivedAt = archivedAt;
   }
 
 
-  public GitHubProfile archivedUtc(@javax.annotation.Nullable BigDecimal archivedUtc) {
+  public GitHubProfile archivedUtc(@javax.annotation.Nullable Double archivedUtc) {
     this.archivedUtc = archivedUtc;
     return this;
   }
@@ -1330,11 +1330,11 @@ public class GitHubProfile {
    * @return archivedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getArchivedUtc() {
+  public Double getArchivedUtc() {
     return archivedUtc;
   }
 
-  public void setArchivedUtc(@javax.annotation.Nullable BigDecimal archivedUtc) {
+  public void setArchivedUtc(@javax.annotation.Nullable Double archivedUtc) {
     this.archivedUtc = archivedUtc;
   }
 
@@ -1680,15 +1680,6 @@ public class GitHubProfile {
       }
       if ((jsonObj.get("sponsors_link") != null && !jsonObj.get("sponsors_link").isJsonNull()) && !jsonObj.get("sponsors_link").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `sponsors_link` to be a primitive type in the JSON string but got `%s`", jsonObj.get("sponsors_link").toString()));
-      }
-      if ((jsonObj.get("created_at") != null && !jsonObj.get("created_at").isJsonNull()) && !jsonObj.get("created_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `created_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("created_at").toString()));
-      }
-      if ((jsonObj.get("updated_at") != null && !jsonObj.get("updated_at").isJsonNull()) && !jsonObj.get("updated_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `updated_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("updated_at").toString()));
-      }
-      if ((jsonObj.get("archived_at") != null && !jsonObj.get("archived_at").isJsonNull()) && !jsonObj.get("archived_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `archived_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("archived_at").toString()));
       }
   }
 

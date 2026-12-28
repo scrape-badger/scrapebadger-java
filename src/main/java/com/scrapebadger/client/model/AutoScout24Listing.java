@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -69,7 +68,7 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_POSITION = "position";
   @SerializedName(SERIALIZED_NAME_POSITION)
   @javax.annotation.Nonnull
-  private Integer position;
+  private Long position;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -94,7 +93,7 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_PRICE = "price";
   @SerializedName(SERIALIZED_NAME_PRICE)
   @javax.annotation.Nullable
-  private BigDecimal price;
+  private Double price;
 
   public static final String SERIALIZED_NAME_CURRENCY = "currency";
   @SerializedName(SERIALIZED_NAME_CURRENCY)
@@ -109,7 +108,7 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_PRICE_EVALUATION = "price_evaluation";
   @SerializedName(SERIALIZED_NAME_PRICE_EVALUATION)
   @javax.annotation.Nullable
-  private Integer priceEvaluation;
+  private Long priceEvaluation;
 
   public static final String SERIALIZED_NAME_PRICE_EVALUATION_ENABLED = "price_evaluation_enabled";
   @SerializedName(SERIALIZED_NAME_PRICE_EVALUATION_ENABLED)
@@ -154,7 +153,7 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_MODEL_ID = "model_id";
   @SerializedName(SERIALIZED_NAME_MODEL_ID)
   @javax.annotation.Nullable
-  private Integer modelId;
+  private Long modelId;
 
   public static final String SERIALIZED_NAME_MODEL_GROUP = "model_group";
   @SerializedName(SERIALIZED_NAME_MODEL_GROUP)
@@ -209,7 +208,7 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_MILEAGE_KM = "mileage_km";
   @SerializedName(SERIALIZED_NAME_MILEAGE_KM)
   @javax.annotation.Nullable
-  private Integer mileageKm;
+  private Long mileageKm;
 
   public static final String SERIALIZED_NAME_FIRST_REGISTRATION = "first_registration";
   @SerializedName(SERIALIZED_NAME_FIRST_REGISTRATION)
@@ -219,27 +218,27 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_REGISTRATION_YEAR = "registration_year";
   @SerializedName(SERIALIZED_NAME_REGISTRATION_YEAR)
   @javax.annotation.Nullable
-  private Integer registrationYear;
+  private Long registrationYear;
 
   public static final String SERIALIZED_NAME_REGISTRATION_MONTH = "registration_month";
   @SerializedName(SERIALIZED_NAME_REGISTRATION_MONTH)
   @javax.annotation.Nullable
-  private Integer registrationMonth;
+  private Long registrationMonth;
 
   public static final String SERIALIZED_NAME_POWER_KW = "power_kw";
   @SerializedName(SERIALIZED_NAME_POWER_KW)
   @javax.annotation.Nullable
-  private BigDecimal powerKw;
+  private Double powerKw;
 
   public static final String SERIALIZED_NAME_POWER_HP = "power_hp";
   @SerializedName(SERIALIZED_NAME_POWER_HP)
   @javax.annotation.Nullable
-  private BigDecimal powerHp;
+  private Double powerHp;
 
   public static final String SERIALIZED_NAME_DISPLACEMENT_CC = "displacement_cc";
   @SerializedName(SERIALIZED_NAME_DISPLACEMENT_CC)
   @javax.annotation.Nullable
-  private Integer displacementCc;
+  private Long displacementCc;
 
   public static final String SERIALIZED_NAME_IS_DAMAGED = "is_damaged";
   @SerializedName(SERIALIZED_NAME_IS_DAMAGED)
@@ -259,12 +258,12 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_AVAILABLE_UTC = "available_utc";
   @SerializedName(SERIALIZED_NAME_AVAILABLE_UTC)
   @javax.annotation.Nullable
-  private BigDecimal availableUtc;
+  private Double availableUtc;
 
   public static final String SERIALIZED_NAME_AVAILABILITY_IN_DAYS = "availability_in_days";
   @SerializedName(SERIALIZED_NAME_AVAILABILITY_IN_DAYS)
   @javax.annotation.Nullable
-  private Integer availabilityInDays;
+  private Long availabilityInDays;
 
   public static final String SERIALIZED_NAME_LOCATION = "location";
   @SerializedName(SERIALIZED_NAME_LOCATION)
@@ -279,12 +278,12 @@ public class AutoScout24Listing {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nullable
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_RATING_COUNT = "rating_count";
   @SerializedName(SERIALIZED_NAME_RATING_COUNT)
   @javax.annotation.Nullable
-  private Integer ratingCount;
+  private Long ratingCount;
 
   public static final String SERIALIZED_NAME_RATINGS_ENABLED = "ratings_enabled";
   @SerializedName(SERIALIZED_NAME_RATINGS_ENABLED)
@@ -412,7 +411,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing position(@javax.annotation.Nonnull Integer position) {
+  public AutoScout24Listing position(@javax.annotation.Nonnull Long position) {
     this.position = position;
     return this;
   }
@@ -422,11 +421,11 @@ public class AutoScout24Listing {
    * @return position
    */
   @javax.annotation.Nonnull
-  public Integer getPosition() {
+  public Long getPosition() {
     return position;
   }
 
-  public void setPosition(@javax.annotation.Nonnull Integer position) {
+  public void setPosition(@javax.annotation.Nonnull Long position) {
     this.position = position;
   }
 
@@ -523,7 +522,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing price(@javax.annotation.Nullable BigDecimal price) {
+  public AutoScout24Listing price(@javax.annotation.Nullable Double price) {
     this.price = price;
     return this;
   }
@@ -533,11 +532,11 @@ public class AutoScout24Listing {
    * @return price
    */
   @javax.annotation.Nullable
-  public BigDecimal getPrice() {
+  public Double getPrice() {
     return price;
   }
 
-  public void setPrice(@javax.annotation.Nullable BigDecimal price) {
+  public void setPrice(@javax.annotation.Nullable Double price) {
     this.price = price;
   }
 
@@ -580,7 +579,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing priceEvaluation(@javax.annotation.Nullable Integer priceEvaluation) {
+  public AutoScout24Listing priceEvaluation(@javax.annotation.Nullable Long priceEvaluation) {
     this.priceEvaluation = priceEvaluation;
     return this;
   }
@@ -590,11 +589,11 @@ public class AutoScout24Listing {
    * @return priceEvaluation
    */
   @javax.annotation.Nullable
-  public Integer getPriceEvaluation() {
+  public Long getPriceEvaluation() {
     return priceEvaluation;
   }
 
-  public void setPriceEvaluation(@javax.annotation.Nullable Integer priceEvaluation) {
+  public void setPriceEvaluation(@javax.annotation.Nullable Long priceEvaluation) {
     this.priceEvaluation = priceEvaluation;
   }
 
@@ -759,7 +758,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing modelId(@javax.annotation.Nullable Integer modelId) {
+  public AutoScout24Listing modelId(@javax.annotation.Nullable Long modelId) {
     this.modelId = modelId;
     return this;
   }
@@ -769,11 +768,11 @@ public class AutoScout24Listing {
    * @return modelId
    */
   @javax.annotation.Nullable
-  public Integer getModelId() {
+  public Long getModelId() {
     return modelId;
   }
 
-  public void setModelId(@javax.annotation.Nullable Integer modelId) {
+  public void setModelId(@javax.annotation.Nullable Long modelId) {
     this.modelId = modelId;
   }
 
@@ -968,7 +967,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing mileageKm(@javax.annotation.Nullable Integer mileageKm) {
+  public AutoScout24Listing mileageKm(@javax.annotation.Nullable Long mileageKm) {
     this.mileageKm = mileageKm;
     return this;
   }
@@ -978,11 +977,11 @@ public class AutoScout24Listing {
    * @return mileageKm
    */
   @javax.annotation.Nullable
-  public Integer getMileageKm() {
+  public Long getMileageKm() {
     return mileageKm;
   }
 
-  public void setMileageKm(@javax.annotation.Nullable Integer mileageKm) {
+  public void setMileageKm(@javax.annotation.Nullable Long mileageKm) {
     this.mileageKm = mileageKm;
   }
 
@@ -993,7 +992,7 @@ public class AutoScout24Listing {
   }
 
   /**
-   * Get firstRegistration
+   * Month precision, YYYY-MM; no invented day.
    * @return firstRegistration
    */
   @javax.annotation.Nullable
@@ -1006,7 +1005,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing registrationYear(@javax.annotation.Nullable Integer registrationYear) {
+  public AutoScout24Listing registrationYear(@javax.annotation.Nullable Long registrationYear) {
     this.registrationYear = registrationYear;
     return this;
   }
@@ -1016,16 +1015,16 @@ public class AutoScout24Listing {
    * @return registrationYear
    */
   @javax.annotation.Nullable
-  public Integer getRegistrationYear() {
+  public Long getRegistrationYear() {
     return registrationYear;
   }
 
-  public void setRegistrationYear(@javax.annotation.Nullable Integer registrationYear) {
+  public void setRegistrationYear(@javax.annotation.Nullable Long registrationYear) {
     this.registrationYear = registrationYear;
   }
 
 
-  public AutoScout24Listing registrationMonth(@javax.annotation.Nullable Integer registrationMonth) {
+  public AutoScout24Listing registrationMonth(@javax.annotation.Nullable Long registrationMonth) {
     this.registrationMonth = registrationMonth;
     return this;
   }
@@ -1035,16 +1034,16 @@ public class AutoScout24Listing {
    * @return registrationMonth
    */
   @javax.annotation.Nullable
-  public Integer getRegistrationMonth() {
+  public Long getRegistrationMonth() {
     return registrationMonth;
   }
 
-  public void setRegistrationMonth(@javax.annotation.Nullable Integer registrationMonth) {
+  public void setRegistrationMonth(@javax.annotation.Nullable Long registrationMonth) {
     this.registrationMonth = registrationMonth;
   }
 
 
-  public AutoScout24Listing powerKw(@javax.annotation.Nullable BigDecimal powerKw) {
+  public AutoScout24Listing powerKw(@javax.annotation.Nullable Double powerKw) {
     this.powerKw = powerKw;
     return this;
   }
@@ -1054,16 +1053,16 @@ public class AutoScout24Listing {
    * @return powerKw
    */
   @javax.annotation.Nullable
-  public BigDecimal getPowerKw() {
+  public Double getPowerKw() {
     return powerKw;
   }
 
-  public void setPowerKw(@javax.annotation.Nullable BigDecimal powerKw) {
+  public void setPowerKw(@javax.annotation.Nullable Double powerKw) {
     this.powerKw = powerKw;
   }
 
 
-  public AutoScout24Listing powerHp(@javax.annotation.Nullable BigDecimal powerHp) {
+  public AutoScout24Listing powerHp(@javax.annotation.Nullable Double powerHp) {
     this.powerHp = powerHp;
     return this;
   }
@@ -1073,16 +1072,16 @@ public class AutoScout24Listing {
    * @return powerHp
    */
   @javax.annotation.Nullable
-  public BigDecimal getPowerHp() {
+  public Double getPowerHp() {
     return powerHp;
   }
 
-  public void setPowerHp(@javax.annotation.Nullable BigDecimal powerHp) {
+  public void setPowerHp(@javax.annotation.Nullable Double powerHp) {
     this.powerHp = powerHp;
   }
 
 
-  public AutoScout24Listing displacementCc(@javax.annotation.Nullable Integer displacementCc) {
+  public AutoScout24Listing displacementCc(@javax.annotation.Nullable Long displacementCc) {
     this.displacementCc = displacementCc;
     return this;
   }
@@ -1092,11 +1091,11 @@ public class AutoScout24Listing {
    * @return displacementCc
    */
   @javax.annotation.Nullable
-  public Integer getDisplacementCc() {
+  public Long getDisplacementCc() {
     return displacementCc;
   }
 
-  public void setDisplacementCc(@javax.annotation.Nullable Integer displacementCc) {
+  public void setDisplacementCc(@javax.annotation.Nullable Long displacementCc) {
     this.displacementCc = displacementCc;
   }
 
@@ -1158,7 +1157,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing availableUtc(@javax.annotation.Nullable BigDecimal availableUtc) {
+  public AutoScout24Listing availableUtc(@javax.annotation.Nullable Double availableUtc) {
     this.availableUtc = availableUtc;
     return this;
   }
@@ -1168,16 +1167,16 @@ public class AutoScout24Listing {
    * @return availableUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getAvailableUtc() {
+  public Double getAvailableUtc() {
     return availableUtc;
   }
 
-  public void setAvailableUtc(@javax.annotation.Nullable BigDecimal availableUtc) {
+  public void setAvailableUtc(@javax.annotation.Nullable Double availableUtc) {
     this.availableUtc = availableUtc;
   }
 
 
-  public AutoScout24Listing availabilityInDays(@javax.annotation.Nullable Integer availabilityInDays) {
+  public AutoScout24Listing availabilityInDays(@javax.annotation.Nullable Long availabilityInDays) {
     this.availabilityInDays = availabilityInDays;
     return this;
   }
@@ -1187,11 +1186,11 @@ public class AutoScout24Listing {
    * @return availabilityInDays
    */
   @javax.annotation.Nullable
-  public Integer getAvailabilityInDays() {
+  public Long getAvailabilityInDays() {
     return availabilityInDays;
   }
 
-  public void setAvailabilityInDays(@javax.annotation.Nullable Integer availabilityInDays) {
+  public void setAvailabilityInDays(@javax.annotation.Nullable Long availabilityInDays) {
     this.availabilityInDays = availabilityInDays;
   }
 
@@ -1250,7 +1249,7 @@ public class AutoScout24Listing {
   }
 
 
-  public AutoScout24Listing rating(@javax.annotation.Nullable BigDecimal rating) {
+  public AutoScout24Listing rating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
     return this;
   }
@@ -1260,16 +1259,16 @@ public class AutoScout24Listing {
    * @return rating
    */
   @javax.annotation.Nullable
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nullable BigDecimal rating) {
+  public void setRating(@javax.annotation.Nullable Double rating) {
     this.rating = rating;
   }
 
 
-  public AutoScout24Listing ratingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public AutoScout24Listing ratingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
     return this;
   }
@@ -1279,11 +1278,11 @@ public class AutoScout24Listing {
    * @return ratingCount
    */
   @javax.annotation.Nullable
-  public Integer getRatingCount() {
+  public Long getRatingCount() {
     return ratingCount;
   }
 
-  public void setRatingCount(@javax.annotation.Nullable Integer ratingCount) {
+  public void setRatingCount(@javax.annotation.Nullable Long ratingCount) {
     this.ratingCount = ratingCount;
   }
 

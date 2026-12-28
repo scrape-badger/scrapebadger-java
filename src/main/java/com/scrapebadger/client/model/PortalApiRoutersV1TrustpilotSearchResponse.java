@@ -66,17 +66,17 @@ public class PortalApiRoutersV1TrustpilotSearchResponse {
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nonnull
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_TOTAL_PAGES = "total_pages";
   @SerializedName(SERIALIZED_NAME_TOTAL_PAGES)
   @javax.annotation.Nonnull
-  private Integer totalPages;
+  private Long totalPages;
 
   public static final String SERIALIZED_NAME_TOTAL_RESULTS = "total_results";
   @SerializedName(SERIALIZED_NAME_TOTAL_RESULTS)
   @javax.annotation.Nonnull
-  private Integer totalResults;
+  private Long totalResults;
 
   public static final String SERIALIZED_NAME_HAS_MORE = "has_more";
   @SerializedName(SERIALIZED_NAME_HAS_MORE)
@@ -129,7 +129,7 @@ public class PortalApiRoutersV1TrustpilotSearchResponse {
   }
 
 
-  public PortalApiRoutersV1TrustpilotSearchResponse page(@javax.annotation.Nonnull Integer page) {
+  public PortalApiRoutersV1TrustpilotSearchResponse page(@javax.annotation.Nonnull Long page) {
     this.page = page;
     return this;
   }
@@ -139,16 +139,16 @@ public class PortalApiRoutersV1TrustpilotSearchResponse {
    * @return page
    */
   @javax.annotation.Nonnull
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nonnull Integer page) {
+  public void setPage(@javax.annotation.Nonnull Long page) {
     this.page = page;
   }
 
 
-  public PortalApiRoutersV1TrustpilotSearchResponse totalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public PortalApiRoutersV1TrustpilotSearchResponse totalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
     return this;
   }
@@ -158,16 +158,16 @@ public class PortalApiRoutersV1TrustpilotSearchResponse {
    * @return totalPages
    */
   @javax.annotation.Nonnull
-  public Integer getTotalPages() {
+  public Long getTotalPages() {
     return totalPages;
   }
 
-  public void setTotalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public void setTotalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
   }
 
 
-  public PortalApiRoutersV1TrustpilotSearchResponse totalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public PortalApiRoutersV1TrustpilotSearchResponse totalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
     return this;
   }
@@ -177,11 +177,11 @@ public class PortalApiRoutersV1TrustpilotSearchResponse {
    * @return totalResults
    */
   @javax.annotation.Nonnull
-  public Integer getTotalResults() {
+  public Long getTotalResults() {
     return totalResults;
   }
 
-  public void setTotalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public void setTotalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
   }
 

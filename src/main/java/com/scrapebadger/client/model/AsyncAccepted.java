@@ -114,7 +114,7 @@ public class AsyncAccepted {
   public static final String SERIALIZED_NAME_RETRY_AFTER_SECONDS = "retry_after_seconds";
   @SerializedName(SERIALIZED_NAME_RETRY_AFTER_SECONDS)
   @javax.annotation.Nonnull
-  private Integer retryAfterSeconds;
+  private Long retryAfterSeconds;
 
   public static final String SERIALIZED_NAME_NEXT_ACTION = "next_action";
   @SerializedName(SERIALIZED_NAME_NEXT_ACTION)
@@ -172,7 +172,7 @@ public class AsyncAccepted {
   }
 
 
-  public AsyncAccepted retryAfterSeconds(@javax.annotation.Nonnull Integer retryAfterSeconds) {
+  public AsyncAccepted retryAfterSeconds(@javax.annotation.Nonnull Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
     return this;
   }
@@ -182,11 +182,11 @@ public class AsyncAccepted {
    * @return retryAfterSeconds
    */
   @javax.annotation.Nonnull
-  public Integer getRetryAfterSeconds() {
+  public Long getRetryAfterSeconds() {
     return retryAfterSeconds;
   }
 
-  public void setRetryAfterSeconds(@javax.annotation.Nonnull Integer retryAfterSeconds) {
+  public void setRetryAfterSeconds(@javax.annotation.Nonnull Long retryAfterSeconds) {
     this.retryAfterSeconds = retryAfterSeconds;
   }
 

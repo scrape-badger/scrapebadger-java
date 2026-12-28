@@ -120,12 +120,12 @@ public class AsyncCallbackStatus {
   public static final String SERIALIZED_NAME_ATTEMPTS = "attempts";
   @SerializedName(SERIALIZED_NAME_ATTEMPTS)
   @javax.annotation.Nonnull
-  private Integer attempts;
+  private Long attempts;
 
   public static final String SERIALIZED_NAME_LAST_STATUS = "last_status";
   @SerializedName(SERIALIZED_NAME_LAST_STATUS)
   @javax.annotation.Nullable
-  private Integer lastStatus;
+  private Long lastStatus;
 
   public static final String SERIALIZED_NAME_LAST_ERROR = "last_error";
   @SerializedName(SERIALIZED_NAME_LAST_ERROR)
@@ -135,12 +135,12 @@ public class AsyncCallbackStatus {
   public static final String SERIALIZED_NAME_NEXT_ATTEMPT_AT = "next_attempt_at";
   @SerializedName(SERIALIZED_NAME_NEXT_ATTEMPT_AT)
   @javax.annotation.Nullable
-  private Integer nextAttemptAt;
+  private Long nextAttemptAt;
 
   public static final String SERIALIZED_NAME_DELIVERED_AT = "delivered_at";
   @SerializedName(SERIALIZED_NAME_DELIVERED_AT)
   @javax.annotation.Nullable
-  private Integer deliveredAt;
+  private Long deliveredAt;
 
   public static final String SERIALIZED_NAME_CALLBACK_HOST = "callback_host";
   @SerializedName(SERIALIZED_NAME_CALLBACK_HOST)
@@ -188,7 +188,7 @@ public class AsyncCallbackStatus {
   }
 
 
-  public AsyncCallbackStatus attempts(@javax.annotation.Nonnull Integer attempts) {
+  public AsyncCallbackStatus attempts(@javax.annotation.Nonnull Long attempts) {
     this.attempts = attempts;
     return this;
   }
@@ -198,30 +198,30 @@ public class AsyncCallbackStatus {
    * @return attempts
    */
   @javax.annotation.Nonnull
-  public Integer getAttempts() {
+  public Long getAttempts() {
     return attempts;
   }
 
-  public void setAttempts(@javax.annotation.Nonnull Integer attempts) {
+  public void setAttempts(@javax.annotation.Nonnull Long attempts) {
     this.attempts = attempts;
   }
 
 
-  public AsyncCallbackStatus lastStatus(@javax.annotation.Nullable Integer lastStatus) {
+  public AsyncCallbackStatus lastStatus(@javax.annotation.Nullable Long lastStatus) {
     this.lastStatus = lastStatus;
     return this;
   }
 
   /**
-   * Get lastStatus
+   * HTTP status of the last attempt.
    * @return lastStatus
    */
   @javax.annotation.Nullable
-  public Integer getLastStatus() {
+  public Long getLastStatus() {
     return lastStatus;
   }
 
-  public void setLastStatus(@javax.annotation.Nullable Integer lastStatus) {
+  public void setLastStatus(@javax.annotation.Nullable Long lastStatus) {
     this.lastStatus = lastStatus;
   }
 
@@ -232,7 +232,7 @@ public class AsyncCallbackStatus {
   }
 
   /**
-   * Get lastError
+   * Short error class of the last attempt, e.g. &#x60;HTTP 503&#x60;, &#x60;timeout&#x60;.
    * @return lastError
    */
   @javax.annotation.Nullable
@@ -245,40 +245,40 @@ public class AsyncCallbackStatus {
   }
 
 
-  public AsyncCallbackStatus nextAttemptAt(@javax.annotation.Nullable Integer nextAttemptAt) {
+  public AsyncCallbackStatus nextAttemptAt(@javax.annotation.Nullable Long nextAttemptAt) {
     this.nextAttemptAt = nextAttemptAt;
     return this;
   }
 
   /**
-   * Get nextAttemptAt
+   * Unix time of the next retry.
    * @return nextAttemptAt
    */
   @javax.annotation.Nullable
-  public Integer getNextAttemptAt() {
+  public Long getNextAttemptAt() {
     return nextAttemptAt;
   }
 
-  public void setNextAttemptAt(@javax.annotation.Nullable Integer nextAttemptAt) {
+  public void setNextAttemptAt(@javax.annotation.Nullable Long nextAttemptAt) {
     this.nextAttemptAt = nextAttemptAt;
   }
 
 
-  public AsyncCallbackStatus deliveredAt(@javax.annotation.Nullable Integer deliveredAt) {
+  public AsyncCallbackStatus deliveredAt(@javax.annotation.Nullable Long deliveredAt) {
     this.deliveredAt = deliveredAt;
     return this;
   }
 
   /**
-   * Get deliveredAt
+   * Unix time.
    * @return deliveredAt
    */
   @javax.annotation.Nullable
-  public Integer getDeliveredAt() {
+  public Long getDeliveredAt() {
     return deliveredAt;
   }
 
-  public void setDeliveredAt(@javax.annotation.Nullable Integer deliveredAt) {
+  public void setDeliveredAt(@javax.annotation.Nullable Long deliveredAt) {
     this.deliveredAt = deliveredAt;
   }
 

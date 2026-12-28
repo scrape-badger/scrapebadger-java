@@ -16,11 +16,11 @@ Default-branch repository detail and native website sections.
 |**latestRelease** | **GitHubRepositoryRelease** |  |  [optional] |
 |**contributors** | **List&lt;GitHubRepositoryAccount&gt;** |  |  [optional] |
 |**contributorsTruncated** | **Boolean** |  |  [optional] |
-|**dependents** | **List&lt;GitHubRepositoryAccount&gt;** |  |  [optional] |
+|**dependents** | **List&lt;GitHubRepositoryAccount&gt;** | Dependent owner account preview; not a repository or dependency tree. |  [optional] |
 |**dependentsTruncated** | **Boolean** |  |  [optional] |
 |**funding** | **GitHubRepositoryFunding** |  |  [optional] |
 |**communityFiles** | **List&lt;GitHubCommunityFile&gt;** |  |  [optional] |
-|**metadataAvailable** | **Boolean** |  |  [optional] |
+|**metadataAvailable** | **Boolean** | Whether supplemental public REST metadata was available. |  [optional] |
 
 
 

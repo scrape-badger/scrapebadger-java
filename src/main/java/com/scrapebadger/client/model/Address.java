@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -75,12 +74,12 @@ public class Address {
   public static final String SERIALIZED_NAME_LATITUDE = "latitude";
   @SerializedName(SERIALIZED_NAME_LATITUDE)
   @javax.annotation.Nullable
-  private BigDecimal latitude;
+  private Double latitude;
 
   public static final String SERIALIZED_NAME_LONGITUDE = "longitude";
   @SerializedName(SERIALIZED_NAME_LONGITUDE)
   @javax.annotation.Nullable
-  private BigDecimal longitude;
+  private Double longitude;
 
   public Address() {
   }
@@ -161,7 +160,7 @@ public class Address {
   }
 
 
-  public Address latitude(@javax.annotation.Nullable BigDecimal latitude) {
+  public Address latitude(@javax.annotation.Nullable Double latitude) {
     this.latitude = latitude;
     return this;
   }
@@ -171,16 +170,16 @@ public class Address {
    * @return latitude
    */
   @javax.annotation.Nullable
-  public BigDecimal getLatitude() {
+  public Double getLatitude() {
     return latitude;
   }
 
-  public void setLatitude(@javax.annotation.Nullable BigDecimal latitude) {
+  public void setLatitude(@javax.annotation.Nullable Double latitude) {
     this.latitude = latitude;
   }
 
 
-  public Address longitude(@javax.annotation.Nullable BigDecimal longitude) {
+  public Address longitude(@javax.annotation.Nullable Double longitude) {
     this.longitude = longitude;
     return this;
   }
@@ -190,11 +189,11 @@ public class Address {
    * @return longitude
    */
   @javax.annotation.Nullable
-  public BigDecimal getLongitude() {
+  public Double getLongitude() {
     return longitude;
   }
 
-  public void setLongitude(@javax.annotation.Nullable BigDecimal longitude) {
+  public void setLongitude(@javax.annotation.Nullable Double longitude) {
     this.longitude = longitude;
   }
 

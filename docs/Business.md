@@ -13,10 +13,10 @@
 |**trustpilotUrl** | **String** |  |  |
 |**websiteUrl** | **String** |  |  [optional] |
 |**logoUrl** | **String** |  |  [optional] |
-|**trustScore** | **BigDecimal** |  |  [optional] |
-|**stars** | **BigDecimal** |  |  [optional] |
-|**reviewCount** | **Integer** |  |  |
-|**reviewCountLast12Months** | **Integer** |  |  [optional] |
+|**trustScore** | **Double** | TrustScore, 1.0-5.0. |  [optional] |
+|**stars** | **Double** | Star rating shown, in half stars. |  [optional] |
+|**reviewCount** | **Long** |  |  |
+|**reviewCountLast12Months** | **Long** |  |  [optional] |
 |**ratingDistribution** | **RatingDistribution** |  |  [optional] |
 |**categories** | **List&lt;Category&gt;** |  |  |
 |**categoryPath** | **List&lt;CategoryLevel&gt;** | The primary category&#39;s path, top level first. |  |

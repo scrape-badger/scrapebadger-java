@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -60,7 +59,7 @@ public class GitHubRepositoryLanguage {
   public static final String SERIALIZED_NAME_PERCENTAGE = "percentage";
   @SerializedName(SERIALIZED_NAME_PERCENTAGE)
   @javax.annotation.Nullable
-  private BigDecimal percentage;
+  private Double percentage;
 
   public static final String SERIALIZED_NAME_COLOR = "color";
   @SerializedName(SERIALIZED_NAME_COLOR)
@@ -70,7 +69,7 @@ public class GitHubRepositoryLanguage {
   public static final String SERIALIZED_NAME_BYTES = "bytes";
   @SerializedName(SERIALIZED_NAME_BYTES)
   @javax.annotation.Nullable
-  private Integer bytes;
+  private Long bytes;
 
   public GitHubRepositoryLanguage() {
   }
@@ -94,7 +93,7 @@ public class GitHubRepositoryLanguage {
   }
 
 
-  public GitHubRepositoryLanguage percentage(@javax.annotation.Nullable BigDecimal percentage) {
+  public GitHubRepositoryLanguage percentage(@javax.annotation.Nullable Double percentage) {
     this.percentage = percentage;
     return this;
   }
@@ -104,11 +103,11 @@ public class GitHubRepositoryLanguage {
    * @return percentage
    */
   @javax.annotation.Nullable
-  public BigDecimal getPercentage() {
+  public Double getPercentage() {
     return percentage;
   }
 
-  public void setPercentage(@javax.annotation.Nullable BigDecimal percentage) {
+  public void setPercentage(@javax.annotation.Nullable Double percentage) {
     this.percentage = percentage;
   }
 
@@ -132,7 +131,7 @@ public class GitHubRepositoryLanguage {
   }
 
 
-  public GitHubRepositoryLanguage bytes(@javax.annotation.Nullable Integer bytes) {
+  public GitHubRepositoryLanguage bytes(@javax.annotation.Nullable Long bytes) {
     this.bytes = bytes;
     return this;
   }
@@ -142,11 +141,11 @@ public class GitHubRepositoryLanguage {
    * @return bytes
    */
   @javax.annotation.Nullable
-  public Integer getBytes() {
+  public Long getBytes() {
     return bytes;
   }
 
-  public void setBytes(@javax.annotation.Nullable Integer bytes) {
+  public void setBytes(@javax.annotation.Nullable Long bytes) {
     this.bytes = bytes;
   }
 

@@ -53,7 +53,7 @@ public class VintedStatus {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_TITLE = "title";
   @SerializedName(SERIALIZED_NAME_TITLE)
@@ -63,7 +63,7 @@ public class VintedStatus {
   public VintedStatus() {
   }
 
-  public VintedStatus id(@javax.annotation.Nonnull Integer id) {
+  public VintedStatus id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -73,11 +73,11 @@ public class VintedStatus {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 

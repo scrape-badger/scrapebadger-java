@@ -59,12 +59,12 @@ public class GitHubCalendarDay {
   public static final String SERIALIZED_NAME_COUNT = "count";
   @SerializedName(SERIALIZED_NAME_COUNT)
   @javax.annotation.Nonnull
-  private Integer count;
+  private Long count;
 
   public static final String SERIALIZED_NAME_LEVEL = "level";
   @SerializedName(SERIALIZED_NAME_LEVEL)
   @javax.annotation.Nonnull
-  private Integer level;
+  private Long level;
 
   public GitHubCalendarDay() {
   }
@@ -88,7 +88,7 @@ public class GitHubCalendarDay {
   }
 
 
-  public GitHubCalendarDay count(@javax.annotation.Nonnull Integer count) {
+  public GitHubCalendarDay count(@javax.annotation.Nonnull Long count) {
     this.count = count;
     return this;
   }
@@ -99,16 +99,16 @@ public class GitHubCalendarDay {
    * @return count
    */
   @javax.annotation.Nonnull
-  public Integer getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(@javax.annotation.Nonnull Integer count) {
+  public void setCount(@javax.annotation.Nonnull Long count) {
     this.count = count;
   }
 
 
-  public GitHubCalendarDay level(@javax.annotation.Nonnull Integer level) {
+  public GitHubCalendarDay level(@javax.annotation.Nonnull Long level) {
     this.level = level;
     return this;
   }
@@ -120,11 +120,11 @@ public class GitHubCalendarDay {
    * @return level
    */
   @javax.annotation.Nonnull
-  public Integer getLevel() {
+  public Long getLevel() {
     return level;
   }
 
-  public void setLevel(@javax.annotation.Nonnull Integer level) {
+  public void setLevel(@javax.annotation.Nonnull Long level) {
     this.level = level;
   }
 

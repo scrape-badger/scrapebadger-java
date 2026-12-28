@@ -10,8 +10,8 @@ Partial update filter rule request.
 |------------ | ------------- | ------------- | -------------|
 |**tag** | **String** |  |  [optional] |
 |**query** | **String** |  |  [optional] |
-|**intervalSeconds** | **BigDecimal** |  |  [optional] |
-|**maxResultsPerPoll** | **Integer** |  |  [optional] |
+|**intervalSeconds** | **Double** |  |  [optional] |
+|**maxResultsPerPoll** | **Long** |  |  [optional] |
 |**status** | **String** |  |  [optional] |
 |**webhookUrl** | **String** |  |  [optional] |
 |**webhookSecret** | **String** |  |  [optional] |

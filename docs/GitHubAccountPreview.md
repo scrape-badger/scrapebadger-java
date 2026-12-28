@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**login** | **String** |  |  |
 |**link** | **String** |  |  [optional] |
-|**id** | **Integer** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**avatarUrl** | **String** |  |  [optional] |
 
 

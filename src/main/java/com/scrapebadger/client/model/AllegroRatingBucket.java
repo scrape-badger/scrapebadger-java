@@ -53,17 +53,17 @@ public class AllegroRatingBucket {
   public static final String SERIALIZED_NAME_COUNT = "count";
   @SerializedName(SERIALIZED_NAME_COUNT)
   @javax.annotation.Nonnull
-  private Integer count;
+  private Long count;
 
   public static final String SERIALIZED_NAME_PERCENT = "percent";
   @SerializedName(SERIALIZED_NAME_PERCENT)
   @javax.annotation.Nonnull
-  private Integer percent;
+  private Long percent;
 
   public AllegroRatingBucket() {
   }
 
-  public AllegroRatingBucket count(@javax.annotation.Nonnull Integer count) {
+  public AllegroRatingBucket count(@javax.annotation.Nonnull Long count) {
     this.count = count;
     return this;
   }
@@ -73,16 +73,16 @@ public class AllegroRatingBucket {
    * @return count
    */
   @javax.annotation.Nonnull
-  public Integer getCount() {
+  public Long getCount() {
     return count;
   }
 
-  public void setCount(@javax.annotation.Nonnull Integer count) {
+  public void setCount(@javax.annotation.Nonnull Long count) {
     this.count = count;
   }
 
 
-  public AllegroRatingBucket percent(@javax.annotation.Nonnull Integer percent) {
+  public AllegroRatingBucket percent(@javax.annotation.Nonnull Long percent) {
     this.percent = percent;
     return this;
   }
@@ -92,11 +92,11 @@ public class AllegroRatingBucket {
    * @return percent
    */
   @javax.annotation.Nonnull
-  public Integer getPercent() {
+  public Long getPercent() {
     return percent;
   }
 
-  public void setPercent(@javax.annotation.Nonnull Integer percent) {
+  public void setPercent(@javax.annotation.Nonnull Long percent) {
     this.percent = percent;
   }
 

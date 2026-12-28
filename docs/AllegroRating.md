@@ -11,7 +11,7 @@
 |**translationLanguage** | **String** |  |  [optional] |
 |**sellerReply** | [**AllegroSellerReply**](AllegroSellerReply.md) |  |  [optional] |
 |**editedAt** | **String** |  |  [optional] |
-|**editedUtc** | **BigDecimal** |  |  [optional] |
+|**editedUtc** | **Double** |  |  [optional] |
 |**exclusionCode** | **String** |  |  [optional] |
 |**exclusionDescription** | **String** |  |  [optional] |
 |**id** | **String** |  |  |
@@ -23,9 +23,9 @@
 |**reasons** | **List&lt;String&gt;** |  |  |
 |**offers** | [**List&lt;AllegroRatedOffer&gt;**](AllegroRatedOffer.md) |  |  |
 |**createdAt** | **String** |  |  |
-|**createdUtc** | **BigDecimal** |  |  |
+|**createdUtc** | **Double** |  |  |
 |**updatedAt** | **String** |  |  |
-|**updatedUtc** | **BigDecimal** |  |  |
+|**updatedUtc** | **Double** |  |  |
 
 
 

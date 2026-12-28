@@ -9,9 +9,9 @@ Paginated billing logs.
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
 |**logs** | [**List&lt;BillingLogResponse&gt;**](BillingLogResponse.md) |  |  |
-|**total** | **Integer** |  |  |
-|**page** | **Integer** |  |  |
-|**pageSize** | **Integer** |  |  |
+|**total** | **Long** |  |  |
+|**page** | **Long** |  |  |
+|**pageSize** | **Long** |  |  |
 
 
 

@@ -320,7 +320,7 @@ public class GitHubRepositoryResponse {
   }
 
   /**
-   * Get dependents
+   * Dependent owner account preview; not a repository or dependency tree.
    * @return dependents
    */
   @javax.annotation.Nullable
@@ -404,7 +404,7 @@ public class GitHubRepositoryResponse {
   }
 
   /**
-   * Get metadataAvailable
+   * Whether supplemental public REST metadata was available.
    * @return metadataAvailable
    */
   @javax.annotation.Nullable

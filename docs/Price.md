@@ -13,7 +13,7 @@
 |**currency** | **String** |  |  [optional] |
 |**isMarkedDown** | **Boolean** |  |  [optional] |
 |**isOutletPrice** | **Boolean** |  |  [optional] |
-|**discountPercentage** | **BigDecimal** |  |  [optional] |
+|**discountPercentage** | **Double** |  |  [optional] |
 
 
 

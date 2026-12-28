@@ -54,7 +54,7 @@ public class VintedPhoto {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_URL = "url";
   @SerializedName(SERIALIZED_NAME_URL)
@@ -74,12 +74,12 @@ public class VintedPhoto {
   public static final String SERIALIZED_NAME_WIDTH = "width";
   @SerializedName(SERIALIZED_NAME_WIDTH)
   @javax.annotation.Nullable
-  private Integer width;
+  private Long width;
 
   public static final String SERIALIZED_NAME_HEIGHT = "height";
   @SerializedName(SERIALIZED_NAME_HEIGHT)
   @javax.annotation.Nullable
-  private Integer height;
+  private Long height;
 
   public static final String SERIALIZED_NAME_FULL_SIZE_URL = "full_size_url";
   @SerializedName(SERIALIZED_NAME_FULL_SIZE_URL)
@@ -89,7 +89,7 @@ public class VintedPhoto {
   public VintedPhoto() {
   }
 
-  public VintedPhoto id(@javax.annotation.Nonnull Integer id) {
+  public VintedPhoto id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -99,11 +99,11 @@ public class VintedPhoto {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -165,7 +165,7 @@ public class VintedPhoto {
   }
 
 
-  public VintedPhoto width(@javax.annotation.Nullable Integer width) {
+  public VintedPhoto width(@javax.annotation.Nullable Long width) {
     this.width = width;
     return this;
   }
@@ -175,16 +175,16 @@ public class VintedPhoto {
    * @return width
    */
   @javax.annotation.Nullable
-  public Integer getWidth() {
+  public Long getWidth() {
     return width;
   }
 
-  public void setWidth(@javax.annotation.Nullable Integer width) {
+  public void setWidth(@javax.annotation.Nullable Long width) {
     this.width = width;
   }
 
 
-  public VintedPhoto height(@javax.annotation.Nullable Integer height) {
+  public VintedPhoto height(@javax.annotation.Nullable Long height) {
     this.height = height;
     return this;
   }
@@ -194,11 +194,11 @@ public class VintedPhoto {
    * @return height
    */
   @javax.annotation.Nullable
-  public Integer getHeight() {
+  public Long getHeight() {
     return height;
   }
 
-  public void setHeight(@javax.annotation.Nullable Integer height) {
+  public void setHeight(@javax.annotation.Nullable Long height) {
     this.height = height;
   }
 

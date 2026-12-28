@@ -72,7 +72,7 @@ public class CategoryInfo {
   public static final String SERIALIZED_NAME_BUSINESS_COUNT = "business_count";
   @SerializedName(SERIALIZED_NAME_BUSINESS_COUNT)
   @javax.annotation.Nullable
-  private Integer businessCount;
+  private Long businessCount;
 
   public static final String SERIALIZED_NAME_SUBCATEGORIES = "subcategories";
   @SerializedName(SERIALIZED_NAME_SUBCATEGORIES)
@@ -139,7 +139,7 @@ public class CategoryInfo {
   }
 
 
-  public CategoryInfo businessCount(@javax.annotation.Nullable Integer businessCount) {
+  public CategoryInfo businessCount(@javax.annotation.Nullable Long businessCount) {
     this.businessCount = businessCount;
     return this;
   }
@@ -149,11 +149,11 @@ public class CategoryInfo {
    * @return businessCount
    */
   @javax.annotation.Nullable
-  public Integer getBusinessCount() {
+  public Long getBusinessCount() {
     return businessCount;
   }
 
-  public void setBusinessCount(@javax.annotation.Nullable Integer businessCount) {
+  public void setBusinessCount(@javax.annotation.Nullable Long businessCount) {
     this.businessCount = businessCount;
   }
 

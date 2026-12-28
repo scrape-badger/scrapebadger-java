@@ -21,7 +21,7 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.GitHubSocialAccount;
 import com.scrapebadger.client.model.GitHubStatus;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

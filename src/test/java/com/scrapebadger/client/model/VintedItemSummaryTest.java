@@ -22,7 +22,6 @@ import com.scrapebadger.client.model.VintedPhoto;
 import com.scrapebadger.client.model.VintedPrice;
 import com.scrapebadger.client.model.VintedUserSummary;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

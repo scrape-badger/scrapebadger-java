@@ -8,7 +8,7 @@ A colour filter value.
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**id** | **Integer** |  |  |
+|**id** | **Long** |  |  |
 |**title** | **String** |  |  |
 |**hex** | **String** |  |  |
 |**code** | **String** |  |  |

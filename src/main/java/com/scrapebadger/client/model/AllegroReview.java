@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -56,7 +55,7 @@ public class AllegroReview {
   public static final String SERIALIZED_NAME_RATING = "rating";
   @SerializedName(SERIALIZED_NAME_RATING)
   @javax.annotation.Nonnull
-  private BigDecimal rating;
+  private Double rating;
 
   public static final String SERIALIZED_NAME_BODY = "body";
   @SerializedName(SERIALIZED_NAME_BODY)
@@ -71,7 +70,7 @@ public class AllegroReview {
   public static final String SERIALIZED_NAME_PUBLISHED_UTC = "published_utc";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal publishedUtc;
+  private Double publishedUtc;
 
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
@@ -111,12 +110,12 @@ public class AllegroReview {
   public static final String SERIALIZED_NAME_HELPFUL = "helpful";
   @SerializedName(SERIALIZED_NAME_HELPFUL)
   @javax.annotation.Nullable
-  private Integer helpful;
+  private Long helpful;
 
   public AllegroReview() {
   }
 
-  public AllegroReview rating(@javax.annotation.Nonnull BigDecimal rating) {
+  public AllegroReview rating(@javax.annotation.Nonnull Double rating) {
     this.rating = rating;
     return this;
   }
@@ -126,11 +125,11 @@ public class AllegroReview {
    * @return rating
    */
   @javax.annotation.Nonnull
-  public BigDecimal getRating() {
+  public Double getRating() {
     return rating;
   }
 
-  public void setRating(@javax.annotation.Nonnull BigDecimal rating) {
+  public void setRating(@javax.annotation.Nonnull Double rating) {
     this.rating = rating;
   }
 
@@ -173,7 +172,7 @@ public class AllegroReview {
   }
 
 
-  public AllegroReview publishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
+  public AllegroReview publishedUtc(@javax.annotation.Nonnull Double publishedUtc) {
     this.publishedUtc = publishedUtc;
     return this;
   }
@@ -183,11 +182,11 @@ public class AllegroReview {
    * @return publishedUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getPublishedUtc() {
+  public Double getPublishedUtc() {
     return publishedUtc;
   }
 
-  public void setPublishedUtc(@javax.annotation.Nonnull BigDecimal publishedUtc) {
+  public void setPublishedUtc(@javax.annotation.Nonnull Double publishedUtc) {
     this.publishedUtc = publishedUtc;
   }
 
@@ -333,7 +332,7 @@ public class AllegroReview {
   }
 
 
-  public AllegroReview helpful(@javax.annotation.Nullable Integer helpful) {
+  public AllegroReview helpful(@javax.annotation.Nullable Long helpful) {
     this.helpful = helpful;
     return this;
   }
@@ -343,11 +342,11 @@ public class AllegroReview {
    * @return helpful
    */
   @javax.annotation.Nullable
-  public Integer getHelpful() {
+  public Long getHelpful() {
     return helpful;
   }
 
-  public void setHelpful(@javax.annotation.Nullable Integer helpful) {
+  public void setHelpful(@javax.annotation.Nullable Long helpful) {
     this.helpful = helpful;
   }
 

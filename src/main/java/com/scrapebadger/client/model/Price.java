@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.PriceValue;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -86,7 +85,7 @@ public class Price {
   public static final String SERIALIZED_NAME_DISCOUNT_PERCENTAGE = "discountPercentage";
   @SerializedName(SERIALIZED_NAME_DISCOUNT_PERCENTAGE)
   @javax.annotation.Nullable
-  private BigDecimal discountPercentage;
+  private Double discountPercentage;
 
   public Price() {
   }
@@ -205,7 +204,7 @@ public class Price {
   }
 
 
-  public Price discountPercentage(@javax.annotation.Nullable BigDecimal discountPercentage) {
+  public Price discountPercentage(@javax.annotation.Nullable Double discountPercentage) {
     this.discountPercentage = discountPercentage;
     return this;
   }
@@ -215,11 +214,11 @@ public class Price {
    * @return discountPercentage
    */
   @javax.annotation.Nullable
-  public BigDecimal getDiscountPercentage() {
+  public Double getDiscountPercentage() {
     return discountPercentage;
   }
 
-  public void setDiscountPercentage(@javax.annotation.Nullable BigDecimal discountPercentage) {
+  public void setDiscountPercentage(@javax.annotation.Nullable Double discountPercentage) {
     this.discountPercentage = discountPercentage;
   }
 

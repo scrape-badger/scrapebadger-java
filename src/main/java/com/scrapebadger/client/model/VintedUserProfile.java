@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -55,7 +54,7 @@ public class VintedUserProfile {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nonnull
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_LOGIN = "login";
   @SerializedName(SERIALIZED_NAME_LOGIN)
@@ -85,47 +84,47 @@ public class VintedUserProfile {
   public static final String SERIALIZED_NAME_FEEDBACK_COUNT = "feedback_count";
   @SerializedName(SERIALIZED_NAME_FEEDBACK_COUNT)
   @javax.annotation.Nullable
-  private Integer feedbackCount = 0;
+  private Long feedbackCount = 0l;
 
   public static final String SERIALIZED_NAME_FEEDBACK_REPUTATION = "feedback_reputation";
   @SerializedName(SERIALIZED_NAME_FEEDBACK_REPUTATION)
   @javax.annotation.Nullable
-  private BigDecimal feedbackReputation = new BigDecimal("0.0");
+  private Double feedbackReputation = 0.0d;
 
   public static final String SERIALIZED_NAME_POSITIVE_FEEDBACK_COUNT = "positive_feedback_count";
   @SerializedName(SERIALIZED_NAME_POSITIVE_FEEDBACK_COUNT)
   @javax.annotation.Nullable
-  private Integer positiveFeedbackCount = 0;
+  private Long positiveFeedbackCount = 0l;
 
   public static final String SERIALIZED_NAME_NEUTRAL_FEEDBACK_COUNT = "neutral_feedback_count";
   @SerializedName(SERIALIZED_NAME_NEUTRAL_FEEDBACK_COUNT)
   @javax.annotation.Nullable
-  private Integer neutralFeedbackCount = 0;
+  private Long neutralFeedbackCount = 0l;
 
   public static final String SERIALIZED_NAME_NEGATIVE_FEEDBACK_COUNT = "negative_feedback_count";
   @SerializedName(SERIALIZED_NAME_NEGATIVE_FEEDBACK_COUNT)
   @javax.annotation.Nullable
-  private Integer negativeFeedbackCount = 0;
+  private Long negativeFeedbackCount = 0l;
 
   public static final String SERIALIZED_NAME_ITEM_COUNT = "item_count";
   @SerializedName(SERIALIZED_NAME_ITEM_COUNT)
   @javax.annotation.Nullable
-  private Integer itemCount = 0;
+  private Long itemCount = 0l;
 
   public static final String SERIALIZED_NAME_TOTAL_ITEMS_COUNT = "total_items_count";
   @SerializedName(SERIALIZED_NAME_TOTAL_ITEMS_COUNT)
   @javax.annotation.Nullable
-  private Integer totalItemsCount = 0;
+  private Long totalItemsCount = 0l;
 
   public static final String SERIALIZED_NAME_FOLLOWERS_COUNT = "followers_count";
   @SerializedName(SERIALIZED_NAME_FOLLOWERS_COUNT)
   @javax.annotation.Nullable
-  private Integer followersCount = 0;
+  private Long followersCount = 0l;
 
   public static final String SERIALIZED_NAME_FOLLOWING_COUNT = "following_count";
   @SerializedName(SERIALIZED_NAME_FOLLOWING_COUNT)
   @javax.annotation.Nullable
-  private Integer followingCount = 0;
+  private Long followingCount = 0l;
 
   public static final String SERIALIZED_NAME_IS_ONLINE = "is_online";
   @SerializedName(SERIALIZED_NAME_IS_ONLINE)
@@ -155,7 +154,7 @@ public class VintedUserProfile {
   public VintedUserProfile() {
   }
 
-  public VintedUserProfile id(@javax.annotation.Nonnull Integer id) {
+  public VintedUserProfile id(@javax.annotation.Nonnull Long id) {
     this.id = id;
     return this;
   }
@@ -165,11 +164,11 @@ public class VintedUserProfile {
    * @return id
    */
   @javax.annotation.Nonnull
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nonnull Integer id) {
+  public void setId(@javax.annotation.Nonnull Long id) {
     this.id = id;
   }
 
@@ -269,7 +268,7 @@ public class VintedUserProfile {
   }
 
 
-  public VintedUserProfile feedbackCount(@javax.annotation.Nullable Integer feedbackCount) {
+  public VintedUserProfile feedbackCount(@javax.annotation.Nullable Long feedbackCount) {
     this.feedbackCount = feedbackCount;
     return this;
   }
@@ -279,16 +278,16 @@ public class VintedUserProfile {
    * @return feedbackCount
    */
   @javax.annotation.Nullable
-  public Integer getFeedbackCount() {
+  public Long getFeedbackCount() {
     return feedbackCount;
   }
 
-  public void setFeedbackCount(@javax.annotation.Nullable Integer feedbackCount) {
+  public void setFeedbackCount(@javax.annotation.Nullable Long feedbackCount) {
     this.feedbackCount = feedbackCount;
   }
 
 
-  public VintedUserProfile feedbackReputation(@javax.annotation.Nullable BigDecimal feedbackReputation) {
+  public VintedUserProfile feedbackReputation(@javax.annotation.Nullable Double feedbackReputation) {
     this.feedbackReputation = feedbackReputation;
     return this;
   }
@@ -298,16 +297,16 @@ public class VintedUserProfile {
    * @return feedbackReputation
    */
   @javax.annotation.Nullable
-  public BigDecimal getFeedbackReputation() {
+  public Double getFeedbackReputation() {
     return feedbackReputation;
   }
 
-  public void setFeedbackReputation(@javax.annotation.Nullable BigDecimal feedbackReputation) {
+  public void setFeedbackReputation(@javax.annotation.Nullable Double feedbackReputation) {
     this.feedbackReputation = feedbackReputation;
   }
 
 
-  public VintedUserProfile positiveFeedbackCount(@javax.annotation.Nullable Integer positiveFeedbackCount) {
+  public VintedUserProfile positiveFeedbackCount(@javax.annotation.Nullable Long positiveFeedbackCount) {
     this.positiveFeedbackCount = positiveFeedbackCount;
     return this;
   }
@@ -317,16 +316,16 @@ public class VintedUserProfile {
    * @return positiveFeedbackCount
    */
   @javax.annotation.Nullable
-  public Integer getPositiveFeedbackCount() {
+  public Long getPositiveFeedbackCount() {
     return positiveFeedbackCount;
   }
 
-  public void setPositiveFeedbackCount(@javax.annotation.Nullable Integer positiveFeedbackCount) {
+  public void setPositiveFeedbackCount(@javax.annotation.Nullable Long positiveFeedbackCount) {
     this.positiveFeedbackCount = positiveFeedbackCount;
   }
 
 
-  public VintedUserProfile neutralFeedbackCount(@javax.annotation.Nullable Integer neutralFeedbackCount) {
+  public VintedUserProfile neutralFeedbackCount(@javax.annotation.Nullable Long neutralFeedbackCount) {
     this.neutralFeedbackCount = neutralFeedbackCount;
     return this;
   }
@@ -336,16 +335,16 @@ public class VintedUserProfile {
    * @return neutralFeedbackCount
    */
   @javax.annotation.Nullable
-  public Integer getNeutralFeedbackCount() {
+  public Long getNeutralFeedbackCount() {
     return neutralFeedbackCount;
   }
 
-  public void setNeutralFeedbackCount(@javax.annotation.Nullable Integer neutralFeedbackCount) {
+  public void setNeutralFeedbackCount(@javax.annotation.Nullable Long neutralFeedbackCount) {
     this.neutralFeedbackCount = neutralFeedbackCount;
   }
 
 
-  public VintedUserProfile negativeFeedbackCount(@javax.annotation.Nullable Integer negativeFeedbackCount) {
+  public VintedUserProfile negativeFeedbackCount(@javax.annotation.Nullable Long negativeFeedbackCount) {
     this.negativeFeedbackCount = negativeFeedbackCount;
     return this;
   }
@@ -355,16 +354,16 @@ public class VintedUserProfile {
    * @return negativeFeedbackCount
    */
   @javax.annotation.Nullable
-  public Integer getNegativeFeedbackCount() {
+  public Long getNegativeFeedbackCount() {
     return negativeFeedbackCount;
   }
 
-  public void setNegativeFeedbackCount(@javax.annotation.Nullable Integer negativeFeedbackCount) {
+  public void setNegativeFeedbackCount(@javax.annotation.Nullable Long negativeFeedbackCount) {
     this.negativeFeedbackCount = negativeFeedbackCount;
   }
 
 
-  public VintedUserProfile itemCount(@javax.annotation.Nullable Integer itemCount) {
+  public VintedUserProfile itemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
     return this;
   }
@@ -374,16 +373,16 @@ public class VintedUserProfile {
    * @return itemCount
    */
   @javax.annotation.Nullable
-  public Integer getItemCount() {
+  public Long getItemCount() {
     return itemCount;
   }
 
-  public void setItemCount(@javax.annotation.Nullable Integer itemCount) {
+  public void setItemCount(@javax.annotation.Nullable Long itemCount) {
     this.itemCount = itemCount;
   }
 
 
-  public VintedUserProfile totalItemsCount(@javax.annotation.Nullable Integer totalItemsCount) {
+  public VintedUserProfile totalItemsCount(@javax.annotation.Nullable Long totalItemsCount) {
     this.totalItemsCount = totalItemsCount;
     return this;
   }
@@ -393,16 +392,16 @@ public class VintedUserProfile {
    * @return totalItemsCount
    */
   @javax.annotation.Nullable
-  public Integer getTotalItemsCount() {
+  public Long getTotalItemsCount() {
     return totalItemsCount;
   }
 
-  public void setTotalItemsCount(@javax.annotation.Nullable Integer totalItemsCount) {
+  public void setTotalItemsCount(@javax.annotation.Nullable Long totalItemsCount) {
     this.totalItemsCount = totalItemsCount;
   }
 
 
-  public VintedUserProfile followersCount(@javax.annotation.Nullable Integer followersCount) {
+  public VintedUserProfile followersCount(@javax.annotation.Nullable Long followersCount) {
     this.followersCount = followersCount;
     return this;
   }
@@ -412,16 +411,16 @@ public class VintedUserProfile {
    * @return followersCount
    */
   @javax.annotation.Nullable
-  public Integer getFollowersCount() {
+  public Long getFollowersCount() {
     return followersCount;
   }
 
-  public void setFollowersCount(@javax.annotation.Nullable Integer followersCount) {
+  public void setFollowersCount(@javax.annotation.Nullable Long followersCount) {
     this.followersCount = followersCount;
   }
 
 
-  public VintedUserProfile followingCount(@javax.annotation.Nullable Integer followingCount) {
+  public VintedUserProfile followingCount(@javax.annotation.Nullable Long followingCount) {
     this.followingCount = followingCount;
     return this;
   }
@@ -431,11 +430,11 @@ public class VintedUserProfile {
    * @return followingCount
    */
   @javax.annotation.Nullable
-  public Integer getFollowingCount() {
+  public Long getFollowingCount() {
     return followingCount;
   }
 
-  public void setFollowingCount(@javax.annotation.Nullable Integer followingCount) {
+  public void setFollowingCount(@javax.annotation.Nullable Long followingCount) {
     this.followingCount = followingCount;
   }
 

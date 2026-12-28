@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -75,17 +74,17 @@ public class BusinessRef {
   public static final String SERIALIZED_NAME_TRUST_SCORE = "trust_score";
   @SerializedName(SERIALIZED_NAME_TRUST_SCORE)
   @javax.annotation.Nullable
-  private BigDecimal trustScore;
+  private Double trustScore;
 
   public static final String SERIALIZED_NAME_STARS = "stars";
   @SerializedName(SERIALIZED_NAME_STARS)
   @javax.annotation.Nullable
-  private BigDecimal stars;
+  private Double stars;
 
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public BusinessRef() {
   }
@@ -166,7 +165,7 @@ public class BusinessRef {
   }
 
 
-  public BusinessRef trustScore(@javax.annotation.Nullable BigDecimal trustScore) {
+  public BusinessRef trustScore(@javax.annotation.Nullable Double trustScore) {
     this.trustScore = trustScore;
     return this;
   }
@@ -176,16 +175,16 @@ public class BusinessRef {
    * @return trustScore
    */
   @javax.annotation.Nullable
-  public BigDecimal getTrustScore() {
+  public Double getTrustScore() {
     return trustScore;
   }
 
-  public void setTrustScore(@javax.annotation.Nullable BigDecimal trustScore) {
+  public void setTrustScore(@javax.annotation.Nullable Double trustScore) {
     this.trustScore = trustScore;
   }
 
 
-  public BusinessRef stars(@javax.annotation.Nullable BigDecimal stars) {
+  public BusinessRef stars(@javax.annotation.Nullable Double stars) {
     this.stars = stars;
     return this;
   }
@@ -195,16 +194,16 @@ public class BusinessRef {
    * @return stars
    */
   @javax.annotation.Nullable
-  public BigDecimal getStars() {
+  public Double getStars() {
     return stars;
   }
 
-  public void setStars(@javax.annotation.Nullable BigDecimal stars) {
+  public void setStars(@javax.annotation.Nullable Double stars) {
     this.stars = stars;
   }
 
 
-  public BusinessRef reviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public BusinessRef reviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -214,11 +213,11 @@ public class BusinessRef {
    * @return reviewCount
    */
   @javax.annotation.Nullable
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 

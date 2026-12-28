@@ -8,8 +8,8 @@ Per-poll rates for filter rules (no tiers — usage-based).
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**creditsPerEmptyCall** | **BigDecimal** |  |  |
-|**creditsPerTweetReturned** | **BigDecimal** |  |  |
+|**creditsPerEmptyCall** | **Double** |  |  |
+|**creditsPerTweetReturned** | **Double** |  |  |
 
 
 

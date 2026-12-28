@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.BraveResult;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -79,7 +78,7 @@ public class BraveResponse {
   public static final String SERIALIZED_NAME_RESULT_COUNT = "result_count";
   @SerializedName(SERIALIZED_NAME_RESULT_COUNT)
   @javax.annotation.Nonnull
-  private Integer resultCount;
+  private Long resultCount;
 
   public static final String SERIALIZED_NAME_RESULTS = "results";
   @SerializedName(SERIALIZED_NAME_RESULTS)
@@ -104,7 +103,7 @@ public class BraveResponse {
   public static final String SERIALIZED_NAME_FETCHED_UTC = "fetched_utc";
   @SerializedName(SERIALIZED_NAME_FETCHED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal fetchedUtc;
+  private Double fetchedUtc;
 
   public BraveResponse() {
   }
@@ -185,7 +184,7 @@ public class BraveResponse {
   }
 
 
-  public BraveResponse resultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public BraveResponse resultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
     return this;
   }
@@ -195,11 +194,11 @@ public class BraveResponse {
    * @return resultCount
    */
   @javax.annotation.Nonnull
-  public Integer getResultCount() {
+  public Long getResultCount() {
     return resultCount;
   }
 
-  public void setResultCount(@javax.annotation.Nonnull Integer resultCount) {
+  public void setResultCount(@javax.annotation.Nonnull Long resultCount) {
     this.resultCount = resultCount;
   }
 
@@ -296,7 +295,7 @@ public class BraveResponse {
   }
 
 
-  public BraveResponse fetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public BraveResponse fetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
     return this;
   }
@@ -306,11 +305,11 @@ public class BraveResponse {
    * @return fetchedUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getFetchedUtc() {
+  public Double getFetchedUtc() {
     return fetchedUtc;
   }
 
-  public void setFetchedUtc(@javax.annotation.Nonnull BigDecimal fetchedUtc) {
+  public void setFetchedUtc(@javax.annotation.Nonnull Double fetchedUtc) {
     this.fetchedUtc = fetchedUtc;
   }
 

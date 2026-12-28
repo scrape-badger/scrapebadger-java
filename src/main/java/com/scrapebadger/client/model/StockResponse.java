@@ -66,7 +66,7 @@ public class StockResponse {
   public static final String SERIALIZED_NAME_MISSING_PRODUCT_IDS = "missing_product_ids";
   @SerializedName(SERIALIZED_NAME_MISSING_PRODUCT_IDS)
   @javax.annotation.Nullable
-  private List<Integer> missingProductIds = new ArrayList<>();
+  private List<Long> missingProductIds = new ArrayList<>();
 
   public StockResponse() {
   }
@@ -117,12 +117,12 @@ public class StockResponse {
   }
 
 
-  public StockResponse missingProductIds(@javax.annotation.Nullable List<Integer> missingProductIds) {
+  public StockResponse missingProductIds(@javax.annotation.Nullable List<Long> missingProductIds) {
     this.missingProductIds = missingProductIds;
     return this;
   }
 
-  public StockResponse addMissingProductIdsItem(Integer missingProductIdsItem) {
+  public StockResponse addMissingProductIdsItem(Long missingProductIdsItem) {
     if (this.missingProductIds == null) {
       this.missingProductIds = new ArrayList<>();
     }
@@ -135,11 +135,11 @@ public class StockResponse {
    * @return missingProductIds
    */
   @javax.annotation.Nullable
-  public List<Integer> getMissingProductIds() {
+  public List<Long> getMissingProductIds() {
     return missingProductIds;
   }
 
-  public void setMissingProductIds(@javax.annotation.Nullable List<Integer> missingProductIds) {
+  public void setMissingProductIds(@javax.annotation.Nullable List<Long> missingProductIds) {
     this.missingProductIds = missingProductIds;
   }
 

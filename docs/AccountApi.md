@@ -235,7 +235,7 @@ public class Example {
     //ApiKeyAuth.setApiKeyPrefix("Token");
 
     AccountApi apiInstance = new AccountApi(defaultClient);
-    Integer limit = 50; // Integer | How many deliveries to return (1-200).
+    Long limit = 50L; // Long | How many deliveries to return (1-200).
     try {
       WebhookDeliveries result = apiInstance.accountWebhookDeliveries(limit);
       System.out.println(result);
@@ -254,7 +254,7 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **limit** | **Integer**| How many deliveries to return (1-200). | [optional] [default to 50] |
+| **limit** | **Long**| How many deliveries to return (1-200). | [optional] [default to 50] |
 
 ### Return type
 

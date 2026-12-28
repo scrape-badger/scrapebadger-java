@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**productId** | **Integer** |  |  |
+|**productId** | **Long** |  |  |
 |**productPrice** | **Price** |  |  [optional] |
 |**isInStock** | **Boolean** |  |  |
 |**variants** | **List&lt;Variant&gt;** |  |  [optional] |

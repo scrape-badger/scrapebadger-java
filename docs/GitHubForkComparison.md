@@ -7,8 +7,8 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**ahead** | **Integer** |  |  |
-|**behind** | **Integer** |  |  |
+|**ahead** | **Long** |  |  |
+|**behind** | **Long** |  |  |
 |**baseBranch** | **String** |  |  |
 |**currentRef** | **String** |  |  |
 |**isTrackingBranch** | **Boolean** |  |  [optional] |

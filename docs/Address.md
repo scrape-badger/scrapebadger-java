@@ -11,8 +11,8 @@
 |**city** | **String** |  |  [optional] |
 |**zipCode** | **String** |  |  [optional] |
 |**country** | **String** |  |  [optional] |
-|**latitude** | **BigDecimal** |  |  [optional] |
-|**longitude** | **BigDecimal** |  |  [optional] |
+|**latitude** | **Double** |  |  [optional] |
+|**longitude** | **Double** |  |  [optional] |
 
 
 

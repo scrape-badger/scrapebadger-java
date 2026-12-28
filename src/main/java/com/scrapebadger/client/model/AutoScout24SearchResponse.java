@@ -68,22 +68,22 @@ public class AutoScout24SearchResponse {
   public static final String SERIALIZED_NAME_TOTAL_RESULTS = "total_results";
   @SerializedName(SERIALIZED_NAME_TOTAL_RESULTS)
   @javax.annotation.Nonnull
-  private Integer totalResults;
+  private Long totalResults;
 
   public static final String SERIALIZED_NAME_TOTAL_PAGES = "total_pages";
   @SerializedName(SERIALIZED_NAME_TOTAL_PAGES)
   @javax.annotation.Nonnull
-  private Integer totalPages;
+  private Long totalPages;
 
   public static final String SERIALIZED_NAME_PAGE = "page";
   @SerializedName(SERIALIZED_NAME_PAGE)
   @javax.annotation.Nonnull
-  private Integer page;
+  private Long page;
 
   public static final String SERIALIZED_NAME_PAGE_SIZE = "page_size";
   @SerializedName(SERIALIZED_NAME_PAGE_SIZE)
   @javax.annotation.Nullable
-  private Integer pageSize = 20;
+  private Long pageSize = 20l;
 
   public static final String SERIALIZED_NAME_HAS_NEXT_PAGE = "has_next_page";
   @SerializedName(SERIALIZED_NAME_HAS_NEXT_PAGE)
@@ -93,12 +93,12 @@ public class AutoScout24SearchResponse {
   public static final String SERIALIZED_NAME_NEXT_PAGE = "next_page";
   @SerializedName(SERIALIZED_NAME_NEXT_PAGE)
   @javax.annotation.Nullable
-  private Integer nextPage;
+  private Long nextPage;
 
   public static final String SERIALIZED_NAME_PAGINATION_CAP = "pagination_cap";
   @SerializedName(SERIALIZED_NAME_PAGINATION_CAP)
   @javax.annotation.Nullable
-  private Integer paginationCap = 200;
+  private Long paginationCap = 200l;
 
   public static final String SERIALIZED_NAME_RESULTS = "results";
   @SerializedName(SERIALIZED_NAME_RESULTS)
@@ -118,7 +118,7 @@ public class AutoScout24SearchResponse {
   public static final String SERIALIZED_NAME_LATENCY_MS = "latency_ms";
   @SerializedName(SERIALIZED_NAME_LATENCY_MS)
   @javax.annotation.Nonnull
-  private Integer latencyMs;
+  private Long latencyMs;
 
   public AutoScout24SearchResponse() {
   }
@@ -161,7 +161,7 @@ public class AutoScout24SearchResponse {
   }
 
 
-  public AutoScout24SearchResponse totalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public AutoScout24SearchResponse totalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
     return this;
   }
@@ -171,16 +171,16 @@ public class AutoScout24SearchResponse {
    * @return totalResults
    */
   @javax.annotation.Nonnull
-  public Integer getTotalResults() {
+  public Long getTotalResults() {
     return totalResults;
   }
 
-  public void setTotalResults(@javax.annotation.Nonnull Integer totalResults) {
+  public void setTotalResults(@javax.annotation.Nonnull Long totalResults) {
     this.totalResults = totalResults;
   }
 
 
-  public AutoScout24SearchResponse totalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public AutoScout24SearchResponse totalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
     return this;
   }
@@ -190,16 +190,16 @@ public class AutoScout24SearchResponse {
    * @return totalPages
    */
   @javax.annotation.Nonnull
-  public Integer getTotalPages() {
+  public Long getTotalPages() {
     return totalPages;
   }
 
-  public void setTotalPages(@javax.annotation.Nonnull Integer totalPages) {
+  public void setTotalPages(@javax.annotation.Nonnull Long totalPages) {
     this.totalPages = totalPages;
   }
 
 
-  public AutoScout24SearchResponse page(@javax.annotation.Nonnull Integer page) {
+  public AutoScout24SearchResponse page(@javax.annotation.Nonnull Long page) {
     this.page = page;
     return this;
   }
@@ -209,16 +209,16 @@ public class AutoScout24SearchResponse {
    * @return page
    */
   @javax.annotation.Nonnull
-  public Integer getPage() {
+  public Long getPage() {
     return page;
   }
 
-  public void setPage(@javax.annotation.Nonnull Integer page) {
+  public void setPage(@javax.annotation.Nonnull Long page) {
     this.page = page;
   }
 
 
-  public AutoScout24SearchResponse pageSize(@javax.annotation.Nullable Integer pageSize) {
+  public AutoScout24SearchResponse pageSize(@javax.annotation.Nullable Long pageSize) {
     this.pageSize = pageSize;
     return this;
   }
@@ -228,11 +228,11 @@ public class AutoScout24SearchResponse {
    * @return pageSize
    */
   @javax.annotation.Nullable
-  public Integer getPageSize() {
+  public Long getPageSize() {
     return pageSize;
   }
 
-  public void setPageSize(@javax.annotation.Nullable Integer pageSize) {
+  public void setPageSize(@javax.annotation.Nullable Long pageSize) {
     this.pageSize = pageSize;
   }
 
@@ -256,7 +256,7 @@ public class AutoScout24SearchResponse {
   }
 
 
-  public AutoScout24SearchResponse nextPage(@javax.annotation.Nullable Integer nextPage) {
+  public AutoScout24SearchResponse nextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
     return this;
   }
@@ -266,16 +266,16 @@ public class AutoScout24SearchResponse {
    * @return nextPage
    */
   @javax.annotation.Nullable
-  public Integer getNextPage() {
+  public Long getNextPage() {
     return nextPage;
   }
 
-  public void setNextPage(@javax.annotation.Nullable Integer nextPage) {
+  public void setNextPage(@javax.annotation.Nullable Long nextPage) {
     this.nextPage = nextPage;
   }
 
 
-  public AutoScout24SearchResponse paginationCap(@javax.annotation.Nullable Integer paginationCap) {
+  public AutoScout24SearchResponse paginationCap(@javax.annotation.Nullable Long paginationCap) {
     this.paginationCap = paginationCap;
     return this;
   }
@@ -285,11 +285,11 @@ public class AutoScout24SearchResponse {
    * @return paginationCap
    */
   @javax.annotation.Nullable
-  public Integer getPaginationCap() {
+  public Long getPaginationCap() {
     return paginationCap;
   }
 
-  public void setPaginationCap(@javax.annotation.Nullable Integer paginationCap) {
+  public void setPaginationCap(@javax.annotation.Nullable Long paginationCap) {
     this.paginationCap = paginationCap;
   }
 
@@ -375,7 +375,7 @@ public class AutoScout24SearchResponse {
   }
 
 
-  public AutoScout24SearchResponse latencyMs(@javax.annotation.Nonnull Integer latencyMs) {
+  public AutoScout24SearchResponse latencyMs(@javax.annotation.Nonnull Long latencyMs) {
     this.latencyMs = latencyMs;
     return this;
   }
@@ -385,11 +385,11 @@ public class AutoScout24SearchResponse {
    * @return latencyMs
    */
   @javax.annotation.Nonnull
-  public Integer getLatencyMs() {
+  public Long getLatencyMs() {
     return latencyMs;
   }
 
-  public void setLatencyMs(@javax.annotation.Nonnull Integer latencyMs) {
+  public void setLatencyMs(@javax.annotation.Nonnull Long latencyMs) {
     this.latencyMs = latencyMs;
   }
 

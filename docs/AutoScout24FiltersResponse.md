@@ -10,7 +10,7 @@
 |**market** | **String** |  |  |
 |**sourceUrl** | **String** |  |  |
 |**filters** | **Map&lt;String, Object&gt;** |  |  |
-|**latencyMs** | **Integer** |  |  |
+|**latencyMs** | **Long** |  |  |
 
 
 

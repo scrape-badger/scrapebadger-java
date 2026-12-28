@@ -26,7 +26,6 @@ import com.scrapebadger.client.model.RatingDistribution;
 import com.scrapebadger.client.model.ReplyBehavior;
 import com.scrapebadger.client.model.Verification;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -93,22 +92,22 @@ public class Business {
   public static final String SERIALIZED_NAME_TRUST_SCORE = "trust_score";
   @SerializedName(SERIALIZED_NAME_TRUST_SCORE)
   @javax.annotation.Nullable
-  private BigDecimal trustScore;
+  private Double trustScore;
 
   public static final String SERIALIZED_NAME_STARS = "stars";
   @SerializedName(SERIALIZED_NAME_STARS)
   @javax.annotation.Nullable
-  private BigDecimal stars;
+  private Double stars;
 
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nonnull
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public static final String SERIALIZED_NAME_REVIEW_COUNT_LAST12_MONTHS = "review_count_last_12_months";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT_LAST12_MONTHS)
   @javax.annotation.Nullable
-  private Integer reviewCountLast12Months;
+  private Long reviewCountLast12Months;
 
   public static final String SERIALIZED_NAME_RATING_DISTRIBUTION = "rating_distribution";
   @SerializedName(SERIALIZED_NAME_RATING_DISTRIBUTION)
@@ -287,45 +286,45 @@ public class Business {
   }
 
 
-  public Business trustScore(@javax.annotation.Nullable BigDecimal trustScore) {
+  public Business trustScore(@javax.annotation.Nullable Double trustScore) {
     this.trustScore = trustScore;
     return this;
   }
 
   /**
-   * Get trustScore
+   * TrustScore, 1.0-5.0.
    * @return trustScore
    */
   @javax.annotation.Nullable
-  public BigDecimal getTrustScore() {
+  public Double getTrustScore() {
     return trustScore;
   }
 
-  public void setTrustScore(@javax.annotation.Nullable BigDecimal trustScore) {
+  public void setTrustScore(@javax.annotation.Nullable Double trustScore) {
     this.trustScore = trustScore;
   }
 
 
-  public Business stars(@javax.annotation.Nullable BigDecimal stars) {
+  public Business stars(@javax.annotation.Nullable Double stars) {
     this.stars = stars;
     return this;
   }
 
   /**
-   * Get stars
+   * Star rating shown, in half stars.
    * @return stars
    */
   @javax.annotation.Nullable
-  public BigDecimal getStars() {
+  public Double getStars() {
     return stars;
   }
 
-  public void setStars(@javax.annotation.Nullable BigDecimal stars) {
+  public void setStars(@javax.annotation.Nullable Double stars) {
     this.stars = stars;
   }
 
 
-  public Business reviewCount(@javax.annotation.Nonnull Integer reviewCount) {
+  public Business reviewCount(@javax.annotation.Nonnull Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -335,16 +334,16 @@ public class Business {
    * @return reviewCount
    */
   @javax.annotation.Nonnull
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nonnull Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nonnull Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 
 
-  public Business reviewCountLast12Months(@javax.annotation.Nullable Integer reviewCountLast12Months) {
+  public Business reviewCountLast12Months(@javax.annotation.Nullable Long reviewCountLast12Months) {
     this.reviewCountLast12Months = reviewCountLast12Months;
     return this;
   }
@@ -354,11 +353,11 @@ public class Business {
    * @return reviewCountLast12Months
    */
   @javax.annotation.Nullable
-  public Integer getReviewCountLast12Months() {
+  public Long getReviewCountLast12Months() {
     return reviewCountLast12Months;
   }
 
-  public void setReviewCountLast12Months(@javax.annotation.Nullable Integer reviewCountLast12Months) {
+  public void setReviewCountLast12Months(@javax.annotation.Nullable Long reviewCountLast12Months) {
     this.reviewCountLast12Months = reviewCountLast12Months;
   }
 

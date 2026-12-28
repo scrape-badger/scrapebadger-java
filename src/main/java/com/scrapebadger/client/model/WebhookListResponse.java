@@ -61,7 +61,7 @@ public class WebhookListResponse {
   public static final String SERIALIZED_NAME_TOTAL = "total";
   @SerializedName(SERIALIZED_NAME_TOTAL)
   @javax.annotation.Nonnull
-  private Integer total;
+  private Long total;
 
   public WebhookListResponse() {
   }
@@ -93,7 +93,7 @@ public class WebhookListResponse {
   }
 
 
-  public WebhookListResponse total(@javax.annotation.Nonnull Integer total) {
+  public WebhookListResponse total(@javax.annotation.Nonnull Long total) {
     this.total = total;
     return this;
   }
@@ -103,11 +103,11 @@ public class WebhookListResponse {
    * @return total
    */
   @javax.annotation.Nonnull
-  public Integer getTotal() {
+  public Long getTotal() {
     return total;
   }
 
-  public void setTotal(@javax.annotation.Nonnull Integer total) {
+  public void setTotal(@javax.annotation.Nonnull Long total) {
     this.total = total;
   }
 

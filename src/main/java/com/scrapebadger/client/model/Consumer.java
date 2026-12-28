@@ -69,7 +69,7 @@ public class Consumer {
   public static final String SERIALIZED_NAME_REVIEW_COUNT = "review_count";
   @SerializedName(SERIALIZED_NAME_REVIEW_COUNT)
   @javax.annotation.Nullable
-  private Integer reviewCount;
+  private Long reviewCount;
 
   public static final String SERIALIZED_NAME_IMAGE_URL = "image_url";
   @SerializedName(SERIALIZED_NAME_IMAGE_URL)
@@ -146,7 +146,7 @@ public class Consumer {
   }
 
 
-  public Consumer reviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public Consumer reviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
     return this;
   }
@@ -156,11 +156,11 @@ public class Consumer {
    * @return reviewCount
    */
   @javax.annotation.Nullable
-  public Integer getReviewCount() {
+  public Long getReviewCount() {
     return reviewCount;
   }
 
-  public void setReviewCount(@javax.annotation.Nullable Integer reviewCount) {
+  public void setReviewCount(@javax.annotation.Nullable Long reviewCount) {
     this.reviewCount = reviewCount;
   }
 

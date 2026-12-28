@@ -9,9 +9,9 @@
 |------------ | ------------- | ------------- | -------------|
 |**query** | **String** |  |  |
 |**country** | **String** |  |  |
-|**page** | **Integer** |  |  |
-|**totalPages** | **Integer** |  |  |
-|**totalResults** | **Integer** |  |  |
+|**page** | **Long** |  |  |
+|**totalPages** | **Long** |  |  |
+|**totalResults** | **Long** |  |  |
 |**hasMore** | **Boolean** |  |  |
 |**businesses** | **List&lt;SearchBusiness&gt;** |  |  |
 

@@ -21,7 +21,7 @@ import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.GitHubAccountPreview;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -58,7 +58,7 @@ public class GitHubRepository {
   public static final String SERIALIZED_NAME_POSITION = "position";
   @SerializedName(SERIALIZED_NAME_POSITION)
   @javax.annotation.Nonnull
-  private Integer position;
+  private Long position;
 
   public static final String SERIALIZED_NAME_NAME = "name";
   @SerializedName(SERIALIZED_NAME_NAME)
@@ -83,7 +83,7 @@ public class GitHubRepository {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nullable
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_DESCRIPTION = "description";
   @SerializedName(SERIALIZED_NAME_DESCRIPTION)
@@ -103,22 +103,22 @@ public class GitHubRepository {
   public static final String SERIALIZED_NAME_STARS = "stars";
   @SerializedName(SERIALIZED_NAME_STARS)
   @javax.annotation.Nullable
-  private Integer stars;
+  private Long stars;
 
   public static final String SERIALIZED_NAME_FORKS = "forks";
   @SerializedName(SERIALIZED_NAME_FORKS)
   @javax.annotation.Nullable
-  private Integer forks;
+  private Long forks;
 
   public static final String SERIALIZED_NAME_ISSUES = "issues";
   @SerializedName(SERIALIZED_NAME_ISSUES)
   @javax.annotation.Nullable
-  private Integer issues;
+  private Long issues;
 
   public static final String SERIALIZED_NAME_PULL_REQUESTS = "pull_requests";
   @SerializedName(SERIALIZED_NAME_PULL_REQUESTS)
   @javax.annotation.Nullable
-  private Integer pullRequests;
+  private Long pullRequests;
 
   public static final String SERIALIZED_NAME_STARS_APPROXIMATE = "stars_approximate";
   @SerializedName(SERIALIZED_NAME_STARS_APPROXIMATE)
@@ -163,22 +163,22 @@ public class GitHubRepository {
   public static final String SERIALIZED_NAME_PARTICIPATION = "participation";
   @SerializedName(SERIALIZED_NAME_PARTICIPATION)
   @javax.annotation.Nullable
-  private List<Integer> participation;
+  private List<Long> participation;
 
   public static final String SERIALIZED_NAME_UPDATED_AT = "updated_at";
   @SerializedName(SERIALIZED_NAME_UPDATED_AT)
   @javax.annotation.Nullable
-  private String updatedAt;
+  private OffsetDateTime updatedAt;
 
   public static final String SERIALIZED_NAME_UPDATED_UTC = "updated_utc";
   @SerializedName(SERIALIZED_NAME_UPDATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal updatedUtc;
+  private Double updatedUtc;
 
   public GitHubRepository() {
   }
 
-  public GitHubRepository position(@javax.annotation.Nonnull Integer position) {
+  public GitHubRepository position(@javax.annotation.Nonnull Long position) {
     this.position = position;
     return this;
   }
@@ -188,11 +188,11 @@ public class GitHubRepository {
    * @return position
    */
   @javax.annotation.Nonnull
-  public Integer getPosition() {
+  public Long getPosition() {
     return position;
   }
 
-  public void setPosition(@javax.annotation.Nonnull Integer position) {
+  public void setPosition(@javax.annotation.Nonnull Long position) {
     this.position = position;
   }
 
@@ -273,7 +273,7 @@ public class GitHubRepository {
   }
 
 
-  public GitHubRepository id(@javax.annotation.Nullable Integer id) {
+  public GitHubRepository id(@javax.annotation.Nullable Long id) {
     this.id = id;
     return this;
   }
@@ -283,11 +283,11 @@ public class GitHubRepository {
    * @return id
    */
   @javax.annotation.Nullable
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nullable Integer id) {
+  public void setId(@javax.annotation.Nullable Long id) {
     this.id = id;
   }
 
@@ -349,7 +349,7 @@ public class GitHubRepository {
   }
 
 
-  public GitHubRepository stars(@javax.annotation.Nullable Integer stars) {
+  public GitHubRepository stars(@javax.annotation.Nullable Long stars) {
     this.stars = stars;
     return this;
   }
@@ -359,16 +359,16 @@ public class GitHubRepository {
    * @return stars
    */
   @javax.annotation.Nullable
-  public Integer getStars() {
+  public Long getStars() {
     return stars;
   }
 
-  public void setStars(@javax.annotation.Nullable Integer stars) {
+  public void setStars(@javax.annotation.Nullable Long stars) {
     this.stars = stars;
   }
 
 
-  public GitHubRepository forks(@javax.annotation.Nullable Integer forks) {
+  public GitHubRepository forks(@javax.annotation.Nullable Long forks) {
     this.forks = forks;
     return this;
   }
@@ -378,16 +378,16 @@ public class GitHubRepository {
    * @return forks
    */
   @javax.annotation.Nullable
-  public Integer getForks() {
+  public Long getForks() {
     return forks;
   }
 
-  public void setForks(@javax.annotation.Nullable Integer forks) {
+  public void setForks(@javax.annotation.Nullable Long forks) {
     this.forks = forks;
   }
 
 
-  public GitHubRepository issues(@javax.annotation.Nullable Integer issues) {
+  public GitHubRepository issues(@javax.annotation.Nullable Long issues) {
     this.issues = issues;
     return this;
   }
@@ -397,16 +397,16 @@ public class GitHubRepository {
    * @return issues
    */
   @javax.annotation.Nullable
-  public Integer getIssues() {
+  public Long getIssues() {
     return issues;
   }
 
-  public void setIssues(@javax.annotation.Nullable Integer issues) {
+  public void setIssues(@javax.annotation.Nullable Long issues) {
     this.issues = issues;
   }
 
 
-  public GitHubRepository pullRequests(@javax.annotation.Nullable Integer pullRequests) {
+  public GitHubRepository pullRequests(@javax.annotation.Nullable Long pullRequests) {
     this.pullRequests = pullRequests;
     return this;
   }
@@ -416,11 +416,11 @@ public class GitHubRepository {
    * @return pullRequests
    */
   @javax.annotation.Nullable
-  public Integer getPullRequests() {
+  public Long getPullRequests() {
     return pullRequests;
   }
 
-  public void setPullRequests(@javax.annotation.Nullable Integer pullRequests) {
+  public void setPullRequests(@javax.annotation.Nullable Long pullRequests) {
     this.pullRequests = pullRequests;
   }
 
@@ -585,12 +585,12 @@ public class GitHubRepository {
   }
 
 
-  public GitHubRepository participation(@javax.annotation.Nullable List<Integer> participation) {
+  public GitHubRepository participation(@javax.annotation.Nullable List<Long> participation) {
     this.participation = participation;
     return this;
   }
 
-  public GitHubRepository addParticipationItem(Integer participationItem) {
+  public GitHubRepository addParticipationItem(Long participationItem) {
     if (this.participation == null) {
       this.participation = new ArrayList<>();
     }
@@ -603,16 +603,16 @@ public class GitHubRepository {
    * @return participation
    */
   @javax.annotation.Nullable
-  public List<Integer> getParticipation() {
+  public List<Long> getParticipation() {
     return participation;
   }
 
-  public void setParticipation(@javax.annotation.Nullable List<Integer> participation) {
+  public void setParticipation(@javax.annotation.Nullable List<Long> participation) {
     this.participation = participation;
   }
 
 
-  public GitHubRepository updatedAt(@javax.annotation.Nullable String updatedAt) {
+  public GitHubRepository updatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
     return this;
   }
@@ -622,16 +622,16 @@ public class GitHubRepository {
    * @return updatedAt
    */
   @javax.annotation.Nullable
-  public String getUpdatedAt() {
+  public OffsetDateTime getUpdatedAt() {
     return updatedAt;
   }
 
-  public void setUpdatedAt(@javax.annotation.Nullable String updatedAt) {
+  public void setUpdatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
   }
 
 
-  public GitHubRepository updatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public GitHubRepository updatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
     return this;
   }
@@ -641,11 +641,11 @@ public class GitHubRepository {
    * @return updatedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getUpdatedUtc() {
+  public Double getUpdatedUtc() {
     return updatedUtc;
   }
 
-  public void setUpdatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public void setUpdatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
   }
 
@@ -883,9 +883,6 @@ public class GitHubRepository {
       // ensure the optional json data is an array if present
       if (jsonObj.get("participation") != null && !jsonObj.get("participation").isJsonNull() && !jsonObj.get("participation").isJsonArray()) {
         throw new IllegalArgumentException(String.format("Expected the field `participation` to be an array in the JSON string but got `%s`", jsonObj.get("participation").toString()));
-      }
-      if ((jsonObj.get("updated_at") != null && !jsonObj.get("updated_at").isJsonNull()) && !jsonObj.get("updated_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `updated_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("updated_at").toString()));
       }
   }
 

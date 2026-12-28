@@ -15,7 +15,6 @@ package com.scrapebadger.client.api;
 
 import com.scrapebadger.client.ApiException;
 import com.scrapebadger.client.model.AsyncAccepted;
-import java.math.BigDecimal;
 import com.scrapebadger.client.model.HTTPValidationError;
 import java.net.URI;
 import org.junit.jupiter.api.Disabled;
@@ -70,16 +69,16 @@ public class AirbnbApiTest {
     @Test
     public void airbnbGetAvailabilityCalendarTest() throws ApiException {
         String roomId = null;
-        Integer month = null;
-        Integer year = null;
-        Integer months = null;
+        Long month = null;
+        Long year = null;
+        Long months = null;
         String currency = null;
         String locale = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbGetAvailabilityCalendar(roomId, month, year, months, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -96,16 +95,16 @@ public class AirbnbApiTest {
     @Test
     public void airbnbGetExperienceDetailTest() throws ApiException {
         String experienceId = null;
-        Integer adults = null;
-        Integer children = null;
-        Integer infants = null;
+        Long adults = null;
+        Long children = null;
+        Long infants = null;
         String currency = null;
         String locale = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbGetExperienceDetail(experienceId, adults, children, infants, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -122,14 +121,14 @@ public class AirbnbApiTest {
     @Test
     public void airbnbGetListingDetailTest() throws ApiException {
         String roomId = null;
-        Integer adults = null;
+        Long adults = null;
         String currency = null;
         String locale = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbGetListingDetail(roomId, adults, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -146,8 +145,8 @@ public class AirbnbApiTest {
     @Test
     public void airbnbGetListingReviewsTest() throws ApiException {
         String roomId = null;
-        Integer limit = null;
-        Integer offset = null;
+        Long limit = null;
+        Long offset = null;
         String sort = null;
         String currency = null;
         String locale = null;
@@ -155,7 +154,7 @@ public class AirbnbApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbGetListingReviews(roomId, limit, offset, sort, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -179,7 +178,7 @@ public class AirbnbApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbSearchExperiences(location, cursor, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -196,31 +195,31 @@ public class AirbnbApiTest {
     @Test
     public void airbnbSearchStaysTest() throws ApiException {
         String location = null;
-        BigDecimal neLat = null;
-        BigDecimal neLng = null;
-        BigDecimal swLat = null;
-        BigDecimal swLng = null;
+        Double neLat = null;
+        Double neLng = null;
+        Double swLat = null;
+        Double swLng = null;
         String checkIn = null;
         String checkOut = null;
-        Integer adults = null;
-        Integer children = null;
-        Integer infants = null;
-        Integer pets = null;
-        Integer priceMin = null;
-        Integer priceMax = null;
-        Integer minBedrooms = null;
-        Integer minBeds = null;
-        Integer minBathrooms = null;
+        Long adults = null;
+        Long children = null;
+        Long infants = null;
+        Long pets = null;
+        Long priceMin = null;
+        Long priceMax = null;
+        Long minBedrooms = null;
+        Long minBeds = null;
+        Long minBathrooms = null;
         String roomType = null;
         String cursor = null;
-        Integer limit = null;
+        Long limit = null;
         String currency = null;
         String locale = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.airbnbSearchStays(location, neLat, neLng, swLat, swLng, checkIn, checkOut, adults, children, infants, pets, priceMin, priceMax, minBedrooms, minBeds, minBathrooms, roomType, cursor, limit, currency, locale, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

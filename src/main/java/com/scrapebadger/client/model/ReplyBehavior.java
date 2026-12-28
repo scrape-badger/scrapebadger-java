@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -55,22 +54,22 @@ public class ReplyBehavior {
   public static final String SERIALIZED_NAME_REPLY_PERCENTAGE = "reply_percentage";
   @SerializedName(SERIALIZED_NAME_REPLY_PERCENTAGE)
   @javax.annotation.Nonnull
-  private BigDecimal replyPercentage;
+  private Double replyPercentage;
 
   public static final String SERIALIZED_NAME_AVERAGE_DAYS_TO_REPLY = "average_days_to_reply";
   @SerializedName(SERIALIZED_NAME_AVERAGE_DAYS_TO_REPLY)
   @javax.annotation.Nonnull
-  private BigDecimal averageDaysToReply;
+  private Double averageDaysToReply;
 
   public static final String SERIALIZED_NAME_NEGATIVE_REVIEWS_COUNT = "negative_reviews_count";
   @SerializedName(SERIALIZED_NAME_NEGATIVE_REVIEWS_COUNT)
   @javax.annotation.Nonnull
-  private Integer negativeReviewsCount;
+  private Long negativeReviewsCount;
 
   public static final String SERIALIZED_NAME_NEGATIVE_REVIEWS_WITH_REPLIES_COUNT = "negative_reviews_with_replies_count";
   @SerializedName(SERIALIZED_NAME_NEGATIVE_REVIEWS_WITH_REPLIES_COUNT)
   @javax.annotation.Nonnull
-  private Integer negativeReviewsWithRepliesCount;
+  private Long negativeReviewsWithRepliesCount;
 
   public static final String SERIALIZED_NAME_LAST_REPLY_TO_NEGATIVE_REVIEW_AT = "last_reply_to_negative_review_at";
   @SerializedName(SERIALIZED_NAME_LAST_REPLY_TO_NEGATIVE_REVIEW_AT)
@@ -80,7 +79,7 @@ public class ReplyBehavior {
   public ReplyBehavior() {
   }
 
-  public ReplyBehavior replyPercentage(@javax.annotation.Nonnull BigDecimal replyPercentage) {
+  public ReplyBehavior replyPercentage(@javax.annotation.Nonnull Double replyPercentage) {
     this.replyPercentage = replyPercentage;
     return this;
   }
@@ -90,16 +89,16 @@ public class ReplyBehavior {
    * @return replyPercentage
    */
   @javax.annotation.Nonnull
-  public BigDecimal getReplyPercentage() {
+  public Double getReplyPercentage() {
     return replyPercentage;
   }
 
-  public void setReplyPercentage(@javax.annotation.Nonnull BigDecimal replyPercentage) {
+  public void setReplyPercentage(@javax.annotation.Nonnull Double replyPercentage) {
     this.replyPercentage = replyPercentage;
   }
 
 
-  public ReplyBehavior averageDaysToReply(@javax.annotation.Nonnull BigDecimal averageDaysToReply) {
+  public ReplyBehavior averageDaysToReply(@javax.annotation.Nonnull Double averageDaysToReply) {
     this.averageDaysToReply = averageDaysToReply;
     return this;
   }
@@ -109,16 +108,16 @@ public class ReplyBehavior {
    * @return averageDaysToReply
    */
   @javax.annotation.Nonnull
-  public BigDecimal getAverageDaysToReply() {
+  public Double getAverageDaysToReply() {
     return averageDaysToReply;
   }
 
-  public void setAverageDaysToReply(@javax.annotation.Nonnull BigDecimal averageDaysToReply) {
+  public void setAverageDaysToReply(@javax.annotation.Nonnull Double averageDaysToReply) {
     this.averageDaysToReply = averageDaysToReply;
   }
 
 
-  public ReplyBehavior negativeReviewsCount(@javax.annotation.Nonnull Integer negativeReviewsCount) {
+  public ReplyBehavior negativeReviewsCount(@javax.annotation.Nonnull Long negativeReviewsCount) {
     this.negativeReviewsCount = negativeReviewsCount;
     return this;
   }
@@ -128,16 +127,16 @@ public class ReplyBehavior {
    * @return negativeReviewsCount
    */
   @javax.annotation.Nonnull
-  public Integer getNegativeReviewsCount() {
+  public Long getNegativeReviewsCount() {
     return negativeReviewsCount;
   }
 
-  public void setNegativeReviewsCount(@javax.annotation.Nonnull Integer negativeReviewsCount) {
+  public void setNegativeReviewsCount(@javax.annotation.Nonnull Long negativeReviewsCount) {
     this.negativeReviewsCount = negativeReviewsCount;
   }
 
 
-  public ReplyBehavior negativeReviewsWithRepliesCount(@javax.annotation.Nonnull Integer negativeReviewsWithRepliesCount) {
+  public ReplyBehavior negativeReviewsWithRepliesCount(@javax.annotation.Nonnull Long negativeReviewsWithRepliesCount) {
     this.negativeReviewsWithRepliesCount = negativeReviewsWithRepliesCount;
     return this;
   }
@@ -147,11 +146,11 @@ public class ReplyBehavior {
    * @return negativeReviewsWithRepliesCount
    */
   @javax.annotation.Nonnull
-  public Integer getNegativeReviewsWithRepliesCount() {
+  public Long getNegativeReviewsWithRepliesCount() {
     return negativeReviewsWithRepliesCount;
   }
 
-  public void setNegativeReviewsWithRepliesCount(@javax.annotation.Nonnull Integer negativeReviewsWithRepliesCount) {
+  public void setNegativeReviewsWithRepliesCount(@javax.annotation.Nonnull Long negativeReviewsWithRepliesCount) {
     this.negativeReviewsWithRepliesCount = negativeReviewsWithRepliesCount;
   }
 

@@ -22,7 +22,6 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroRatedOffer;
 import com.scrapebadger.client.model.AllegroSellerReply;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -79,7 +78,7 @@ public class AllegroRating {
   public static final String SERIALIZED_NAME_EDITED_UTC = "edited_utc";
   @SerializedName(SERIALIZED_NAME_EDITED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal editedUtc;
+  private Double editedUtc;
 
   public static final String SERIALIZED_NAME_EXCLUSION_CODE = "exclusion_code";
   @SerializedName(SERIALIZED_NAME_EXCLUSION_CODE)
@@ -139,7 +138,7 @@ public class AllegroRating {
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nonnull
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public static final String SERIALIZED_NAME_UPDATED_AT = "updated_at";
   @SerializedName(SERIALIZED_NAME_UPDATED_AT)
@@ -149,7 +148,7 @@ public class AllegroRating {
   public static final String SERIALIZED_NAME_UPDATED_UTC = "updated_utc";
   @SerializedName(SERIALIZED_NAME_UPDATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal updatedUtc;
+  private Double updatedUtc;
 
   public AllegroRating() {
   }
@@ -230,7 +229,7 @@ public class AllegroRating {
   }
 
 
-  public AllegroRating editedUtc(@javax.annotation.Nullable BigDecimal editedUtc) {
+  public AllegroRating editedUtc(@javax.annotation.Nullable Double editedUtc) {
     this.editedUtc = editedUtc;
     return this;
   }
@@ -240,11 +239,11 @@ public class AllegroRating {
    * @return editedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getEditedUtc() {
+  public Double getEditedUtc() {
     return editedUtc;
   }
 
-  public void setEditedUtc(@javax.annotation.Nullable BigDecimal editedUtc) {
+  public void setEditedUtc(@javax.annotation.Nullable Double editedUtc) {
     this.editedUtc = editedUtc;
   }
 
@@ -474,7 +473,7 @@ public class AllegroRating {
   }
 
 
-  public AllegroRating createdUtc(@javax.annotation.Nonnull BigDecimal createdUtc) {
+  public AllegroRating createdUtc(@javax.annotation.Nonnull Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -484,11 +483,11 @@ public class AllegroRating {
    * @return createdUtc
    */
   @javax.annotation.Nonnull
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nonnull BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nonnull Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 
@@ -512,7 +511,7 @@ public class AllegroRating {
   }
 
 
-  public AllegroRating updatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public AllegroRating updatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
     return this;
   }
@@ -522,11 +521,11 @@ public class AllegroRating {
    * @return updatedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getUpdatedUtc() {
+  public Double getUpdatedUtc() {
     return updatedUtc;
   }
 
-  public void setUpdatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public void setUpdatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
   }
 

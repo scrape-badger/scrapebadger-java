@@ -82,7 +82,7 @@ public class AccountApiTest {
      */
     @Test
     public void accountWebhookDeliveriesTest() throws ApiException {
-        Integer limit = null;
+        Long limit = null;
         WebhookDeliveries response = api.accountWebhookDeliveries(limit);
         // TODO: test validations
     }

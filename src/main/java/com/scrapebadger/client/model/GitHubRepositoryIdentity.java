@@ -24,7 +24,7 @@ import com.scrapebadger.client.model.GitHubRepositoryAccount;
 import com.scrapebadger.client.model.GitHubRepositoryLicense;
 import com.scrapebadger.client.model.GitHubRepositoryReference;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -86,7 +86,7 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_ID = "id";
   @SerializedName(SERIALIZED_NAME_ID)
   @javax.annotation.Nullable
-  private Integer id;
+  private Long id;
 
   public static final String SERIALIZED_NAME_NODE_ID = "node_id";
   @SerializedName(SERIALIZED_NAME_NODE_ID)
@@ -191,32 +191,32 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_STARS = "stars";
   @SerializedName(SERIALIZED_NAME_STARS)
   @javax.annotation.Nullable
-  private Integer stars;
+  private Long stars;
 
   public static final String SERIALIZED_NAME_WATCHERS = "watchers";
   @SerializedName(SERIALIZED_NAME_WATCHERS)
   @javax.annotation.Nullable
-  private Integer watchers;
+  private Long watchers;
 
   public static final String SERIALIZED_NAME_FORKS = "forks";
   @SerializedName(SERIALIZED_NAME_FORKS)
   @javax.annotation.Nullable
-  private Integer forks;
+  private Long forks;
 
   public static final String SERIALIZED_NAME_NETWORK_COUNT = "network_count";
   @SerializedName(SERIALIZED_NAME_NETWORK_COUNT)
   @javax.annotation.Nullable
-  private Integer networkCount;
+  private Long networkCount;
 
   public static final String SERIALIZED_NAME_OPEN_ISSUES_COUNT = "open_issues_count";
   @SerializedName(SERIALIZED_NAME_OPEN_ISSUES_COUNT)
   @javax.annotation.Nullable
-  private Integer openIssuesCount;
+  private Long openIssuesCount;
 
   public static final String SERIALIZED_NAME_OPEN_PULL_REQUESTS_COUNT = "open_pull_requests_count";
   @SerializedName(SERIALIZED_NAME_OPEN_PULL_REQUESTS_COUNT)
   @javax.annotation.Nullable
-  private Integer openPullRequestsCount;
+  private Long openPullRequestsCount;
 
   public static final String SERIALIZED_NAME_OPEN_ISSUES_COUNT_APPROXIMATE = "open_issues_count_approximate";
   @SerializedName(SERIALIZED_NAME_OPEN_ISSUES_COUNT_APPROXIMATE)
@@ -251,12 +251,12 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_OPEN_ISSUES_AND_PULL_REQUESTS_COUNT = "open_issues_and_pull_requests_count";
   @SerializedName(SERIALIZED_NAME_OPEN_ISSUES_AND_PULL_REQUESTS_COUNT)
   @javax.annotation.Nullable
-  private Integer openIssuesAndPullRequestsCount;
+  private Long openIssuesAndPullRequestsCount;
 
   public static final String SERIALIZED_NAME_COMMITS_COUNT = "commits_count";
   @SerializedName(SERIALIZED_NAME_COMMITS_COUNT)
   @javax.annotation.Nullable
-  private Integer commitsCount;
+  private Long commitsCount;
 
   public static final String SERIALIZED_NAME_COMMITS_DISPLAY = "commits_display";
   @SerializedName(SERIALIZED_NAME_COMMITS_DISPLAY)
@@ -271,7 +271,7 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_BRANCHES_COUNT = "branches_count";
   @SerializedName(SERIALIZED_NAME_BRANCHES_COUNT)
   @javax.annotation.Nullable
-  private Integer branchesCount;
+  private Long branchesCount;
 
   public static final String SERIALIZED_NAME_BRANCHES_COUNT_APPROXIMATE = "branches_count_approximate";
   @SerializedName(SERIALIZED_NAME_BRANCHES_COUNT_APPROXIMATE)
@@ -281,17 +281,17 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_TAGS_COUNT = "tags_count";
   @SerializedName(SERIALIZED_NAME_TAGS_COUNT)
   @javax.annotation.Nullable
-  private Integer tagsCount;
+  private Long tagsCount;
 
   public static final String SERIALIZED_NAME_RELEASES_COUNT = "releases_count";
   @SerializedName(SERIALIZED_NAME_RELEASES_COUNT)
   @javax.annotation.Nullable
-  private Integer releasesCount;
+  private Long releasesCount;
 
   public static final String SERIALIZED_NAME_CONTRIBUTORS_COUNT = "contributors_count";
   @SerializedName(SERIALIZED_NAME_CONTRIBUTORS_COUNT)
   @javax.annotation.Nullable
-  private Integer contributorsCount;
+  private Long contributorsCount;
 
   public static final String SERIALIZED_NAME_CONTRIBUTORS_COUNT_APPROXIMATE = "contributors_count_approximate";
   @SerializedName(SERIALIZED_NAME_CONTRIBUTORS_COUNT_APPROXIMATE)
@@ -301,7 +301,7 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_USED_BY_COUNT = "used_by_count";
   @SerializedName(SERIALIZED_NAME_USED_BY_COUNT)
   @javax.annotation.Nullable
-  private Integer usedByCount;
+  private Long usedByCount;
 
   public static final String SERIALIZED_NAME_USED_BY_COUNT_APPROXIMATE = "used_by_count_approximate";
   @SerializedName(SERIALIZED_NAME_USED_BY_COUNT_APPROXIMATE)
@@ -311,12 +311,12 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_SECURITY_ADVISORIES_COUNT = "security_advisories_count";
   @SerializedName(SERIALIZED_NAME_SECURITY_ADVISORIES_COUNT)
   @javax.annotation.Nullable
-  private Integer securityAdvisoriesCount;
+  private Long securityAdvisoriesCount;
 
   public static final String SERIALIZED_NAME_FILES_COUNT = "files_count";
   @SerializedName(SERIALIZED_NAME_FILES_COUNT)
   @javax.annotation.Nullable
-  private Integer filesCount;
+  private Long filesCount;
 
   public static final String SERIALIZED_NAME_FILES_TRUNCATED = "files_truncated";
   @SerializedName(SERIALIZED_NAME_FILES_TRUNCATED)
@@ -396,7 +396,7 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_SIZE_KB = "size_kb";
   @SerializedName(SERIALIZED_NAME_SIZE_KB)
   @javax.annotation.Nullable
-  private Integer sizeKb;
+  private Long sizeKb;
 
   public static final String SERIALIZED_NAME_CLONE_URL = "clone_url";
   @SerializedName(SERIALIZED_NAME_CLONE_URL)
@@ -431,32 +431,32 @@ public class GitHubRepositoryIdentity {
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
   @javax.annotation.Nullable
-  private String createdAt;
+  private OffsetDateTime createdAt;
 
   public static final String SERIALIZED_NAME_CREATED_UTC = "created_utc";
   @SerializedName(SERIALIZED_NAME_CREATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal createdUtc;
+  private Double createdUtc;
 
   public static final String SERIALIZED_NAME_UPDATED_AT = "updated_at";
   @SerializedName(SERIALIZED_NAME_UPDATED_AT)
   @javax.annotation.Nullable
-  private String updatedAt;
+  private OffsetDateTime updatedAt;
 
   public static final String SERIALIZED_NAME_UPDATED_UTC = "updated_utc";
   @SerializedName(SERIALIZED_NAME_UPDATED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal updatedUtc;
+  private Double updatedUtc;
 
   public static final String SERIALIZED_NAME_PUSHED_AT = "pushed_at";
   @SerializedName(SERIALIZED_NAME_PUSHED_AT)
   @javax.annotation.Nullable
-  private String pushedAt;
+  private OffsetDateTime pushedAt;
 
   public static final String SERIALIZED_NAME_PUSHED_UTC = "pushed_utc";
   @SerializedName(SERIALIZED_NAME_PUSHED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal pushedUtc;
+  private Double pushedUtc;
 
   public GitHubRepositoryIdentity() {
   }
@@ -556,7 +556,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity id(@javax.annotation.Nullable Integer id) {
+  public GitHubRepositoryIdentity id(@javax.annotation.Nullable Long id) {
     this.id = id;
     return this;
   }
@@ -566,11 +566,11 @@ public class GitHubRepositoryIdentity {
    * @return id
    */
   @javax.annotation.Nullable
-  public Integer getId() {
+  public Long getId() {
     return id;
   }
 
-  public void setId(@javax.annotation.Nullable Integer id) {
+  public void setId(@javax.annotation.Nullable Long id) {
     this.id = id;
   }
 
@@ -963,7 +963,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity stars(@javax.annotation.Nullable Integer stars) {
+  public GitHubRepositoryIdentity stars(@javax.annotation.Nullable Long stars) {
     this.stars = stars;
     return this;
   }
@@ -973,35 +973,35 @@ public class GitHubRepositoryIdentity {
    * @return stars
    */
   @javax.annotation.Nullable
-  public Integer getStars() {
+  public Long getStars() {
     return stars;
   }
 
-  public void setStars(@javax.annotation.Nullable Integer stars) {
+  public void setStars(@javax.annotation.Nullable Long stars) {
     this.stars = stars;
   }
 
 
-  public GitHubRepositoryIdentity watchers(@javax.annotation.Nullable Integer watchers) {
+  public GitHubRepositoryIdentity watchers(@javax.annotation.Nullable Long watchers) {
     this.watchers = watchers;
     return this;
   }
 
   /**
-   * Get watchers
+   * Actual subscribers, not REST watchers_count&#39;s star alias.
    * @return watchers
    */
   @javax.annotation.Nullable
-  public Integer getWatchers() {
+  public Long getWatchers() {
     return watchers;
   }
 
-  public void setWatchers(@javax.annotation.Nullable Integer watchers) {
+  public void setWatchers(@javax.annotation.Nullable Long watchers) {
     this.watchers = watchers;
   }
 
 
-  public GitHubRepositoryIdentity forks(@javax.annotation.Nullable Integer forks) {
+  public GitHubRepositoryIdentity forks(@javax.annotation.Nullable Long forks) {
     this.forks = forks;
     return this;
   }
@@ -1011,16 +1011,16 @@ public class GitHubRepositoryIdentity {
    * @return forks
    */
   @javax.annotation.Nullable
-  public Integer getForks() {
+  public Long getForks() {
     return forks;
   }
 
-  public void setForks(@javax.annotation.Nullable Integer forks) {
+  public void setForks(@javax.annotation.Nullable Long forks) {
     this.forks = forks;
   }
 
 
-  public GitHubRepositoryIdentity networkCount(@javax.annotation.Nullable Integer networkCount) {
+  public GitHubRepositoryIdentity networkCount(@javax.annotation.Nullable Long networkCount) {
     this.networkCount = networkCount;
     return this;
   }
@@ -1030,35 +1030,35 @@ public class GitHubRepositoryIdentity {
    * @return networkCount
    */
   @javax.annotation.Nullable
-  public Integer getNetworkCount() {
+  public Long getNetworkCount() {
     return networkCount;
   }
 
-  public void setNetworkCount(@javax.annotation.Nullable Integer networkCount) {
+  public void setNetworkCount(@javax.annotation.Nullable Long networkCount) {
     this.networkCount = networkCount;
   }
 
 
-  public GitHubRepositoryIdentity openIssuesCount(@javax.annotation.Nullable Integer openIssuesCount) {
+  public GitHubRepositoryIdentity openIssuesCount(@javax.annotation.Nullable Long openIssuesCount) {
     this.openIssuesCount = openIssuesCount;
     return this;
   }
 
   /**
-   * Get openIssuesCount
+   * Website issue badge, excluding pull requests.
    * @return openIssuesCount
    */
   @javax.annotation.Nullable
-  public Integer getOpenIssuesCount() {
+  public Long getOpenIssuesCount() {
     return openIssuesCount;
   }
 
-  public void setOpenIssuesCount(@javax.annotation.Nullable Integer openIssuesCount) {
+  public void setOpenIssuesCount(@javax.annotation.Nullable Long openIssuesCount) {
     this.openIssuesCount = openIssuesCount;
   }
 
 
-  public GitHubRepositoryIdentity openPullRequestsCount(@javax.annotation.Nullable Integer openPullRequestsCount) {
+  public GitHubRepositoryIdentity openPullRequestsCount(@javax.annotation.Nullable Long openPullRequestsCount) {
     this.openPullRequestsCount = openPullRequestsCount;
     return this;
   }
@@ -1068,11 +1068,11 @@ public class GitHubRepositoryIdentity {
    * @return openPullRequestsCount
    */
   @javax.annotation.Nullable
-  public Integer getOpenPullRequestsCount() {
+  public Long getOpenPullRequestsCount() {
     return openPullRequestsCount;
   }
 
-  public void setOpenPullRequestsCount(@javax.annotation.Nullable Integer openPullRequestsCount) {
+  public void setOpenPullRequestsCount(@javax.annotation.Nullable Long openPullRequestsCount) {
     this.openPullRequestsCount = openPullRequestsCount;
   }
 
@@ -1191,26 +1191,26 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity openIssuesAndPullRequestsCount(@javax.annotation.Nullable Integer openIssuesAndPullRequestsCount) {
+  public GitHubRepositoryIdentity openIssuesAndPullRequestsCount(@javax.annotation.Nullable Long openIssuesAndPullRequestsCount) {
     this.openIssuesAndPullRequestsCount = openIssuesAndPullRequestsCount;
     return this;
   }
 
   /**
-   * Get openIssuesAndPullRequestsCount
+   * Combined public REST count, when available.
    * @return openIssuesAndPullRequestsCount
    */
   @javax.annotation.Nullable
-  public Integer getOpenIssuesAndPullRequestsCount() {
+  public Long getOpenIssuesAndPullRequestsCount() {
     return openIssuesAndPullRequestsCount;
   }
 
-  public void setOpenIssuesAndPullRequestsCount(@javax.annotation.Nullable Integer openIssuesAndPullRequestsCount) {
+  public void setOpenIssuesAndPullRequestsCount(@javax.annotation.Nullable Long openIssuesAndPullRequestsCount) {
     this.openIssuesAndPullRequestsCount = openIssuesAndPullRequestsCount;
   }
 
 
-  public GitHubRepositoryIdentity commitsCount(@javax.annotation.Nullable Integer commitsCount) {
+  public GitHubRepositoryIdentity commitsCount(@javax.annotation.Nullable Long commitsCount) {
     this.commitsCount = commitsCount;
     return this;
   }
@@ -1220,11 +1220,11 @@ public class GitHubRepositoryIdentity {
    * @return commitsCount
    */
   @javax.annotation.Nullable
-  public Integer getCommitsCount() {
+  public Long getCommitsCount() {
     return commitsCount;
   }
 
-  public void setCommitsCount(@javax.annotation.Nullable Integer commitsCount) {
+  public void setCommitsCount(@javax.annotation.Nullable Long commitsCount) {
     this.commitsCount = commitsCount;
   }
 
@@ -1267,7 +1267,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity branchesCount(@javax.annotation.Nullable Integer branchesCount) {
+  public GitHubRepositoryIdentity branchesCount(@javax.annotation.Nullable Long branchesCount) {
     this.branchesCount = branchesCount;
     return this;
   }
@@ -1277,11 +1277,11 @@ public class GitHubRepositoryIdentity {
    * @return branchesCount
    */
   @javax.annotation.Nullable
-  public Integer getBranchesCount() {
+  public Long getBranchesCount() {
     return branchesCount;
   }
 
-  public void setBranchesCount(@javax.annotation.Nullable Integer branchesCount) {
+  public void setBranchesCount(@javax.annotation.Nullable Long branchesCount) {
     this.branchesCount = branchesCount;
   }
 
@@ -1305,7 +1305,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity tagsCount(@javax.annotation.Nullable Integer tagsCount) {
+  public GitHubRepositoryIdentity tagsCount(@javax.annotation.Nullable Long tagsCount) {
     this.tagsCount = tagsCount;
     return this;
   }
@@ -1315,16 +1315,16 @@ public class GitHubRepositoryIdentity {
    * @return tagsCount
    */
   @javax.annotation.Nullable
-  public Integer getTagsCount() {
+  public Long getTagsCount() {
     return tagsCount;
   }
 
-  public void setTagsCount(@javax.annotation.Nullable Integer tagsCount) {
+  public void setTagsCount(@javax.annotation.Nullable Long tagsCount) {
     this.tagsCount = tagsCount;
   }
 
 
-  public GitHubRepositoryIdentity releasesCount(@javax.annotation.Nullable Integer releasesCount) {
+  public GitHubRepositoryIdentity releasesCount(@javax.annotation.Nullable Long releasesCount) {
     this.releasesCount = releasesCount;
     return this;
   }
@@ -1334,16 +1334,16 @@ public class GitHubRepositoryIdentity {
    * @return releasesCount
    */
   @javax.annotation.Nullable
-  public Integer getReleasesCount() {
+  public Long getReleasesCount() {
     return releasesCount;
   }
 
-  public void setReleasesCount(@javax.annotation.Nullable Integer releasesCount) {
+  public void setReleasesCount(@javax.annotation.Nullable Long releasesCount) {
     this.releasesCount = releasesCount;
   }
 
 
-  public GitHubRepositoryIdentity contributorsCount(@javax.annotation.Nullable Integer contributorsCount) {
+  public GitHubRepositoryIdentity contributorsCount(@javax.annotation.Nullable Long contributorsCount) {
     this.contributorsCount = contributorsCount;
     return this;
   }
@@ -1353,11 +1353,11 @@ public class GitHubRepositoryIdentity {
    * @return contributorsCount
    */
   @javax.annotation.Nullable
-  public Integer getContributorsCount() {
+  public Long getContributorsCount() {
     return contributorsCount;
   }
 
-  public void setContributorsCount(@javax.annotation.Nullable Integer contributorsCount) {
+  public void setContributorsCount(@javax.annotation.Nullable Long contributorsCount) {
     this.contributorsCount = contributorsCount;
   }
 
@@ -1381,7 +1381,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity usedByCount(@javax.annotation.Nullable Integer usedByCount) {
+  public GitHubRepositoryIdentity usedByCount(@javax.annotation.Nullable Long usedByCount) {
     this.usedByCount = usedByCount;
     return this;
   }
@@ -1391,11 +1391,11 @@ public class GitHubRepositoryIdentity {
    * @return usedByCount
    */
   @javax.annotation.Nullable
-  public Integer getUsedByCount() {
+  public Long getUsedByCount() {
     return usedByCount;
   }
 
-  public void setUsedByCount(@javax.annotation.Nullable Integer usedByCount) {
+  public void setUsedByCount(@javax.annotation.Nullable Long usedByCount) {
     this.usedByCount = usedByCount;
   }
 
@@ -1419,7 +1419,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity securityAdvisoriesCount(@javax.annotation.Nullable Integer securityAdvisoriesCount) {
+  public GitHubRepositoryIdentity securityAdvisoriesCount(@javax.annotation.Nullable Long securityAdvisoriesCount) {
     this.securityAdvisoriesCount = securityAdvisoriesCount;
     return this;
   }
@@ -1429,30 +1429,30 @@ public class GitHubRepositoryIdentity {
    * @return securityAdvisoriesCount
    */
   @javax.annotation.Nullable
-  public Integer getSecurityAdvisoriesCount() {
+  public Long getSecurityAdvisoriesCount() {
     return securityAdvisoriesCount;
   }
 
-  public void setSecurityAdvisoriesCount(@javax.annotation.Nullable Integer securityAdvisoriesCount) {
+  public void setSecurityAdvisoriesCount(@javax.annotation.Nullable Long securityAdvisoriesCount) {
     this.securityAdvisoriesCount = securityAdvisoriesCount;
   }
 
 
-  public GitHubRepositoryIdentity filesCount(@javax.annotation.Nullable Integer filesCount) {
+  public GitHubRepositoryIdentity filesCount(@javax.annotation.Nullable Long filesCount) {
     this.filesCount = filesCount;
     return this;
   }
 
   /**
-   * Get filesCount
+   * Root entries, including directories; not a recursive file count.
    * @return filesCount
    */
   @javax.annotation.Nullable
-  public Integer getFilesCount() {
+  public Long getFilesCount() {
     return filesCount;
   }
 
-  public void setFilesCount(@javax.annotation.Nullable Integer filesCount) {
+  public void setFilesCount(@javax.annotation.Nullable Long filesCount) {
     this.filesCount = filesCount;
   }
 
@@ -1742,7 +1742,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity sizeKb(@javax.annotation.Nullable Integer sizeKb) {
+  public GitHubRepositoryIdentity sizeKb(@javax.annotation.Nullable Long sizeKb) {
     this.sizeKb = sizeKb;
     return this;
   }
@@ -1752,11 +1752,11 @@ public class GitHubRepositoryIdentity {
    * @return sizeKb
    */
   @javax.annotation.Nullable
-  public Integer getSizeKb() {
+  public Long getSizeKb() {
     return sizeKb;
   }
 
-  public void setSizeKb(@javax.annotation.Nullable Integer sizeKb) {
+  public void setSizeKb(@javax.annotation.Nullable Long sizeKb) {
     this.sizeKb = sizeKb;
   }
 
@@ -1875,7 +1875,7 @@ public class GitHubRepositoryIdentity {
   }
 
 
-  public GitHubRepositoryIdentity createdAt(@javax.annotation.Nullable String createdAt) {
+  public GitHubRepositoryIdentity createdAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
     return this;
   }
@@ -1885,16 +1885,16 @@ public class GitHubRepositoryIdentity {
    * @return createdAt
    */
   @javax.annotation.Nullable
-  public String getCreatedAt() {
+  public OffsetDateTime getCreatedAt() {
     return createdAt;
   }
 
-  public void setCreatedAt(@javax.annotation.Nullable String createdAt) {
+  public void setCreatedAt(@javax.annotation.Nullable OffsetDateTime createdAt) {
     this.createdAt = createdAt;
   }
 
 
-  public GitHubRepositoryIdentity createdUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public GitHubRepositoryIdentity createdUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
     return this;
   }
@@ -1904,16 +1904,16 @@ public class GitHubRepositoryIdentity {
    * @return createdUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getCreatedUtc() {
+  public Double getCreatedUtc() {
     return createdUtc;
   }
 
-  public void setCreatedUtc(@javax.annotation.Nullable BigDecimal createdUtc) {
+  public void setCreatedUtc(@javax.annotation.Nullable Double createdUtc) {
     this.createdUtc = createdUtc;
   }
 
 
-  public GitHubRepositoryIdentity updatedAt(@javax.annotation.Nullable String updatedAt) {
+  public GitHubRepositoryIdentity updatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
     return this;
   }
@@ -1923,16 +1923,16 @@ public class GitHubRepositoryIdentity {
    * @return updatedAt
    */
   @javax.annotation.Nullable
-  public String getUpdatedAt() {
+  public OffsetDateTime getUpdatedAt() {
     return updatedAt;
   }
 
-  public void setUpdatedAt(@javax.annotation.Nullable String updatedAt) {
+  public void setUpdatedAt(@javax.annotation.Nullable OffsetDateTime updatedAt) {
     this.updatedAt = updatedAt;
   }
 
 
-  public GitHubRepositoryIdentity updatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public GitHubRepositoryIdentity updatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
     return this;
   }
@@ -1942,16 +1942,16 @@ public class GitHubRepositoryIdentity {
    * @return updatedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getUpdatedUtc() {
+  public Double getUpdatedUtc() {
     return updatedUtc;
   }
 
-  public void setUpdatedUtc(@javax.annotation.Nullable BigDecimal updatedUtc) {
+  public void setUpdatedUtc(@javax.annotation.Nullable Double updatedUtc) {
     this.updatedUtc = updatedUtc;
   }
 
 
-  public GitHubRepositoryIdentity pushedAt(@javax.annotation.Nullable String pushedAt) {
+  public GitHubRepositoryIdentity pushedAt(@javax.annotation.Nullable OffsetDateTime pushedAt) {
     this.pushedAt = pushedAt;
     return this;
   }
@@ -1961,16 +1961,16 @@ public class GitHubRepositoryIdentity {
    * @return pushedAt
    */
   @javax.annotation.Nullable
-  public String getPushedAt() {
+  public OffsetDateTime getPushedAt() {
     return pushedAt;
   }
 
-  public void setPushedAt(@javax.annotation.Nullable String pushedAt) {
+  public void setPushedAt(@javax.annotation.Nullable OffsetDateTime pushedAt) {
     this.pushedAt = pushedAt;
   }
 
 
-  public GitHubRepositoryIdentity pushedUtc(@javax.annotation.Nullable BigDecimal pushedUtc) {
+  public GitHubRepositoryIdentity pushedUtc(@javax.annotation.Nullable Double pushedUtc) {
     this.pushedUtc = pushedUtc;
     return this;
   }
@@ -1980,11 +1980,11 @@ public class GitHubRepositoryIdentity {
    * @return pushedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getPushedUtc() {
+  public Double getPushedUtc() {
     return pushedUtc;
   }
 
-  public void setPushedUtc(@javax.annotation.Nullable BigDecimal pushedUtc) {
+  public void setPushedUtc(@javax.annotation.Nullable Double pushedUtc) {
     this.pushedUtc = pushedUtc;
   }
 
@@ -2431,15 +2431,6 @@ public class GitHubRepositoryIdentity {
       }
       if ((jsonObj.get("mirror_url") != null && !jsonObj.get("mirror_url").isJsonNull()) && !jsonObj.get("mirror_url").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `mirror_url` to be a primitive type in the JSON string but got `%s`", jsonObj.get("mirror_url").toString()));
-      }
-      if ((jsonObj.get("created_at") != null && !jsonObj.get("created_at").isJsonNull()) && !jsonObj.get("created_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `created_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("created_at").toString()));
-      }
-      if ((jsonObj.get("updated_at") != null && !jsonObj.get("updated_at").isJsonNull()) && !jsonObj.get("updated_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `updated_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("updated_at").toString()));
-      }
-      if ((jsonObj.get("pushed_at") != null && !jsonObj.get("pushed_at").isJsonNull()) && !jsonObj.get("pushed_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `pushed_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("pushed_at").toString()));
       }
   }
 

@@ -7,8 +7,8 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**count** | **Integer** |  |  |
-|**percent** | **Integer** |  |  |
+|**count** | **Long** |  |  |
+|**percent** | **Long** |  |  |
 
 
 

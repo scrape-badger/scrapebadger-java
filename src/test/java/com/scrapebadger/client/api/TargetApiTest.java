@@ -41,15 +41,15 @@ public class TargetApiTest {
     @Test
     public void targetBrowseACategoryTest() throws ApiException {
         String categoryId = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String storeId = null;
         String zipCode = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetBrowseACategory(categoryId, page, pageSize, storeId, zipCode, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -64,12 +64,12 @@ public class TargetApiTest {
     @Test
     public void targetFindNearbyStoresTest() throws ApiException {
         String zipCode = null;
-        Integer limit = null;
+        Long limit = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetFindNearbyStores(zipCode, limit, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -88,7 +88,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetCategories(categoryId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -104,12 +104,12 @@ public class TargetApiTest {
     public void targetGetProductAvailabilityTest() throws ApiException {
         String tcin = null;
         String zipCode = null;
-        Integer limit = null;
+        Long limit = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetProductAvailability(tcin, zipCode, limit, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -130,7 +130,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetProductDetail(tcin, storeId, zipCode, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -145,13 +145,13 @@ public class TargetApiTest {
     @Test
     public void targetGetProductQuestionsTest() throws ApiException {
         String tcin = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetProductQuestions(tcin, page, pageSize, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -166,14 +166,14 @@ public class TargetApiTest {
     @Test
     public void targetGetProductReviewsTest() throws ApiException {
         String tcin = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String sort = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetProductReviews(tcin, page, pageSize, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -192,7 +192,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetSearchSuggestions(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -211,7 +211,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetGetStoreDetail(storeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -229,7 +229,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetListSupportedMarkets(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
@@ -244,8 +244,8 @@ public class TargetApiTest {
     @Test
     public void targetSearchProductsTest() throws ApiException {
         String query = null;
-        Integer page = null;
-        Integer pageSize = null;
+        Long page = null;
+        Long pageSize = null;
         String storeId = null;
         String zipCode = null;
         String sort = null;
@@ -253,7 +253,7 @@ public class TargetApiTest {
         URI xCallbackURL = null;
         String idempotencyKey = null;
         Boolean async = null;
-        Integer asyncWait = null;
+        Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.targetSearchProducts(query, page, pageSize, storeId, zipCode, sort, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);

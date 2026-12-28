@@ -10,8 +10,8 @@
 |**city** | **String** |  |  [optional] |
 |**state** | **String** |  |  [optional] |
 |**country** | **String** |  |  [optional] |
-|**latitude** | **BigDecimal** |  |  [optional] |
-|**longitude** | **BigDecimal** |  |  [optional] |
+|**latitude** | **Double** | Search centre, not a business. |  [optional] |
+|**longitude** | **Double** |  |  [optional] |
 
 
 

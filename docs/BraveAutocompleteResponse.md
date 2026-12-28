@@ -10,10 +10,10 @@
 |**query** | **String** |  |  |
 |**country** | **String** |  |  |
 |**suggestions** | **List&lt;BraveSuggestion&gt;** |  |  |
-|**resultCount** | **Integer** |  |  |
+|**resultCount** | **Long** |  |  |
 |**sourceUrl** | **String** |  |  |
 |**fetchedAt** | **String** |  |  |
-|**fetchedUtc** | **BigDecimal** |  |  |
+|**fetchedUtc** | **Double** |  |  |
 
 
 

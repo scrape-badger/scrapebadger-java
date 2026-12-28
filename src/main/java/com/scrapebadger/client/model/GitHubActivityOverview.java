@@ -72,22 +72,22 @@ public class GitHubActivityOverview {
   public static final String SERIALIZED_NAME_COMMITS_PERCENTAGE = "commits_percentage";
   @SerializedName(SERIALIZED_NAME_COMMITS_PERCENTAGE)
   @javax.annotation.Nullable
-  private Integer commitsPercentage;
+  private Long commitsPercentage;
 
   public static final String SERIALIZED_NAME_CODE_REVIEW_PERCENTAGE = "code_review_percentage";
   @SerializedName(SERIALIZED_NAME_CODE_REVIEW_PERCENTAGE)
   @javax.annotation.Nullable
-  private Integer codeReviewPercentage;
+  private Long codeReviewPercentage;
 
   public static final String SERIALIZED_NAME_PULL_REQUESTS_PERCENTAGE = "pull_requests_percentage";
   @SerializedName(SERIALIZED_NAME_PULL_REQUESTS_PERCENTAGE)
   @javax.annotation.Nullable
-  private Integer pullRequestsPercentage;
+  private Long pullRequestsPercentage;
 
   public static final String SERIALIZED_NAME_ISSUES_PERCENTAGE = "issues_percentage";
   @SerializedName(SERIALIZED_NAME_ISSUES_PERCENTAGE)
   @javax.annotation.Nullable
-  private Integer issuesPercentage;
+  private Long issuesPercentage;
 
   public GitHubActivityOverview() {
   }
@@ -157,7 +157,7 @@ public class GitHubActivityOverview {
   }
 
 
-  public GitHubActivityOverview commitsPercentage(@javax.annotation.Nullable Integer commitsPercentage) {
+  public GitHubActivityOverview commitsPercentage(@javax.annotation.Nullable Long commitsPercentage) {
     this.commitsPercentage = commitsPercentage;
     return this;
   }
@@ -167,16 +167,16 @@ public class GitHubActivityOverview {
    * @return commitsPercentage
    */
   @javax.annotation.Nullable
-  public Integer getCommitsPercentage() {
+  public Long getCommitsPercentage() {
     return commitsPercentage;
   }
 
-  public void setCommitsPercentage(@javax.annotation.Nullable Integer commitsPercentage) {
+  public void setCommitsPercentage(@javax.annotation.Nullable Long commitsPercentage) {
     this.commitsPercentage = commitsPercentage;
   }
 
 
-  public GitHubActivityOverview codeReviewPercentage(@javax.annotation.Nullable Integer codeReviewPercentage) {
+  public GitHubActivityOverview codeReviewPercentage(@javax.annotation.Nullable Long codeReviewPercentage) {
     this.codeReviewPercentage = codeReviewPercentage;
     return this;
   }
@@ -186,16 +186,16 @@ public class GitHubActivityOverview {
    * @return codeReviewPercentage
    */
   @javax.annotation.Nullable
-  public Integer getCodeReviewPercentage() {
+  public Long getCodeReviewPercentage() {
     return codeReviewPercentage;
   }
 
-  public void setCodeReviewPercentage(@javax.annotation.Nullable Integer codeReviewPercentage) {
+  public void setCodeReviewPercentage(@javax.annotation.Nullable Long codeReviewPercentage) {
     this.codeReviewPercentage = codeReviewPercentage;
   }
 
 
-  public GitHubActivityOverview pullRequestsPercentage(@javax.annotation.Nullable Integer pullRequestsPercentage) {
+  public GitHubActivityOverview pullRequestsPercentage(@javax.annotation.Nullable Long pullRequestsPercentage) {
     this.pullRequestsPercentage = pullRequestsPercentage;
     return this;
   }
@@ -205,16 +205,16 @@ public class GitHubActivityOverview {
    * @return pullRequestsPercentage
    */
   @javax.annotation.Nullable
-  public Integer getPullRequestsPercentage() {
+  public Long getPullRequestsPercentage() {
     return pullRequestsPercentage;
   }
 
-  public void setPullRequestsPercentage(@javax.annotation.Nullable Integer pullRequestsPercentage) {
+  public void setPullRequestsPercentage(@javax.annotation.Nullable Long pullRequestsPercentage) {
     this.pullRequestsPercentage = pullRequestsPercentage;
   }
 
 
-  public GitHubActivityOverview issuesPercentage(@javax.annotation.Nullable Integer issuesPercentage) {
+  public GitHubActivityOverview issuesPercentage(@javax.annotation.Nullable Long issuesPercentage) {
     this.issuesPercentage = issuesPercentage;
     return this;
   }
@@ -224,11 +224,11 @@ public class GitHubActivityOverview {
    * @return issuesPercentage
    */
   @javax.annotation.Nullable
-  public Integer getIssuesPercentage() {
+  public Long getIssuesPercentage() {
     return issuesPercentage;
   }
 
-  public void setIssuesPercentage(@javax.annotation.Nullable Integer issuesPercentage) {
+  public void setIssuesPercentage(@javax.annotation.Nullable Long issuesPercentage) {
     this.issuesPercentage = issuesPercentage;
   }
 

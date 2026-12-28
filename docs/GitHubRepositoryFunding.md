@@ -9,7 +9,7 @@
 |------------ | ------------- | ------------- | -------------|
 |**githubSponsors** | **List&lt;GitHubRepositoryAccount&gt;** |  |  [optional] |
 |**links** | **List&lt;GitHubFundingLink&gt;** |  |  [optional] |
-|**sponsorableCount** | **Integer** |  |  [optional] |
+|**sponsorableCount** | **Long** |  |  [optional] |
 |**sponsorsLink** | **String** |  |  [optional] |
 
 

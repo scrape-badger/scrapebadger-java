@@ -10,7 +10,7 @@
 |**id** | **String** |  |  |
 |**name** | **String** |  |  |
 |**countryCode** | **String** |  |  [optional] |
-|**reviewCount** | **Integer** |  |  [optional] |
+|**reviewCount** | **Long** |  |  [optional] |
 |**imageUrl** | **String** |  |  [optional] |
 |**isVerified** | **Boolean** |  |  |
 |**profileUrl** | **String** |  |  |

@@ -10,7 +10,7 @@
 |**name** | **String** |  |  |
 |**fullName** | **String** |  |  |
 |**link** | **String** |  |  |
-|**id** | **Integer** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**owner** | **GitHubRepositoryAccount** |  |  [optional] |
 |**description** | **String** |  |  [optional] |
 |**defaultBranch** | **String** |  |  [optional] |

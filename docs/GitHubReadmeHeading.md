@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**level** | **Integer** |  |  |
+|**level** | **Long** |  |  |
 |**text** | **String** |  |  |
 |**anchor** | **String** |  |  |
 

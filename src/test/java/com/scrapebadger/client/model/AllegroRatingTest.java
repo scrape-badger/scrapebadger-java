@@ -21,7 +21,6 @@ import com.google.gson.stream.JsonWriter;
 import com.scrapebadger.client.model.AllegroRatedOffer;
 import com.scrapebadger.client.model.AllegroSellerReply;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;

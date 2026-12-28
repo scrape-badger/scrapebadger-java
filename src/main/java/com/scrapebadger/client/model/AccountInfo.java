@@ -56,27 +56,27 @@ public class AccountInfo {
   public static final String SERIALIZED_NAME_CREDITS_BALANCE = "credits_balance";
   @SerializedName(SERIALIZED_NAME_CREDITS_BALANCE)
   @javax.annotation.Nonnull
-  private Integer creditsBalance;
+  private Long creditsBalance;
 
   public static final String SERIALIZED_NAME_SUBSCRIPTION_CREDITS_BALANCE = "subscription_credits_balance";
   @SerializedName(SERIALIZED_NAME_SUBSCRIPTION_CREDITS_BALANCE)
   @javax.annotation.Nonnull
-  private Integer subscriptionCreditsBalance;
+  private Long subscriptionCreditsBalance;
 
   public static final String SERIALIZED_NAME_TOTAL_CREDITS_BALANCE = "total_credits_balance";
   @SerializedName(SERIALIZED_NAME_TOTAL_CREDITS_BALANCE)
   @javax.annotation.Nonnull
-  private Integer totalCreditsBalance;
+  private Long totalCreditsBalance;
 
   public static final String SERIALIZED_NAME_MAX_CONCURRENCY = "max_concurrency";
   @SerializedName(SERIALIZED_NAME_MAX_CONCURRENCY)
   @javax.annotation.Nonnull
-  private Integer maxConcurrency;
+  private Long maxConcurrency;
 
   public static final String SERIALIZED_NAME_CONCURRENT_REQUESTS = "concurrent_requests";
   @SerializedName(SERIALIZED_NAME_CONCURRENT_REQUESTS)
   @javax.annotation.Nonnull
-  private Integer concurrentRequests;
+  private Long concurrentRequests;
 
   public static final String SERIALIZED_NAME_SUBSCRIPTION = "subscription";
   @SerializedName(SERIALIZED_NAME_SUBSCRIPTION)
@@ -91,7 +91,7 @@ public class AccountInfo {
   public AccountInfo() {
   }
 
-  public AccountInfo creditsBalance(@javax.annotation.Nonnull Integer creditsBalance) {
+  public AccountInfo creditsBalance(@javax.annotation.Nonnull Long creditsBalance) {
     this.creditsBalance = creditsBalance;
     return this;
   }
@@ -101,16 +101,16 @@ public class AccountInfo {
    * @return creditsBalance
    */
   @javax.annotation.Nonnull
-  public Integer getCreditsBalance() {
+  public Long getCreditsBalance() {
     return creditsBalance;
   }
 
-  public void setCreditsBalance(@javax.annotation.Nonnull Integer creditsBalance) {
+  public void setCreditsBalance(@javax.annotation.Nonnull Long creditsBalance) {
     this.creditsBalance = creditsBalance;
   }
 
 
-  public AccountInfo subscriptionCreditsBalance(@javax.annotation.Nonnull Integer subscriptionCreditsBalance) {
+  public AccountInfo subscriptionCreditsBalance(@javax.annotation.Nonnull Long subscriptionCreditsBalance) {
     this.subscriptionCreditsBalance = subscriptionCreditsBalance;
     return this;
   }
@@ -120,16 +120,16 @@ public class AccountInfo {
    * @return subscriptionCreditsBalance
    */
   @javax.annotation.Nonnull
-  public Integer getSubscriptionCreditsBalance() {
+  public Long getSubscriptionCreditsBalance() {
     return subscriptionCreditsBalance;
   }
 
-  public void setSubscriptionCreditsBalance(@javax.annotation.Nonnull Integer subscriptionCreditsBalance) {
+  public void setSubscriptionCreditsBalance(@javax.annotation.Nonnull Long subscriptionCreditsBalance) {
     this.subscriptionCreditsBalance = subscriptionCreditsBalance;
   }
 
 
-  public AccountInfo totalCreditsBalance(@javax.annotation.Nonnull Integer totalCreditsBalance) {
+  public AccountInfo totalCreditsBalance(@javax.annotation.Nonnull Long totalCreditsBalance) {
     this.totalCreditsBalance = totalCreditsBalance;
     return this;
   }
@@ -139,16 +139,16 @@ public class AccountInfo {
    * @return totalCreditsBalance
    */
   @javax.annotation.Nonnull
-  public Integer getTotalCreditsBalance() {
+  public Long getTotalCreditsBalance() {
     return totalCreditsBalance;
   }
 
-  public void setTotalCreditsBalance(@javax.annotation.Nonnull Integer totalCreditsBalance) {
+  public void setTotalCreditsBalance(@javax.annotation.Nonnull Long totalCreditsBalance) {
     this.totalCreditsBalance = totalCreditsBalance;
   }
 
 
-  public AccountInfo maxConcurrency(@javax.annotation.Nonnull Integer maxConcurrency) {
+  public AccountInfo maxConcurrency(@javax.annotation.Nonnull Long maxConcurrency) {
     this.maxConcurrency = maxConcurrency;
     return this;
   }
@@ -158,16 +158,16 @@ public class AccountInfo {
    * @return maxConcurrency
    */
   @javax.annotation.Nonnull
-  public Integer getMaxConcurrency() {
+  public Long getMaxConcurrency() {
     return maxConcurrency;
   }
 
-  public void setMaxConcurrency(@javax.annotation.Nonnull Integer maxConcurrency) {
+  public void setMaxConcurrency(@javax.annotation.Nonnull Long maxConcurrency) {
     this.maxConcurrency = maxConcurrency;
   }
 
 
-  public AccountInfo concurrentRequests(@javax.annotation.Nonnull Integer concurrentRequests) {
+  public AccountInfo concurrentRequests(@javax.annotation.Nonnull Long concurrentRequests) {
     this.concurrentRequests = concurrentRequests;
     return this;
   }
@@ -177,11 +177,11 @@ public class AccountInfo {
    * @return concurrentRequests
    */
   @javax.annotation.Nonnull
-  public Integer getConcurrentRequests() {
+  public Long getConcurrentRequests() {
     return concurrentRequests;
   }
 
-  public void setConcurrentRequests(@javax.annotation.Nonnull Integer concurrentRequests) {
+  public void setConcurrentRequests(@javax.annotation.Nonnull Long concurrentRequests) {
     this.concurrentRequests = concurrentRequests;
   }
 

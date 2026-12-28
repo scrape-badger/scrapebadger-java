@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**value** | **BigDecimal** |  |  [optional] |
+|**value** | **Double** |  |  [optional] |
 |**text** | **String** |  |  [optional] |
 
 

@@ -16,8 +16,8 @@
 |**seller** | **String** |  |  |
 |**sellerId** | **String** |  |  |
 |**superSeller** | **Boolean** |  |  |
-|**rating** | **BigDecimal** |  |  |
-|**ratingCount** | **Integer** |  |  |
+|**rating** | **Double** |  |  |
+|**ratingCount** | **Long** |  |  |
 |**parameters** | **Map&lt;String, List&lt;String&gt;&gt;** |  |  |
 |**largeImage** | **String** |  |  [optional] |
 |**bundleLabel** | **String** |  |  [optional] |
@@ -37,11 +37,11 @@
 |**unitPrices** | **List&lt;String&gt;** |  |  |
 |**badges** | **Map&lt;String, List&lt;String&gt;&gt;** |  |  |
 |**popularityTooltip** | **String** |  |  |
-|**position** | **Integer** |  |  |
+|**position** | **Long** |  |  |
 |**images** | **List&lt;String&gt;** |  |  |
 |**company** | **Boolean** |  |  |
 |**sellerUrl** | **String** |  |  |
-|**positiveFeedbackPercent** | **BigDecimal** |  |  |
+|**positiveFeedbackPercent** | **Double** |  |  |
 |**categoryId** | **String** |  |  |
 |**categoryPath** | **List&lt;String&gt;** |  |  |
 |**navigationCategoryId** | **String** |  |  |
@@ -54,7 +54,7 @@
 |**priceWithDelivery** | **String** |  |  |
 |**delivery** | **String** |  |  |
 |**popularity** | **String** |  |  |
-|**offerCount** | **Integer** |  |  |
+|**offerCount** | **Long** |  |  |
 |**sponsored** | **Boolean** |  |  |
 |**promoted** | **Boolean** |  |  |
 

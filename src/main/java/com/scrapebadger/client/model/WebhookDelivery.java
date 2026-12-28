@@ -125,12 +125,12 @@ public class WebhookDelivery {
   public static final String SERIALIZED_NAME_ATTEMPTS = "attempts";
   @SerializedName(SERIALIZED_NAME_ATTEMPTS)
   @javax.annotation.Nonnull
-  private Integer attempts;
+  private Long attempts;
 
   public static final String SERIALIZED_NAME_LAST_STATUS = "last_status";
   @SerializedName(SERIALIZED_NAME_LAST_STATUS)
   @javax.annotation.Nullable
-  private Integer lastStatus;
+  private Long lastStatus;
 
   public static final String SERIALIZED_NAME_LAST_ERROR = "last_error";
   @SerializedName(SERIALIZED_NAME_LAST_ERROR)
@@ -140,12 +140,12 @@ public class WebhookDelivery {
   public static final String SERIALIZED_NAME_CREATED_AT = "created_at";
   @SerializedName(SERIALIZED_NAME_CREATED_AT)
   @javax.annotation.Nonnull
-  private Integer createdAt;
+  private Long createdAt;
 
   public static final String SERIALIZED_NAME_DELIVERED_AT = "delivered_at";
   @SerializedName(SERIALIZED_NAME_DELIVERED_AT)
   @javax.annotation.Nullable
-  private Integer deliveredAt;
+  private Long deliveredAt;
 
   public static final String SERIALIZED_NAME_CALLBACK_HOST = "callback_host";
   @SerializedName(SERIALIZED_NAME_CALLBACK_HOST)
@@ -212,7 +212,7 @@ public class WebhookDelivery {
   }
 
 
-  public WebhookDelivery attempts(@javax.annotation.Nonnull Integer attempts) {
+  public WebhookDelivery attempts(@javax.annotation.Nonnull Long attempts) {
     this.attempts = attempts;
     return this;
   }
@@ -222,16 +222,16 @@ public class WebhookDelivery {
    * @return attempts
    */
   @javax.annotation.Nonnull
-  public Integer getAttempts() {
+  public Long getAttempts() {
     return attempts;
   }
 
-  public void setAttempts(@javax.annotation.Nonnull Integer attempts) {
+  public void setAttempts(@javax.annotation.Nonnull Long attempts) {
     this.attempts = attempts;
   }
 
 
-  public WebhookDelivery lastStatus(@javax.annotation.Nullable Integer lastStatus) {
+  public WebhookDelivery lastStatus(@javax.annotation.Nullable Long lastStatus) {
     this.lastStatus = lastStatus;
     return this;
   }
@@ -241,11 +241,11 @@ public class WebhookDelivery {
    * @return lastStatus
    */
   @javax.annotation.Nullable
-  public Integer getLastStatus() {
+  public Long getLastStatus() {
     return lastStatus;
   }
 
-  public void setLastStatus(@javax.annotation.Nullable Integer lastStatus) {
+  public void setLastStatus(@javax.annotation.Nullable Long lastStatus) {
     this.lastStatus = lastStatus;
   }
 
@@ -269,7 +269,7 @@ public class WebhookDelivery {
   }
 
 
-  public WebhookDelivery createdAt(@javax.annotation.Nonnull Integer createdAt) {
+  public WebhookDelivery createdAt(@javax.annotation.Nonnull Long createdAt) {
     this.createdAt = createdAt;
     return this;
   }
@@ -279,16 +279,16 @@ public class WebhookDelivery {
    * @return createdAt
    */
   @javax.annotation.Nonnull
-  public Integer getCreatedAt() {
+  public Long getCreatedAt() {
     return createdAt;
   }
 
-  public void setCreatedAt(@javax.annotation.Nonnull Integer createdAt) {
+  public void setCreatedAt(@javax.annotation.Nonnull Long createdAt) {
     this.createdAt = createdAt;
   }
 
 
-  public WebhookDelivery deliveredAt(@javax.annotation.Nullable Integer deliveredAt) {
+  public WebhookDelivery deliveredAt(@javax.annotation.Nullable Long deliveredAt) {
     this.deliveredAt = deliveredAt;
     return this;
   }
@@ -298,11 +298,11 @@ public class WebhookDelivery {
    * @return deliveredAt
    */
   @javax.annotation.Nullable
-  public Integer getDeliveredAt() {
+  public Long getDeliveredAt() {
     return deliveredAt;
   }
 
-  public void setDeliveredAt(@javax.annotation.Nullable Integer deliveredAt) {
+  public void setDeliveredAt(@javax.annotation.Nullable Long deliveredAt) {
     this.deliveredAt = deliveredAt;
   }
 

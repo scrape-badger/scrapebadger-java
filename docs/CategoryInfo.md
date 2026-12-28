@@ -10,7 +10,7 @@
 |**id** | **String** |  |  |
 |**name** | **String** |  |  |
 |**parentId** | **String** |  |  [optional] |
-|**businessCount** | **Integer** |  |  [optional] |
+|**businessCount** | **Long** |  |  [optional] |
 |**subcategories** | **List&lt;CategoryLevel&gt;** |  |  |
 
 

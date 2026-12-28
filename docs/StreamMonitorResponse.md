@@ -16,8 +16,8 @@ Stream monitor response.
 |**webhookUrl** | **String** |  |  |
 |**webhookSecretSet** | **Boolean** |  |  |
 |**filterTypes** | **List&lt;String&gt;** |  |  |
-|**creditsPerAccountPerDay** | **BigDecimal** |  |  |
-|**estimatedCreditsPerDay** | **BigDecimal** |  |  |
+|**creditsPerAccountPerDay** | **Double** |  |  |
+|**estimatedCreditsPerDay** | **Double** |  |  |
 |**pricingTier** | **String** |  |  |
 |**createdAt** | **OffsetDateTime** |  |  |
 |**updatedAt** | **OffsetDateTime** |  |  |

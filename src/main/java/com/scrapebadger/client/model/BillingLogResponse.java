@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.time.OffsetDateTime;
 import java.util.Arrays;
 
@@ -75,12 +74,12 @@ public class BillingLogResponse {
   public static final String SERIALIZED_NAME_NUM_ACCOUNTS = "num_accounts";
   @SerializedName(SERIALIZED_NAME_NUM_ACCOUNTS)
   @javax.annotation.Nonnull
-  private Integer numAccounts;
+  private Long numAccounts;
 
   public static final String SERIALIZED_NAME_CREDITS_DEDUCTED = "credits_deducted";
   @SerializedName(SERIALIZED_NAME_CREDITS_DEDUCTED)
   @javax.annotation.Nonnull
-  private BigDecimal creditsDeducted;
+  private Double creditsDeducted;
 
   public static final String SERIALIZED_NAME_TIER_LABEL = "tier_label";
   @SerializedName(SERIALIZED_NAME_TIER_LABEL)
@@ -90,7 +89,7 @@ public class BillingLogResponse {
   public static final String SERIALIZED_NAME_RATE_APPLIED = "rate_applied";
   @SerializedName(SERIALIZED_NAME_RATE_APPLIED)
   @javax.annotation.Nonnull
-  private BigDecimal rateApplied;
+  private Double rateApplied;
 
   public BillingLogResponse() {
   }
@@ -171,7 +170,7 @@ public class BillingLogResponse {
   }
 
 
-  public BillingLogResponse numAccounts(@javax.annotation.Nonnull Integer numAccounts) {
+  public BillingLogResponse numAccounts(@javax.annotation.Nonnull Long numAccounts) {
     this.numAccounts = numAccounts;
     return this;
   }
@@ -181,16 +180,16 @@ public class BillingLogResponse {
    * @return numAccounts
    */
   @javax.annotation.Nonnull
-  public Integer getNumAccounts() {
+  public Long getNumAccounts() {
     return numAccounts;
   }
 
-  public void setNumAccounts(@javax.annotation.Nonnull Integer numAccounts) {
+  public void setNumAccounts(@javax.annotation.Nonnull Long numAccounts) {
     this.numAccounts = numAccounts;
   }
 
 
-  public BillingLogResponse creditsDeducted(@javax.annotation.Nonnull BigDecimal creditsDeducted) {
+  public BillingLogResponse creditsDeducted(@javax.annotation.Nonnull Double creditsDeducted) {
     this.creditsDeducted = creditsDeducted;
     return this;
   }
@@ -200,11 +199,11 @@ public class BillingLogResponse {
    * @return creditsDeducted
    */
   @javax.annotation.Nonnull
-  public BigDecimal getCreditsDeducted() {
+  public Double getCreditsDeducted() {
     return creditsDeducted;
   }
 
-  public void setCreditsDeducted(@javax.annotation.Nonnull BigDecimal creditsDeducted) {
+  public void setCreditsDeducted(@javax.annotation.Nonnull Double creditsDeducted) {
     this.creditsDeducted = creditsDeducted;
   }
 
@@ -228,7 +227,7 @@ public class BillingLogResponse {
   }
 
 
-  public BillingLogResponse rateApplied(@javax.annotation.Nonnull BigDecimal rateApplied) {
+  public BillingLogResponse rateApplied(@javax.annotation.Nonnull Double rateApplied) {
     this.rateApplied = rateApplied;
     return this;
   }
@@ -238,11 +237,11 @@ public class BillingLogResponse {
    * @return rateApplied
    */
   @javax.annotation.Nonnull
-  public BigDecimal getRateApplied() {
+  public Double getRateApplied() {
     return rateApplied;
   }
 
-  public void setRateApplied(@javax.annotation.Nonnull BigDecimal rateApplied) {
+  public void setRateApplied(@javax.annotation.Nonnull Double rateApplied) {
     this.rateApplied = rateApplied;
   }
 

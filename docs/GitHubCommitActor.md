@@ -12,7 +12,7 @@
 |**profileName** | **String** |  |  [optional] |
 |**link** | **String** |  |  [optional] |
 |**avatarUrl** | **String** |  |  [optional] |
-|**id** | **Integer** |  |  [optional] |
+|**id** | **Long** |  |  [optional] |
 |**isGithub** | **Boolean** |  |  [optional] |
 
 

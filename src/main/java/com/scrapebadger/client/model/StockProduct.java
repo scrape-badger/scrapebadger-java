@@ -58,7 +58,7 @@ public class StockProduct {
   public static final String SERIALIZED_NAME_PRODUCT_ID = "productId";
   @SerializedName(SERIALIZED_NAME_PRODUCT_ID)
   @javax.annotation.Nonnull
-  private Integer productId;
+  private Long productId;
 
   public static final String SERIALIZED_NAME_PRODUCT_PRICE = "productPrice";
   @SerializedName(SERIALIZED_NAME_PRODUCT_PRICE)
@@ -78,7 +78,7 @@ public class StockProduct {
   public StockProduct() {
   }
 
-  public StockProduct productId(@javax.annotation.Nonnull Integer productId) {
+  public StockProduct productId(@javax.annotation.Nonnull Long productId) {
     this.productId = productId;
     return this;
   }
@@ -88,11 +88,11 @@ public class StockProduct {
    * @return productId
    */
   @javax.annotation.Nonnull
-  public Integer getProductId() {
+  public Long getProductId() {
     return productId;
   }
 
-  public void setProductId(@javax.annotation.Nonnull Integer productId) {
+  public void setProductId(@javax.annotation.Nonnull Long productId) {
     this.productId = productId;
   }
 

@@ -20,7 +20,7 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
+import java.time.OffsetDateTime;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 
@@ -70,12 +70,12 @@ public class GitHubRepositoryRelease {
   public static final String SERIALIZED_NAME_PUBLISHED_AT = "published_at";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_AT)
   @javax.annotation.Nullable
-  private String publishedAt;
+  private OffsetDateTime publishedAt;
 
   public static final String SERIALIZED_NAME_PUBLISHED_UTC = "published_utc";
   @SerializedName(SERIALIZED_NAME_PUBLISHED_UTC)
   @javax.annotation.Nullable
-  private BigDecimal publishedUtc;
+  private Double publishedUtc;
 
   public GitHubRepositoryRelease() {
   }
@@ -137,7 +137,7 @@ public class GitHubRepositoryRelease {
   }
 
 
-  public GitHubRepositoryRelease publishedAt(@javax.annotation.Nullable String publishedAt) {
+  public GitHubRepositoryRelease publishedAt(@javax.annotation.Nullable OffsetDateTime publishedAt) {
     this.publishedAt = publishedAt;
     return this;
   }
@@ -147,16 +147,16 @@ public class GitHubRepositoryRelease {
    * @return publishedAt
    */
   @javax.annotation.Nullable
-  public String getPublishedAt() {
+  public OffsetDateTime getPublishedAt() {
     return publishedAt;
   }
 
-  public void setPublishedAt(@javax.annotation.Nullable String publishedAt) {
+  public void setPublishedAt(@javax.annotation.Nullable OffsetDateTime publishedAt) {
     this.publishedAt = publishedAt;
   }
 
 
-  public GitHubRepositoryRelease publishedUtc(@javax.annotation.Nullable BigDecimal publishedUtc) {
+  public GitHubRepositoryRelease publishedUtc(@javax.annotation.Nullable Double publishedUtc) {
     this.publishedUtc = publishedUtc;
     return this;
   }
@@ -166,11 +166,11 @@ public class GitHubRepositoryRelease {
    * @return publishedUtc
    */
   @javax.annotation.Nullable
-  public BigDecimal getPublishedUtc() {
+  public Double getPublishedUtc() {
     return publishedUtc;
   }
 
-  public void setPublishedUtc(@javax.annotation.Nullable BigDecimal publishedUtc) {
+  public void setPublishedUtc(@javax.annotation.Nullable Double publishedUtc) {
     this.publishedUtc = publishedUtc;
   }
 
@@ -325,9 +325,6 @@ public class GitHubRepositoryRelease {
       }
       if ((jsonObj.get("tag") != null && !jsonObj.get("tag").isJsonNull()) && !jsonObj.get("tag").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `tag` to be a primitive type in the JSON string but got `%s`", jsonObj.get("tag").toString()));
-      }
-      if ((jsonObj.get("published_at") != null && !jsonObj.get("published_at").isJsonNull()) && !jsonObj.get("published_at").isJsonPrimitive()) {
-        throw new IllegalArgumentException(String.format("Expected the field `published_at` to be a primitive type in the JSON string but got `%s`", jsonObj.get("published_at").toString()));
       }
   }
 

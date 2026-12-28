@@ -20,7 +20,6 @@ import com.google.gson.annotations.SerializedName;
 import com.google.gson.stream.JsonReader;
 import com.google.gson.stream.JsonWriter;
 import java.io.IOException;
-import java.math.BigDecimal;
 import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -97,12 +96,12 @@ public class StreamMonitorResponse {
   public static final String SERIALIZED_NAME_CREDITS_PER_ACCOUNT_PER_DAY = "credits_per_account_per_day";
   @SerializedName(SERIALIZED_NAME_CREDITS_PER_ACCOUNT_PER_DAY)
   @javax.annotation.Nonnull
-  private BigDecimal creditsPerAccountPerDay;
+  private Double creditsPerAccountPerDay;
 
   public static final String SERIALIZED_NAME_ESTIMATED_CREDITS_PER_DAY = "estimated_credits_per_day";
   @SerializedName(SERIALIZED_NAME_ESTIMATED_CREDITS_PER_DAY)
   @javax.annotation.Nonnull
-  private BigDecimal estimatedCreditsPerDay;
+  private Double estimatedCreditsPerDay;
 
   public static final String SERIALIZED_NAME_PRICING_TIER = "pricing_tier";
   @SerializedName(SERIALIZED_NAME_PRICING_TIER)
@@ -290,7 +289,7 @@ public class StreamMonitorResponse {
   }
 
 
-  public StreamMonitorResponse creditsPerAccountPerDay(@javax.annotation.Nonnull BigDecimal creditsPerAccountPerDay) {
+  public StreamMonitorResponse creditsPerAccountPerDay(@javax.annotation.Nonnull Double creditsPerAccountPerDay) {
     this.creditsPerAccountPerDay = creditsPerAccountPerDay;
     return this;
   }
@@ -300,16 +299,16 @@ public class StreamMonitorResponse {
    * @return creditsPerAccountPerDay
    */
   @javax.annotation.Nonnull
-  public BigDecimal getCreditsPerAccountPerDay() {
+  public Double getCreditsPerAccountPerDay() {
     return creditsPerAccountPerDay;
   }
 
-  public void setCreditsPerAccountPerDay(@javax.annotation.Nonnull BigDecimal creditsPerAccountPerDay) {
+  public void setCreditsPerAccountPerDay(@javax.annotation.Nonnull Double creditsPerAccountPerDay) {
     this.creditsPerAccountPerDay = creditsPerAccountPerDay;
   }
 
 
-  public StreamMonitorResponse estimatedCreditsPerDay(@javax.annotation.Nonnull BigDecimal estimatedCreditsPerDay) {
+  public StreamMonitorResponse estimatedCreditsPerDay(@javax.annotation.Nonnull Double estimatedCreditsPerDay) {
     this.estimatedCreditsPerDay = estimatedCreditsPerDay;
     return this;
   }
@@ -319,11 +318,11 @@ public class StreamMonitorResponse {
    * @return estimatedCreditsPerDay
    */
   @javax.annotation.Nonnull
-  public BigDecimal getEstimatedCreditsPerDay() {
+  public Double getEstimatedCreditsPerDay() {
     return estimatedCreditsPerDay;
   }
 
-  public void setEstimatedCreditsPerDay(@javax.annotation.Nonnull BigDecimal estimatedCreditsPerDay) {
+  public void setEstimatedCreditsPerDay(@javax.annotation.Nonnull Double estimatedCreditsPerDay) {
     this.estimatedCreditsPerDay = estimatedCreditsPerDay;
   }
 
