@@ -129,6 +129,7 @@ public class EBayApiTest {
     public void ebayGetItemDetailTest() throws ApiException {
         String itemId = null;
         String domain = null;
+        String postalCode = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -136,7 +137,7 @@ public class EBayApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.ebayGetItemDetail(itemId, domain, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.ebayGetItemDetail(itemId, domain, postalCode, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
