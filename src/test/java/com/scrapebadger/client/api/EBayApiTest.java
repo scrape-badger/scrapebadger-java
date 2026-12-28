@@ -338,6 +338,7 @@ public class EBayApiTest {
         Boolean freeShipping = null;
         String location = null;
         String language = null;
+        String postalCode = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -345,7 +346,7 @@ public class EBayApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.ebaySearchListings(query, domain, categoryId, page, perPage, sortBy, condition, buyingFormat, minPrice, maxPrice, freeShipping, location, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.ebaySearchListings(query, domain, categoryId, page, perPage, sortBy, condition, buyingFormat, minPrice, maxPrice, freeShipping, location, language, postalCode, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
