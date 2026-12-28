@@ -297,6 +297,30 @@ public class TikTokApiTest {
     }
 
     /**
+     * Get new hashtag videos
+     *
+     * Poll a TikTok hashtag for new videos: those that its feed shows now and that your earlier polls did not return, newest first. Call it without a cursor first, then send the &#x60;next_cursor&#x60; of each answer with the next poll; it is always present, also when &#x60;videos&#x60; is empty. A poll that failed can be repeated with the same cursor. Each poll looks through up to 3 pages of the feed (about 60 videos, &#x60;scanned&#x60;). TikTok has no complete list of a hashtag by date, so this is a sample of its newest videos: poll busy hashtags more often.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void tiktokGetNewHashtagVideosTest() throws ApiException {
+        String name = null;
+        String region = null;
+        Integer withinHours = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.tiktokGetNewHashtagVideos(name, region, withinHours, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get oEmbed metadata
      *
      * Get cheap unauthenticated oEmbed metadata for a TikTok URL.
@@ -453,6 +477,28 @@ public class TikTokApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.tiktokGetUserVideos(username, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get video by URL
+     *
+     * Get full metadata for a TikTok video from its link, short share links included. The answer is that of &#x60;GET /v1/tiktok/videos/{video_id}&#x60;. A link that is not a TikTok video link is a 422; a short link that no longer leads to a video is a 404.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void tiktokGetVideoByUrlTest() throws ApiException {
+        String url = null;
+        String region = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Integer asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.tiktokGetVideoByUrl(url, region, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
