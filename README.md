@@ -102,7 +102,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.scrapebadger</groupId>
   <artifactId>scrapebadger</artifactId>
-  <version>0.3.0</version>
+  <version>0.3.1</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -118,7 +118,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.scrapebadger:scrapebadger:0.3.0"
+     implementation "com.scrapebadger:scrapebadger:0.3.1"
   }
 ```
 
@@ -132,7 +132,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/scrapebadger-0.3.0.jar`
+* `target/scrapebadger-0.3.1.jar`
 * `target/lib/*.jar`
 
 ## Getting Started

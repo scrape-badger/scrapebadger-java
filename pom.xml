@@ -5,7 +5,7 @@
     <artifactId>scrapebadger</artifactId>
     <packaging>jar</packaging>
     <name>scrapebadger</name>
-    <version>0.3.0</version>
+    <version>0.3.1</version>
     <url>https://github.com/openapitools/openapi-generator</url>
     <description>OpenAPI Java</description>
     <scm>

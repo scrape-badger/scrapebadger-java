@@ -23,6 +23,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
@@ -70,6 +71,14 @@ public class WebPresetTest {
     @Test
     public void presetTest() {
         // TODO: test preset
+    }
+
+    /**
+     * Test the property 'rendering'
+     */
+    @Test
+    public void renderingTest() {
+        // TODO: test rendering
     }
 
     /**

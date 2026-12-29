@@ -24,6 +24,7 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import org.openapitools.jackson.nullable.JsonNullable;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
@@ -183,6 +184,11 @@ public class WebPreset {
   @javax.annotation.Nullable
   private WebPresetSettings preset;
 
+  public static final String SERIALIZED_NAME_RENDERING = "rendering";
+  @SerializedName(SERIALIZED_NAME_RENDERING)
+  @javax.annotation.Nullable
+  private WebPresetSettings rendering;
+
   public static final String SERIALIZED_NAME_SUCCESS_RATE = "success_rate";
   @SerializedName(SERIALIZED_NAME_SUCCESS_RATE)
   @javax.annotation.Nullable
@@ -277,6 +283,25 @@ public class WebPreset {
 
   public void setPreset(@javax.annotation.Nullable WebPresetSettings preset) {
     this.preset = preset;
+  }
+
+
+  public WebPreset rendering(@javax.annotation.Nullable WebPresetSettings rendering) {
+    this.rendering = rendering;
+    return this;
+  }
+
+  /**
+   * What a request that renders runs on instead, on a host whose preset is a plain request; null when nothing special is known.
+   * @return rendering
+   */
+  @javax.annotation.Nullable
+  public WebPresetSettings getRendering() {
+    return rendering;
+  }
+
+  public void setRendering(@javax.annotation.Nullable WebPresetSettings rendering) {
+    this.rendering = rendering;
   }
 
 
@@ -376,14 +401,26 @@ public class WebPreset {
         Objects.equals(this.mode, webPreset.mode) &&
         Objects.equals(this.locked, webPreset.locked) &&
         Objects.equals(this.preset, webPreset.preset) &&
+        Objects.equals(this.rendering, webPreset.rendering) &&
         Objects.equals(this.successRate, webPreset.successRate) &&
         Objects.equals(this.requests, webPreset.requests)&&
         Objects.equals(this.additionalProperties, webPreset.additionalProperties);
   }
 
+  private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
+    return a == b || (a != null && b != null && a.isPresent() && b.isPresent() && Objects.deepEquals(a.get(), b.get()));
+  }
+
   @Override
   public int hashCode() {
-    return Objects.hash(host, mode, locked, preset, successRate, requests, additionalProperties);
+    return Objects.hash(host, mode, locked, preset, rendering, successRate, requests, additionalProperties);
+  }
+
+  private static <T> int hashCodeNullable(JsonNullable<T> a) {
+    if (a == null) {
+      return 1;
+    }
+    return a.isPresent() ? Arrays.deepHashCode(new Object[]{a.get()}) : 31;
   }
 
   @Override
@@ -394,6 +431,7 @@ public class WebPreset {
     sb.append("    mode: ").append(toIndentedString(mode)).append("\n");
     sb.append("    locked: ").append(toIndentedString(locked)).append("\n");
     sb.append("    preset: ").append(toIndentedString(preset)).append("\n");
+    sb.append("    rendering: ").append(toIndentedString(rendering)).append("\n");
     sb.append("    successRate: ").append(toIndentedString(successRate)).append("\n");
     sb.append("    requests: ").append(toIndentedString(requests)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
@@ -423,6 +461,7 @@ public class WebPreset {
     openapiFields.add("mode");
     openapiFields.add("locked");
     openapiFields.add("preset");
+    openapiFields.add("rendering");
     openapiFields.add("success_rate");
     openapiFields.add("requests");
 
@@ -472,6 +511,10 @@ public class WebPreset {
       }
       // validate the required field `preset`
       WebPresetSettings.validateJsonElement(jsonObj.get("preset"));
+      // validate the optional field `rendering`
+      if (jsonObj.get("rendering") != null && !jsonObj.get("rendering").isJsonNull()) {
+        WebPresetSettings.validateJsonElement(jsonObj.get("rendering"));
+      }
   }
 
   public static class CustomTypeAdapterFactory implements TypeAdapterFactory {
