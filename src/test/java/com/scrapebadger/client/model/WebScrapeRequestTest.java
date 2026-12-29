@@ -241,4 +241,36 @@ public class WebScrapeRequestTest {
         // TODO: test aiPrompt
     }
 
+    /**
+     * Test the property 'waitUntil'
+     */
+    @Test
+    public void waitUntilTest() {
+        // TODO: test waitUntil
+    }
+
+    /**
+     * Test the property 'followRedirects'
+     */
+    @Test
+    public void followRedirectsTest() {
+        // TODO: test followRedirects
+    }
+
+    /**
+     * Test the property 'blockDetection'
+     */
+    @Test
+    public void blockDetectionTest() {
+        // TODO: test blockDetection
+    }
+
+    /**
+     * Test the property 'preset'
+     */
+    @Test
+    public void presetTest() {
+        // TODO: test preset
+    }
+
 }

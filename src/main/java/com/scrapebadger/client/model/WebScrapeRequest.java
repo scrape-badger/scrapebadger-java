@@ -401,6 +401,136 @@ public class WebScrapeRequest {
   @javax.annotation.Nullable
   private String aiPrompt;
 
+  /**
+   * Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+   */
+  @JsonAdapter(WaitUntilEnum.Adapter.class)
+  public enum WaitUntilEnum {
+    COMMIT("commit"),
+    
+    DOMCONTENTLOADED("domcontentloaded"),
+    
+    LOAD("load"),
+    
+    NETWORKIDLE("networkidle");
+
+    private String value;
+
+    WaitUntilEnum(String value) {
+      this.value = value;
+    }
+
+    public String getValue() {
+      return value;
+    }
+
+    @Override
+    public String toString() {
+      return String.valueOf(value);
+    }
+
+    public static WaitUntilEnum fromValue(String value) {
+      for (WaitUntilEnum b : WaitUntilEnum.values()) {
+        if (b.value.equals(value)) {
+          return b;
+        }
+      }
+      throw new IllegalArgumentException("Unexpected value '" + value + "'");
+    }
+
+    public static class Adapter extends TypeAdapter<WaitUntilEnum> {
+      @Override
+      public void write(final JsonWriter jsonWriter, final WaitUntilEnum enumeration) throws IOException {
+        jsonWriter.value(enumeration.getValue());
+      }
+
+      @Override
+      public WaitUntilEnum read(final JsonReader jsonReader) throws IOException {
+        String value =  jsonReader.nextString();
+        return WaitUntilEnum.fromValue(value);
+      }
+    }
+
+    public static void validateJsonElement(JsonElement jsonElement) throws IOException {
+      String value = jsonElement.getAsString();
+      WaitUntilEnum.fromValue(value);
+    }
+  }
+
+  public static final String SERIALIZED_NAME_WAIT_UNTIL = "wait_until";
+  @SerializedName(SERIALIZED_NAME_WAIT_UNTIL)
+  @javax.annotation.Nullable
+  private WaitUntilEnum waitUntil;
+
+  public static final String SERIALIZED_NAME_FOLLOW_REDIRECTS = "follow_redirects";
+  @SerializedName(SERIALIZED_NAME_FOLLOW_REDIRECTS)
+  @javax.annotation.Nullable
+  private Boolean followRedirects = true;
+
+  public static final String SERIALIZED_NAME_BLOCK_DETECTION = "block_detection";
+  @SerializedName(SERIALIZED_NAME_BLOCK_DETECTION)
+  @javax.annotation.Nullable
+  private Boolean blockDetection = true;
+
+  /**
+   * How to use the host&#39;s preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response&#39;s preset.ignored lists the parameters that were not used. Default: auto.
+   */
+  @JsonAdapter(PresetEnum.Adapter.class)
+  public enum PresetEnum {
+    AUTO("auto"),
+    
+    PREFER("prefer"),
+    
+    OFF("off");
+
+    private String value;
+
+    PresetEnum(String value) {
+      this.value = value;
+    }
+
+    public String getValue() {
+      return value;
+    }
+
+    @Override
+    public String toString() {
+      return String.valueOf(value);
+    }
+
+    public static PresetEnum fromValue(String value) {
+      for (PresetEnum b : PresetEnum.values()) {
+        if (b.value.equals(value)) {
+          return b;
+        }
+      }
+      throw new IllegalArgumentException("Unexpected value '" + value + "'");
+    }
+
+    public static class Adapter extends TypeAdapter<PresetEnum> {
+      @Override
+      public void write(final JsonWriter jsonWriter, final PresetEnum enumeration) throws IOException {
+        jsonWriter.value(enumeration.getValue());
+      }
+
+      @Override
+      public PresetEnum read(final JsonReader jsonReader) throws IOException {
+        String value =  jsonReader.nextString();
+        return PresetEnum.fromValue(value);
+      }
+    }
+
+    public static void validateJsonElement(JsonElement jsonElement) throws IOException {
+      String value = jsonElement.getAsString();
+      PresetEnum.fromValue(value);
+    }
+  }
+
+  public static final String SERIALIZED_NAME_PRESET = "preset";
+  @SerializedName(SERIALIZED_NAME_PRESET)
+  @javax.annotation.Nullable
+  private PresetEnum preset = PresetEnum.AUTO;
+
   public WebScrapeRequest() {
   }
 
@@ -562,7 +692,7 @@ public class WebScrapeRequest {
   }
 
   /**
-   * Force JavaScript rendering. Default: false.
+   * Render the page in a browser. Default: false.
    * @return renderJs
    */
   @javax.annotation.Nullable
@@ -722,7 +852,7 @@ public class WebScrapeRequest {
   }
 
   /**
-   * ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success&#x3D;false, error&#x3D;fetch_failed) and is not billed; it never falls back to another country. A per-host override that pins a country takes precedence. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
+   * ISO 3166-1 alpha-2 country code for the proxy exit; the request goes out from an IP in that country (default US). Any alpha-2 code is accepted, with no allow-list. Targeting is country-level, not city-level. If no exit is available in that country the scrape fails (HTTP 200, success&#x3D;false, error&#x3D;fetch_failed) and is not billed; it never falls back to another country. A host whose preset enforces a country keeps it; the response&#39;s preset.used.country is the country used. Measured coverage per proxy tier: https://docs.scrapebadger.com/web-scraping/proxy-countries
    * @return country
    */
   @javax.annotation.Nullable
@@ -894,6 +1024,82 @@ public class WebScrapeRequest {
     this.aiPrompt = aiPrompt;
   }
 
+
+  public WebScrapeRequest waitUntil(@javax.annotation.Nullable WaitUntilEnum waitUntil) {
+    this.waitUntil = waitUntil;
+    return this;
+  }
+
+  /**
+   * Browser rendering only (set render_js: true): the page event to wait for before reading the page. networkidle waits until the page has made no network request for 500 ms, for pages that load their content late; it is the slowest. Default: domcontentloaded.
+   * @return waitUntil
+   */
+  @javax.annotation.Nullable
+  public WaitUntilEnum getWaitUntil() {
+    return waitUntil;
+  }
+
+  public void setWaitUntil(@javax.annotation.Nullable WaitUntilEnum waitUntil) {
+    this.waitUntil = waitUntil;
+  }
+
+
+  public WebScrapeRequest followRedirects(@javax.annotation.Nullable Boolean followRedirects) {
+    this.followRedirects = followRedirects;
+    return this;
+  }
+
+  /**
+   * false returns the target&#39;s first answer (a 301 or 302 with its Location header) instead of following it. It is always an HTTP fetch, so it cannot be combined with render_js or other browser options. Default: true.
+   * @return followRedirects
+   */
+  @javax.annotation.Nullable
+  public Boolean getFollowRedirects() {
+    return followRedirects;
+  }
+
+  public void setFollowRedirects(@javax.annotation.Nullable Boolean followRedirects) {
+    this.followRedirects = followRedirects;
+  }
+
+
+  public WebScrapeRequest blockDetection(@javax.annotation.Nullable Boolean blockDetection) {
+    this.blockDetection = blockDetection;
+    return this;
+  }
+
+  /**
+   * false returns whatever the target answered, including a page that looks blocked or empty, as a normal billed result. Use it for a site whose real pages are mistaken for a block. Default: true.
+   * @return blockDetection
+   */
+  @javax.annotation.Nullable
+  public Boolean getBlockDetection() {
+    return blockDetection;
+  }
+
+  public void setBlockDetection(@javax.annotation.Nullable Boolean blockDetection) {
+    this.blockDetection = blockDetection;
+  }
+
+
+  public WebScrapeRequest preset(@javax.annotation.Nullable PresetEnum preset) {
+    this.preset = preset;
+    return this;
+  }
+
+  /**
+   * How to use the host&#39;s preset, the settings we found to work best there (GET /v1/web/presets/{host} shows them). auto: parameters you set to something other than their default win, the preset fills in the rest. prefer: the preset wins over your engine, render_js, proxy_tier, country and headers. off: only your own parameters. On a host whose preset is enforced the enforced settings always apply; the response&#39;s preset.ignored lists the parameters that were not used. Default: auto.
+   * @return preset
+   */
+  @javax.annotation.Nullable
+  public PresetEnum getPreset() {
+    return preset;
+  }
+
+  public void setPreset(@javax.annotation.Nullable PresetEnum preset) {
+    this.preset = preset;
+  }
+
   /**
    * A container for additional, undeclared properties.
    * This is a holder for any undeclared properties as specified with
@@ -973,13 +1179,17 @@ public class WebScrapeRequest {
         Objects.equals(this.escalate, webScrapeRequest.escalate) &&
         Objects.equals(this.maxCost, webScrapeRequest.maxCost) &&
         Objects.equals(this.aiExtract, webScrapeRequest.aiExtract) &&
-        Objects.equals(this.aiPrompt, webScrapeRequest.aiPrompt)&&
+        Objects.equals(this.aiPrompt, webScrapeRequest.aiPrompt) &&
+        Objects.equals(this.waitUntil, webScrapeRequest.waitUntil) &&
+        Objects.equals(this.followRedirects, webScrapeRequest.followRedirects) &&
+        Objects.equals(this.blockDetection, webScrapeRequest.blockDetection) &&
+        Objects.equals(this.preset, webScrapeRequest.preset)&&
         Objects.equals(this.additionalProperties, webScrapeRequest.additionalProperties);
   }
 
   @Override
   public int hashCode() {
-    return Objects.hash(url, method, requestBody, contentType, proxyTier, evalJs, engine, format, renderJs, waitFor, waitTimeout, waitAfterLoad, jsScenario, sessionId, retryCount, retryOnBlock, country, customHeaders, screenshot, video, antiBot, escalate, maxCost, aiExtract, aiPrompt, additionalProperties);
+    return Objects.hash(url, method, requestBody, contentType, proxyTier, evalJs, engine, format, renderJs, waitFor, waitTimeout, waitAfterLoad, jsScenario, sessionId, retryCount, retryOnBlock, country, customHeaders, screenshot, video, antiBot, escalate, maxCost, aiExtract, aiPrompt, waitUntil, followRedirects, blockDetection, preset, additionalProperties);
   }
 
   @Override
@@ -1011,6 +1221,10 @@ public class WebScrapeRequest {
     sb.append("    maxCost: ").append(toIndentedString(maxCost)).append("\n");
     sb.append("    aiExtract: ").append(toIndentedString(aiExtract)).append("\n");
     sb.append("    aiPrompt: ").append(toIndentedString(aiPrompt)).append("\n");
+    sb.append("    waitUntil: ").append(toIndentedString(waitUntil)).append("\n");
+    sb.append("    followRedirects: ").append(toIndentedString(followRedirects)).append("\n");
+    sb.append("    blockDetection: ").append(toIndentedString(blockDetection)).append("\n");
+    sb.append("    preset: ").append(toIndentedString(preset)).append("\n");
     sb.append("    additionalProperties: ").append(toIndentedString(additionalProperties)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -1059,6 +1273,10 @@ public class WebScrapeRequest {
     openapiFields.add("max_cost");
     openapiFields.add("ai_extract");
     openapiFields.add("ai_prompt");
+    openapiFields.add("wait_until");
+    openapiFields.add("follow_redirects");
+    openapiFields.add("block_detection");
+    openapiFields.add("preset");
 
     // a set of required properties/fields (JSON key names)
     openapiRequiredFields = new HashSet<String>();
@@ -1140,6 +1358,20 @@ public class WebScrapeRequest {
       }
       if ((jsonObj.get("ai_prompt") != null && !jsonObj.get("ai_prompt").isJsonNull()) && !jsonObj.get("ai_prompt").isJsonPrimitive()) {
         throw new IllegalArgumentException(String.format("Expected the field `ai_prompt` to be a primitive type in the JSON string but got `%s`", jsonObj.get("ai_prompt").toString()));
+      }
+      if ((jsonObj.get("wait_until") != null && !jsonObj.get("wait_until").isJsonNull()) && !jsonObj.get("wait_until").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `wait_until` to be a primitive type in the JSON string but got `%s`", jsonObj.get("wait_until").toString()));
+      }
+      // validate the optional field `wait_until`
+      if (jsonObj.get("wait_until") != null && !jsonObj.get("wait_until").isJsonNull()) {
+        WaitUntilEnum.validateJsonElement(jsonObj.get("wait_until"));
+      }
+      if ((jsonObj.get("preset") != null && !jsonObj.get("preset").isJsonNull()) && !jsonObj.get("preset").isJsonPrimitive()) {
+        throw new IllegalArgumentException(String.format("Expected the field `preset` to be a primitive type in the JSON string but got `%s`", jsonObj.get("preset").toString()));
+      }
+      // validate the optional field `preset`
+      if (jsonObj.get("preset") != null && !jsonObj.get("preset").isJsonNull()) {
+        PresetEnum.validateJsonElement(jsonObj.get("preset"));
       }
   }
 

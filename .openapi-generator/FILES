@@ -231,6 +231,8 @@ docs/WallapopApi.md
 docs/WalmartApi.md
 docs/WebApi.md
 docs/WebDetectRequest.md
+docs/WebPreset.md
+docs/WebPresetSettings.md
 docs/WebScrapeRequest.md
 docs/WebhookCreate.md
 docs/WebhookDeliveries.md
@@ -514,6 +516,8 @@ src/main/java/com/scrapebadger/client/model/VintedStatus.java
 src/main/java/com/scrapebadger/client/model/VintedUserProfile.java
 src/main/java/com/scrapebadger/client/model/VintedUserSummary.java
 src/main/java/com/scrapebadger/client/model/WebDetectRequest.java
+src/main/java/com/scrapebadger/client/model/WebPreset.java
+src/main/java/com/scrapebadger/client/model/WebPresetSettings.java
 src/main/java/com/scrapebadger/client/model/WebScrapeRequest.java
 src/main/java/com/scrapebadger/client/model/WebhookCreate.java
 src/main/java/com/scrapebadger/client/model/WebhookDeliveries.java
@@ -765,6 +769,8 @@ src/test/java/com/scrapebadger/client/model/VintedStatusTest.java
 src/test/java/com/scrapebadger/client/model/VintedUserProfileTest.java
 src/test/java/com/scrapebadger/client/model/VintedUserSummaryTest.java
 src/test/java/com/scrapebadger/client/model/WebDetectRequestTest.java
+src/test/java/com/scrapebadger/client/model/WebPresetSettingsTest.java
+src/test/java/com/scrapebadger/client/model/WebPresetTest.java
 src/test/java/com/scrapebadger/client/model/WebScrapeRequestTest.java
 src/test/java/com/scrapebadger/client/model/WebhookCreateTest.java
 src/test/java/com/scrapebadger/client/model/WebhookDeliveriesTest.java
