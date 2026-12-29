@@ -84761,14 +84761,14 @@ paths:
           title: Community Id
           type: string
         style: simple
-      - description: Most results to return per page.
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: Most results to return per page.
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           minimum: 1
           title: Count
@@ -84938,14 +84938,14 @@ paths:
           title: Community Id
           type: string
         style: simple
-      - description: Most results to return per page.
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: Most results to return per page.
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           minimum: 1
           title: Count
@@ -85125,14 +85125,14 @@ paths:
           title: Query
           type: string
         style: form
-      - description: Most results to return per page.
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: Most results to return per page.
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           minimum: 1
           title: Count
@@ -85316,14 +85316,14 @@ paths:
           title: Cursor
           type: string
         style: form
-      - description: "Most items to return, 1-100."
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: "Most items to return, 1-100."
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           maximum: 100
           minimum: 1
@@ -86375,14 +86375,14 @@ paths:
           title: Cursor
           type: string
         style: form
-      - description: "Most items to return, 1-100."
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: "Most items to return, 1-100."
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           maximum: 100
           minimum: 1
@@ -90519,14 +90519,14 @@ paths:
           title: Cursor
           type: string
         style: form
-      - description: "Most items to return, 1-100."
+      - description: "How many to ask for, 1-100. A page can hold more or fewer."
         explode: true
         in: query
         name: count
         required: false
         schema:
           default: 20
-          description: "Most items to return, 1-100."
+          description: "How many to ask for, 1-100. A page can hold more or fewer."
           format: int64
           maximum: 100
           minimum: 1
