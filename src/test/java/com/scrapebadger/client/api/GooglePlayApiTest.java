@@ -91,6 +91,7 @@ public class GooglePlayApiTest {
     public void googlePlayGetAppPermissionsTest() throws ApiException {
         String appId = null;
         String lang = null;
+        String country = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -98,7 +99,7 @@ public class GooglePlayApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googlePlayGetAppPermissions(appId, lang, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googlePlayGetAppPermissions(appId, lang, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

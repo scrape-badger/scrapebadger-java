@@ -174,7 +174,6 @@ public class AmazonApiTest {
         Long maxPages = null;
         Boolean perStar = null;
         Long limit = null;
-        String wootOffer = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -182,7 +181,7 @@ public class AmazonApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.amazonGetProductReviews(asin, domain, page, sortBy, star, verifiedOnly, mediaOnly, mode, maxPages, perStar, limit, wootOffer, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.amazonGetProductReviews(asin, domain, page, sortBy, star, verifiedOnly, mediaOnly, mode, maxPages, perStar, limit, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

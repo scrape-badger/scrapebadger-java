@@ -187,6 +187,27 @@ public class TwitterApiTest {
     }
 
     /**
+     * Get about this account
+     *
+     * What X shows under \&quot;About this account\&quot;: where the account is based, how it connects, when it was created, its username changes and its verification.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetAboutThisAccountTest() throws ApiException {
+        String username = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetAboutThisAccount(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get article by ID
      *
      * Get a long-form article by its ID.
@@ -250,6 +271,52 @@ public class TwitterApiTest {
     }
 
     /**
+     * Get community members
+     *
+     * The members of an X community.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetCommunityMembersTest() throws ApiException {
+        String communityId = null;
+        Long count = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetCommunityMembers(communityId, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get community moderators
+     *
+     * The moderators of an X community.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetCommunityModeratorsTest() throws ApiException {
+        String communityId = null;
+        Long count = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetCommunityModerators(communityId, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get community notes
      *
      * Get community notes (Birdwatch) for a specific tweet.
@@ -282,6 +349,7 @@ public class TwitterApiTest {
         String communityId = null;
         String tweetType = null;
         String cursor = null;
+        Long count = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -289,7 +357,7 @@ public class TwitterApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.twitterGetCommunityTweets(communityId, tweetType, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.twitterGetCommunityTweets(communityId, tweetType, cursor, count, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -321,6 +389,94 @@ public class TwitterApiTest {
     }
 
     /**
+     * Get follower ids
+     *
+     * Only the numeric ids of a user&#39;s followers, up to 5,000 per page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetFollowerIdsTest() throws ApiException {
+        String username = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetFollowerIds(username, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get following ids
+     *
+     * Only the numeric ids of the accounts a user follows, up to 5,000 per page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetFollowingIdsTest() throws ApiException {
+        String username = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetFollowingIds(username, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get latest followers
+     *
+     * A user&#39;s followers, newest first, up to 200 per page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetLatestFollowersTest() throws ApiException {
+        String username = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetLatestFollowers(username, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get latest following
+     *
+     * The accounts a user follows, most recently followed first, up to 200 per page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetLatestFollowingTest() throws ApiException {
+        String username = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetLatestFollowing(username, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get list details
      *
      * Get details of a specific list.
@@ -338,6 +494,50 @@ public class TwitterApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.twitterGetListDetails(listId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get list members
+     *
+     * The accounts on an X list.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetListMembersTest() throws ApiException {
+        String listId = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetListMembers(listId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get list subscribers
+     *
+     * The accounts that follow an X list.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetListSubscribersTest() throws ApiException {
+        String listId = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetListSubscribers(listId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -437,6 +637,26 @@ public class TwitterApiTest {
     public void twitterGetStreamMonitorTest() throws ApiException {
         String monitorId = null;
         StreamMonitorResponse response = api.twitterGetStreamMonitor(monitorId);
+        // TODO: test validations
+    }
+
+    /**
+     * Get trend locations
+     *
+     * The places X has trends for, with the WOEID that &#x60;/trends/place/{woeid}&#x60; takes.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetTrendLocationsTest() throws ApiException {
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetTrendLocations(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -646,6 +866,7 @@ public class TwitterApiTest {
     public void twitterGetUserArticlesTest() throws ApiException {
         String userId = null;
         String cursor = null;
+        Long count = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -653,7 +874,7 @@ public class TwitterApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.twitterGetUserArticles(userId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.twitterGetUserArticles(userId, cursor, count, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -744,6 +965,28 @@ public class TwitterApiTest {
     }
 
     /**
+     * Get user highlights
+     *
+     * The posts a user shows on the Highlights tab of their profile, by numeric user id.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetUserHighlightsTest() throws ApiException {
+        String userId = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetUserHighlights(userId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get user mentions
      *
      * Get tweets mentioning a specific user.
@@ -807,6 +1050,28 @@ public class TwitterApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.twitterGetUserTweets(username, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get verified followers
+     *
+     * Verified accounts that follow a user, by numeric user id.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterGetVerifiedFollowersTest() throws ApiException {
+        String userId = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterGetVerifiedFollowers(userId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -947,6 +1212,7 @@ public class TwitterApiTest {
         String listId = null;
         String query = null;
         String cursor = null;
+        Long count = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -954,7 +1220,29 @@ public class TwitterApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.twitterSearchListTweets(listId, query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.twitterSearchListTweets(listId, query, cursor, count, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search lists
+     *
+     * Search public X lists.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterSearchListsTest() throws ApiException {
+        String query = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterSearchLists(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -970,6 +1258,9 @@ public class TwitterApiTest {
         String query = null;
         Double lat = null;
         Double _long = null;
+        String ip = null;
+        String granularity = null;
+        Long maxResults = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -977,7 +1268,7 @@ public class TwitterApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.twitterSearchPlaces(query, lat, _long, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.twitterSearchPlaces(query, lat, _long, ip, granularity, maxResults, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -1002,6 +1293,30 @@ public class TwitterApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.twitterSearchTweetsAcrossCommunities(query, tweetType, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search tweets in a community
+     *
+     * Search the tweets of one X community.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void twitterSearchTweetsInACommunityTest() throws ApiException {
+        String communityId = null;
+        String query = null;
+        Long count = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.twitterSearchTweetsInACommunity(communityId, query, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

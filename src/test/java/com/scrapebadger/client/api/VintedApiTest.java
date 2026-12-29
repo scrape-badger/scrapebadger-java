@@ -226,6 +226,7 @@ public class VintedApiTest {
     public void vintedSearchBrandsTest() throws ApiException {
         String keyword = null;
         String market = null;
+        Long perPage = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -233,7 +234,7 @@ public class VintedApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        BrandsResponse response = api.vintedSearchBrands(keyword, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        BrandsResponse response = api.vintedSearchBrands(keyword, market, perPage, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

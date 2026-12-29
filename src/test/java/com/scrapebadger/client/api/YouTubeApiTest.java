@@ -60,6 +60,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeChannelAboutTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -67,7 +69,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeChannelAbout(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeChannelAbout(channelId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -79,6 +81,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeChannelPlaylistsTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -86,7 +91,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeChannelPlaylists(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeChannelPlaylists(channelId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -98,6 +103,10 @@ public class YouTubeApiTest {
     @Test
     public void youtubeChannelShortsTest() throws ApiException {
         String channelId = null;
+        Boolean includePublishedAt = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -105,7 +114,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeChannelShorts(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeChannelShorts(channelId, includePublishedAt, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -117,6 +126,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeChannelStreamsTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -124,7 +136,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeChannelStreams(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeChannelStreams(channelId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -136,6 +148,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeChannelVideosTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -143,7 +158,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeChannelVideos(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeChannelVideos(channelId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -157,6 +172,8 @@ public class YouTubeApiTest {
         String videoId = null;
         String commentId = null;
         String continuation = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -164,7 +181,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeCommentReplies(videoId, commentId, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeCommentReplies(videoId, commentId, continuation, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -176,6 +193,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeCommunityPostCommentsTest() throws ApiException {
         String postId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -183,7 +203,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeCommunityPostComments(postId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeCommunityPostComments(postId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -195,6 +215,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeCommunityPostsTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -202,7 +225,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeCommunityPosts(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeCommunityPosts(channelId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -232,6 +255,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeGetACommunityPostTest() throws ApiException {
         String postId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -239,7 +264,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeGetACommunityPost(postId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeGetACommunityPost(postId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -251,6 +276,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeGetAMixRadioQueueTest() throws ApiException {
         String playlistId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -258,7 +285,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeGetAMixRadioQueue(playlistId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeGetAMixRadioQueue(playlistId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -270,6 +297,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeGetAShortTest() throws ApiException {
         String videoId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -277,7 +306,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeGetAShort(videoId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeGetAShort(videoId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -312,6 +341,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeGetPlaylistDetailTest() throws ApiException {
         String playlistId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -319,7 +350,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeGetPlaylistDetail(playlistId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeGetPlaylistDetail(playlistId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -353,6 +384,9 @@ public class YouTubeApiTest {
      */
     @Test
     public void youtubeGuestHomeFeedTest() throws ApiException {
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -360,7 +394,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeGuestHomeFeed(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeGuestHomeFeed(gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -395,6 +429,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeListCaptionTracksTest() throws ApiException {
         String videoId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -402,7 +438,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeListCaptionTracks(videoId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeListCaptionTracks(videoId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -416,6 +452,8 @@ public class YouTubeApiTest {
         String videoId = null;
         String continuation = null;
         Boolean replay = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -423,7 +461,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeLiveChatMessages(videoId, continuation, replay, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeLiveChatMessages(videoId, continuation, replay, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -454,6 +492,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubePlaylistItemsPageTest() throws ApiException {
         String playlistId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -461,7 +502,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubePlaylistItemsPage(playlistId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubePlaylistItemsPage(playlistId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -473,6 +514,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeRelatedVideosTest() throws ApiException {
         String videoId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -480,7 +524,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeRelatedVideos(videoId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeRelatedVideos(videoId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -493,6 +537,8 @@ public class YouTubeApiTest {
     public void youtubeResolveHandleUrlToIdTest() throws ApiException {
         String handle = null;
         String url = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -500,7 +546,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeResolveHandleUrlToId(handle, url, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeResolveHandleUrlToId(handle, url, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -513,6 +559,9 @@ public class YouTubeApiTest {
     public void youtubeSearchWithinAChannelTest() throws ApiException {
         String channelId = null;
         String query = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -520,7 +569,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeSearchWithinAChannel(channelId, query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeSearchWithinAChannel(channelId, query, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -561,6 +610,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeSearchYoutubeMusicTest() throws ApiException {
         String query = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -568,7 +620,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeSearchYoutubeMusic(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeSearchYoutubeMusic(query, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -580,6 +632,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeShortsBySoundTest() throws ApiException {
         String soundId = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -587,7 +642,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeShortsBySound(soundId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeShortsBySound(soundId, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -602,6 +657,7 @@ public class YouTubeApiTest {
     public void youtubeStreamFormatsTest() throws ApiException {
         String videoId = null;
         String client = null;
+        String gl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -609,7 +665,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeStreamFormats(videoId, client, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeStreamFormats(videoId, client, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -621,6 +677,8 @@ public class YouTubeApiTest {
     @Test
     public void youtubeSubscriberCountFastTest() throws ApiException {
         String channelId = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -628,7 +686,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeSubscriberCountFast(channelId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeSubscriberCountFast(channelId, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -657,6 +715,9 @@ public class YouTubeApiTest {
      */
     @Test
     public void youtubeTrendingShortsTest() throws ApiException {
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -664,7 +725,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeTrendingShorts(prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeTrendingShorts(gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -677,6 +738,7 @@ public class YouTubeApiTest {
     public void youtubeTrendingVideosTest() throws ApiException {
         String gl = null;
         String type = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -684,7 +746,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeTrendingVideos(gl, type, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeTrendingVideos(gl, type, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -735,6 +797,8 @@ public class YouTubeApiTest {
         String videoId = null;
         String sortBy = null;
         String continuation = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -742,7 +806,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeVideoComments(videoId, sortBy, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeVideoComments(videoId, sortBy, continuation, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -755,6 +819,8 @@ public class YouTubeApiTest {
     public void youtubeVideoTranscriptTest() throws ApiException {
         String videoId = null;
         String language = null;
+        String gl = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -762,7 +828,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeVideoTranscript(videoId, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeVideoTranscript(videoId, language, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -774,6 +840,9 @@ public class YouTubeApiTest {
     @Test
     public void youtubeVideosUnderAHashtagTest() throws ApiException {
         String tag = null;
+        String gl = null;
+        String hl = null;
+        String continuation = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -781,7 +850,7 @@ public class YouTubeApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.youtubeVideosUnderAHashtag(tag, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.youtubeVideosUnderAHashtag(tag, gl, hl, continuation, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

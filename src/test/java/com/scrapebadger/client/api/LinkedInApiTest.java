@@ -302,6 +302,7 @@ public class LinkedInApiTest {
     public void linkedinSuggestLocationGeoIdsTest() throws ApiException {
         String query = null;
         String type = null;
+        String country = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -309,7 +310,7 @@ public class LinkedInApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.linkedinSuggestLocationGeoIds(query, type, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.linkedinSuggestLocationGeoIds(query, type, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

@@ -95,6 +95,7 @@ public class TikTokApiTest {
         String region = null;
         Long count = null;
         String cursor = null;
+        String username = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -102,7 +103,7 @@ public class TikTokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetCommentReplies(commentId, videoId, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetCommentReplies(commentId, videoId, region, count, cursor, username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -119,6 +120,7 @@ public class TikTokApiTest {
         String region = null;
         Long count = null;
         String cursor = null;
+        String username = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -126,7 +128,7 @@ public class TikTokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetComments(videoId, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetComments(videoId, region, count, cursor, username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -355,6 +357,7 @@ public class TikTokApiTest {
         String region = null;
         Long count = null;
         String cursor = null;
+        String username = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -362,7 +365,7 @@ public class TikTokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetRelatedVideos(videoId, region, count, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetRelatedVideos(videoId, region, count, cursor, username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -423,6 +426,7 @@ public class TikTokApiTest {
     public void tiktokGetTranscriptTest() throws ApiException {
         String videoId = null;
         String region = null;
+        String username = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -430,7 +434,7 @@ public class TikTokApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.tiktokGetTranscript(videoId, region, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.tiktokGetTranscript(videoId, region, username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

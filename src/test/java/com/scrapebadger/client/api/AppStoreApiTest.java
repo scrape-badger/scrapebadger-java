@@ -92,6 +92,7 @@ public class AppStoreApiTest {
     public void appStoreGetDeveloperAppsTest() throws ApiException {
         String artistId = null;
         String country = null;
+        Long limit = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -99,7 +100,7 @@ public class AppStoreApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.appStoreGetDeveloperApps(artistId, country, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.appStoreGetDeveloperApps(artistId, country, limit, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

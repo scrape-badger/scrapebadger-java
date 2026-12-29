@@ -36,6 +36,78 @@ public class GoogleApiTest {
     private final GoogleApi api = new GoogleApi();
 
     /**
+     * Flight booking options
+     *
+     * Where a selected flight can be booked (the airline and travel agencies) and at what price. Slower than a flight search.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleFlightBookingOptionsTest() throws ApiException {
+        String selectionToken = null;
+        String currency = null;
+        String gl = null;
+        String hl = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleFlightBookingOptions(selectionToken, currency, gl, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get an ad
+     *
+     * One ad of the Google Ads Transparency Center with its variants, dates and regions.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleGetAnAdTest() throws ApiException {
+        String advertiserId = null;
+        String creativeId = null;
+        String region = null;
+        Boolean political = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleGetAnAd(advertiserId, creativeId, region, political, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get an advertiser
+     *
+     * An advertiser of the Google Ads Transparency Center: name, country, verification and number of ads.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleGetAnAdvertiserTest() throws ApiException {
+        String advertiserId = null;
+        String region = null;
+        String startDate = null;
+        String endDate = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleGetAnAdvertiser(advertiserId, region, startDate, endDate, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get author citations-per-year chart
      *
      * Return the citations-per-year chart for a Google Scholar author.
@@ -66,6 +138,9 @@ public class GoogleApiTest {
     public void googleGetBusinessPostsTest() throws ApiException {
         String dataId = null;
         String nextPageToken = null;
+        String gl = null;
+        String hl = null;
+        String placeId = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -73,7 +148,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGetBusinessPosts(dataId, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGetBusinessPosts(dataId, nextPageToken, gl, hl, placeId, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -131,6 +206,7 @@ public class GoogleApiTest {
         String dataId = null;
         String hl = null;
         String nextPageToken = null;
+        String gl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -138,7 +214,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGetPlacePhotos(dataId, hl, nextPageToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGetPlacePhotos(dataId, hl, nextPageToken, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -154,6 +230,8 @@ public class GoogleApiTest {
         String hl = null;
         String nextPageToken = null;
         Long results = null;
+        String gl = null;
+        Long offset = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -161,7 +239,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGetPlaceReviews(dataId, sortBy, hl, nextPageToken, results, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGetPlaceReviews(dataId, sortBy, hl, nextPageToken, results, gl, offset, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -200,6 +278,7 @@ public class GoogleApiTest {
     public void googleGetStockIndexQuoteTest() throws ApiException {
         String q = null;
         String hl = null;
+        String gl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -207,7 +286,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGetStockIndexQuote(q, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGetStockIndexQuote(q, hl, gl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -324,6 +403,7 @@ public class GoogleApiTest {
         Long maxPrice = null;
         String sortBy = null;
         String departureToken = null;
+        String legs = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -331,7 +411,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGoogleFlightsSearch(departureId, arrivalId, outboundDate, returnDate, tripType, adults, children, infantsInSeat, infantsOnLap, travelClass, currency, gl, hl, stops, maxPrice, sortBy, departureToken, legs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -494,6 +574,9 @@ public class GoogleApiTest {
         String domain = null;
         Long num = null;
         Long start = null;
+        String safe = null;
+        Long nfpr = null;
+        String tbs = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -501,7 +584,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGoogleShortsSearch(q, gl, hl, domain, num, start, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGoogleShortsSearch(q, gl, hl, domain, num, start, safe, nfpr, tbs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -563,6 +646,7 @@ public class GoogleApiTest {
         String asQdr = null;
         String asRq = null;
         String asSitesearch = null;
+        Long pages = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -570,7 +654,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleGoogleWebSearch(q, gl, hl, num, start, domain, device, userAgent, requireResolvedLinks, output, location, lr, tbs, safe, uule, filter, nfpr, cr, ludocid, lsig, kgmid, si, ibp, uds, aiOverview, mode, expandRelatedQuestions, oq, sourceid, ie, googleDomain, lat, lon, radius, colorScheme, tbm, udm, noCache, asDt, asEpq, asEq, asLq, asNlo, asNhi, asOq, asQ, asQdr, asRq, asSitesearch, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleGoogleWebSearch(q, gl, hl, num, start, domain, device, userAgent, requireResolvedLinks, output, location, lr, tbs, safe, uule, filter, nfpr, cr, ludocid, lsig, kgmid, si, ibp, uds, aiOverview, mode, expandRelatedQuestions, oq, sourceid, ie, googleDomain, lat, lon, radius, colorScheme, tbm, udm, noCache, asDt, asEpq, asEq, asLq, asNlo, asNhi, asOq, asQ, asQdr, asRq, asSitesearch, pages, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -619,6 +703,8 @@ public class GoogleApiTest {
         String mid = null;
         Boolean includeOffers = null;
         Boolean includeVariants = null;
+        String domain = null;
+        Boolean resolveDeepUrls = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -626,7 +712,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleImmersiveProductDetail(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleImmersiveProductDetail(pageToken, productId, q, gl, hl, catalogId, imageDocid, headlineOfferDocid, mid, includeOffers, includeVariants, domain, resolveDeepUrls, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -639,6 +725,8 @@ public class GoogleApiTest {
     public void googleInterestByRegionTest() throws ApiException {
         String q = null;
         String geo = null;
+        String date = null;
+        String resolution = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -646,7 +734,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleInterestByRegion(q, geo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleInterestByRegion(q, geo, date, resolution, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -660,6 +748,8 @@ public class GoogleApiTest {
         String q = null;
         String geo = null;
         String date = null;
+        Long category = null;
+        String gprop = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -667,7 +757,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleInterestOverTime(q, geo, date, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleInterestOverTime(q, geo, date, category, gprop, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -748,6 +838,7 @@ public class GoogleApiTest {
     public void googleRelatedTopicsQueriesTest() throws ApiException {
         String q = null;
         String geo = null;
+        String date = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -755,7 +846,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleRelatedTopicsQueries(q, geo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleRelatedTopicsQueries(q, geo, date, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -770,6 +861,63 @@ public class GoogleApiTest {
     public void googleResolveTest() throws ApiException {
         GoogleResolveRequest googleResolveRequest = null;
         GoogleResolveResponse response = api.googleResolve(googleResolveRequest);
+        // TODO: test validations
+    }
+
+    /**
+     * Search ads
+     *
+     * Ads in the Google Ads Transparency Center, by advertiser id or by domain or name.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleSearchAdsTest() throws ApiException {
+        String advertiserId = null;
+        String query = null;
+        String region = null;
+        String platform = null;
+        String format = null;
+        String startDate = null;
+        String endDate = null;
+        Boolean political = null;
+        Long num = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleSearchAds(advertiserId, query, region, platform, format, startDate, endDate, political, num, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search advertisers
+     *
+     * Find advertisers and domains in the Google Ads Transparency Center by name.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleSearchAdvertisersTest() throws ApiException {
+        String query = null;
+        String region = null;
+        Long num = null;
+        Long numDomains = null;
+        String country = null;
+        String cursor = null;
+        Boolean fuzzy = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleSearchAdvertisers(query, region, num, numDomains, country, cursor, fuzzy, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -791,6 +939,7 @@ public class GoogleApiTest {
         String imgtype = null;
         String safe = null;
         Long page = null;
+        Long results = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -798,7 +947,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleSearchGoogleImages(q, gl, hl, tbs, imgsz, imgcolor, imgtype, safe, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleSearchGoogleImages(q, gl, hl, tbs, imgsz, imgcolor, imgtype, safe, page, results, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -912,6 +1061,35 @@ public class GoogleApiTest {
     }
 
     /**
+     * Search Google Trends
+     *
+     * One endpoint for every kind of Google Trends data: pick interest over time, interest by region or related queries with &#x60;data_type&#x60;.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleSearchGoogleTrendsTest() throws ApiException {
+        String q = null;
+        String dataType = null;
+        String geo = null;
+        String date = null;
+        Long cat = null;
+        String gprop = null;
+        String region = null;
+        String language = null;
+        String tz = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleSearchGoogleTrends(q, dataType, geo, date, cat, gprop, region, language, tz, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Search Google Videos
      *
      * Search Google for video results.
@@ -926,6 +1104,11 @@ public class GoogleApiTest {
         String tbs = null;
         String safe = null;
         Long page = null;
+        String domain = null;
+        String location = null;
+        String uule = null;
+        String lr = null;
+        Long nfpr = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -933,7 +1116,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleSearchGoogleVideos(q, gl, hl, tbs, safe, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleSearchGoogleVideos(q, gl, hl, tbs, safe, page, domain, location, uule, lr, nfpr, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -1013,6 +1196,17 @@ public class GoogleApiTest {
         Long minPrice = null;
         Long maxPrice = null;
         String sortBy = null;
+        String hl = null;
+        String domain = null;
+        String lr = null;
+        Long page = null;
+        Long start = null;
+        Boolean freeShipping = null;
+        Boolean onSale = null;
+        String safe = null;
+        Long nfpr = null;
+        String tbs = null;
+        String shoprs = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -1020,7 +1214,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -1070,13 +1264,20 @@ public class GoogleApiTest {
     }
 
     /**
-     * Trending searches
+     * Trending now
+     *
+     * Searches trending right now in a country, with the filters of Google Trends.
      *
      * @throws ApiException if the Api call fails
      */
     @Test
-    public void googleTrendingSearchesTest() throws ApiException {
+    public void googleTrendingNowTest() throws ApiException {
         String geo = null;
+        Long hours = null;
+        String category = null;
+        String status = null;
+        String sort = null;
+        String hl = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -1084,7 +1285,27 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleTrendingSearches(geo, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleTrendingNow(geo, hours, category, status, sort, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Trending searches
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void googleTrendingSearchesTest() throws ApiException {
+        String geo = null;
+        String hl = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.googleTrendingSearches(geo, hl, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

@@ -456,6 +456,7 @@ public class InstagramApiTest {
     @Test
     public void instagramSearchUsersTest() throws ApiException {
         String query = null;
+        Long amount = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -463,7 +464,7 @@ public class InstagramApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.instagramSearchUsers(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.instagramSearchUsers(query, amount, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
