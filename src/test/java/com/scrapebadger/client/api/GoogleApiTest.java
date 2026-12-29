@@ -1204,6 +1204,7 @@ public class GoogleApiTest {
         Long start = null;
         Boolean freeShipping = null;
         Boolean onSale = null;
+        Boolean includeAds = null;
         String safe = null;
         Long nfpr = null;
         String tbs = null;
@@ -1215,7 +1216,7 @@ public class GoogleApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 

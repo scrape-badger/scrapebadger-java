@@ -4176,7 +4176,7 @@ public class Example {
 
 <a id="googleSearchProducts"></a>
 # **googleSearchProducts**
-> Object googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
+> Object googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2)
 
 Search products
 
@@ -4214,6 +4214,7 @@ public class Example {
     Long start = 56L; // Long | Number of results to skip.
     Boolean freeShipping = false; // Boolean | Only products with free shipping.
     Boolean onSale = false; // Boolean | Only products on sale.
+    Boolean includeAds = false; // Boolean | When the results page has no sponsored products, read them from Google's ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only.
     String safe = "off"; // String | SafeSearch: `active` or `off`.
     Long nfpr = 0L; // Long | `1` turns off results for a corrected spelling.
     String tbs = "tbs_example"; // String | Google's own advanced filter string.
@@ -4226,7 +4227,7 @@ public class Example {
     URI callbackUrl = new URI(); // URI | Query form of `X-Callback-URL` (URL-encode it). Implies async; on its own the answer is an immediate `202` (wait 0). Not sent to the scraper.
     String idempotencyKey2 = "idempotencyKey_example"; // String | Query form of `Idempotency-Key`. Not sent to the scraper.
     try {
-      Object result = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+      Object result = apiInstance.googleSearchProducts(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling GoogleApi#googleSearchProducts");
@@ -4255,6 +4256,7 @@ public class Example {
 | **start** | **Long**| Number of results to skip. | [optional] |
 | **freeShipping** | **Boolean**| Only products with free shipping. | [optional] [default to false] |
 | **onSale** | **Boolean**| Only products on sale. | [optional] [default to false] |
+| **includeAds** | **Boolean**| When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. | [optional] [default to false] |
 | **safe** | **String**| SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. | [optional] [default to off] |
 | **nfpr** | **Long**| &#x60;1&#x60; turns off results for a corrected spelling. | [optional] [default to 0] |
 | **tbs** | **String**| Google&#39;s own advanced filter string. | [optional] |

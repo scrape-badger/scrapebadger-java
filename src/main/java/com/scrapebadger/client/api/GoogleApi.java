@@ -10676,6 +10676,7 @@ public class GoogleApi {
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to off)
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -10699,7 +10700,7 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchProductsCall(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    public okhttp3.Call googleSearchProductsCall(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, Boolean includeAds, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         String basePath = null;
         // Operation Servers
         String[] localBasePaths = new String[] {  };
@@ -10772,6 +10773,10 @@ public class GoogleApi {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("on_sale", onSale));
         }
 
+        if (includeAds != null) {
+            localVarQueryParams.addAll(localVarApiClient.parameterToPair("include_ads", includeAds));
+        }
+
         if (safe != null) {
             localVarQueryParams.addAll(localVarApiClient.parameterToPair("safe", safe));
         }
@@ -10839,13 +10844,13 @@ public class GoogleApi {
     }
 
     @SuppressWarnings("rawtypes")
-    private okhttp3.Call googleSearchProductsValidateBeforeCall(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
+    private okhttp3.Call googleSearchProductsValidateBeforeCall(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, Boolean includeAds, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback _callback) throws ApiException {
         // verify the required parameter 'q' is set
         if (q == null) {
             throw new ApiException("Missing the required parameter 'q' when calling googleSearchProducts(Async)");
         }
 
-        return googleSearchProductsCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        return googleSearchProductsCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
 
     }
 
@@ -10864,6 +10869,7 @@ public class GoogleApi {
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to off)
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -10886,8 +10892,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public Object googleSearchProducts(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        ApiResponse<Object> localVarResp = googleSearchProductsWithHttpInfo(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+    public Object googleSearchProducts(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, Boolean includeAds, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        ApiResponse<Object> localVarResp = googleSearchProductsWithHttpInfo(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         return localVarResp.getData();
     }
 
@@ -10906,6 +10912,7 @@ public class GoogleApi {
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to off)
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -10928,8 +10935,8 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public ApiResponse<Object> googleSearchProductsWithHttpInfo(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
-        okhttp3.Call localVarCall = googleSearchProductsValidateBeforeCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
+    public ApiResponse<Object> googleSearchProductsWithHttpInfo(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, Boolean includeAds, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2) throws ApiException {
+        okhttp3.Call localVarCall = googleSearchProductsValidateBeforeCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, null);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         return localVarApiClient.execute(localVarCall, localVarReturnType);
     }
@@ -10949,6 +10956,7 @@ public class GoogleApi {
      * @param start Number of results to skip. (optional)
      * @param freeShipping Only products with free shipping. (optional, default to false)
      * @param onSale Only products on sale. (optional, default to false)
+     * @param includeAds When the results page has no sponsored products, read them from Google&#39;s ad preview for the same search and country. ads_status then says present, absent (Google sent the preview and it had none) or unavailable (a retry may return them). Adds a few seconds when the preview is needed. First page only. (optional, default to false)
      * @param safe SafeSearch: &#x60;active&#x60; or &#x60;off&#x60;. (optional, default to off)
      * @param nfpr &#x60;1&#x60; turns off results for a corrected spelling. (optional, default to 0)
      * @param tbs Google&#39;s own advanced filter string. (optional)
@@ -10972,9 +10980,9 @@ public class GoogleApi {
         <tr><td> 202 </td><td> Accepted: the async call is still running (it outlived its wait, or a callback was given with no wait). Poll &#x60;next_action.url&#x60;. A repeat with the same &#x60;Idempotency-Key&#x60; answers what that poll answers, with &#x60;Idempotent-Replayed: true&#x60;. </td><td>  * Location - &#x60;/v1/requests/{request_id}&#x60;. <br>  * Retry-After - Seconds until the next poll. <br>  * Idempotent-Replayed - &#x60;true&#x60; when this answers an earlier call with the same key. <br>  </td></tr>
      </table>
      */
-    public okhttp3.Call googleSearchProductsAsync(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
+    public okhttp3.Call googleSearchProductsAsync(String q, String gl, Long minPrice, Long maxPrice, String sortBy, String hl, String domain, String lr, Long page, Long start, Boolean freeShipping, Boolean onSale, Boolean includeAds, String safe, Long nfpr, String tbs, String shoprs, String prefer, URI xCallbackURL, String idempotencyKey, Boolean async, Long asyncWait, URI callbackUrl, String idempotencyKey2, final ApiCallback<Object> _callback) throws ApiException {
 
-        okhttp3.Call localVarCall = googleSearchProductsValidateBeforeCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
+        okhttp3.Call localVarCall = googleSearchProductsValidateBeforeCall(q, gl, minPrice, maxPrice, sortBy, hl, domain, lr, page, start, freeShipping, onSale, includeAds, safe, nfpr, tbs, shoprs, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2, _callback);
         Type localVarReturnType = new TypeToken<Object>(){}.getType();
         localVarApiClient.executeAsync(localVarCall, localVarReturnType, _callback);
         return localVarCall;
