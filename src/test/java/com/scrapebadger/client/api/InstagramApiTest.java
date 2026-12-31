@@ -117,6 +117,30 @@ public class InstagramApiTest {
     }
 
     /**
+     * Get comment replies
+     *
+     * Replies to a comment, paginated. &#x60;comment_id&#x60; is the &#x60;pk&#x60; of a comment.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetCommentRepliesTest() throws ApiException {
+        String code = null;
+        String commentId = null;
+        Long amount = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetCommentReplies(code, commentId, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get comments
      *
      * @throws ApiException if the Api call fails
@@ -202,6 +226,27 @@ public class InstagramApiTest {
     }
 
     /**
+     * Get highlight
+     *
+     * One highlight with its stories in &#x60;items&#x60;. Take &#x60;pk&#x60; from an item of &#x60;/v1/instagram/users/{username}/highlights&#x60;.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetHighlightTest() throws ApiException {
+        String highlightPk = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetHighlight(highlightPk, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get highlights
      *
      * @throws ApiException if the Api call fails
@@ -259,6 +304,48 @@ public class InstagramApiTest {
     }
 
     /**
+     * Get oEmbed
+     *
+     * The post&#39;s oEmbed data: title, author, thumbnail and embed HTML.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetOembedTest() throws ApiException {
+        String code = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetOembed(code, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get pinned posts
+     *
+     * The posts the user pinned to the top of the profile.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetPinnedPostsTest() throws ApiException {
+        String username = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetPinnedPosts(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Get post/reel detail
      *
      * Single post or reel: caption, media, counts, tags, location, carousel.
@@ -297,6 +384,27 @@ public class InstagramApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramGetProfile(username, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get story
+     *
+     * One active story. Take &#x60;pk&#x60; from an item of &#x60;/v1/instagram/users/{username}/stories&#x60;.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetStoryTest() throws ApiException {
+        String storyPk = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetStory(storyPk, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -366,6 +474,51 @@ public class InstagramApiTest {
     }
 
     /**
+     * Get user videos
+     *
+     * Video posts from the user&#39;s feed, paginated. A page can hold a few more than &#x60;amount&#x60;.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramGetUserVideosTest() throws ApiException {
+        String username = null;
+        Long amount = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramGetUserVideos(username, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Hashtag reels
+     *
+     * Reels Instagram shows for &#x60;#tag&#x60;, in one page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramHashtagReelsTest() throws ApiException {
+        String tag = null;
+        Long amount = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramHashtagReels(tag, amount, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Health
      *
      * @throws ApiException if the Api call fails
@@ -384,6 +537,28 @@ public class InstagramApiTest {
     @Test
     public void instagramHealthHeadTest() throws ApiException {
         Object response = api.instagramHealthHead();
+        // TODO: test validations
+    }
+
+    /**
+     * Media using an audio track
+     *
+     * Reels that use the track, paginated. &#x60;audio_id&#x60; is the &#x60;audio_cluster_id&#x60; of a track.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramMediaUsingAnAudioTrackTest() throws ApiException {
+        String audioId = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramMediaUsingAnAudioTrack(audioId, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -411,6 +586,29 @@ public class InstagramApiTest {
     }
 
     /**
+     * Recent location posts
+     *
+     * Newest posts tagged at a location, paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramRecentLocationPostsTest() throws ApiException {
+        Long locationPk = null;
+        Long amount = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramRecentLocationPosts(locationPk, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Related profiles
      *
      * @throws ApiException if the Api call fails
@@ -430,6 +628,28 @@ public class InstagramApiTest {
     }
 
     /**
+     * Search followers
+     *
+     * Followers of the user whose username or name matches &#x60;query&#x60;, in one page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramSearchFollowersTest() throws ApiException {
+        String username = null;
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramSearchFollowers(username, query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
      * Search hashtags
      *
      * @throws ApiException if the Api call fails
@@ -445,6 +665,92 @@ public class InstagramApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramSearchHashtags(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search locations
+     *
+     * Places near a point: name, address, category and coordinates. &#x60;pk&#x60; is null here; the &#x60;location_pk&#x60; the other location endpoints take is &#x60;location.pk&#x60; of a post.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramSearchLocationsTest() throws ApiException {
+        Double lat = null;
+        Double lng = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramSearchLocations(lat, lng, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search music
+     *
+     * Audio tracks for a keyword. &#x60;audio_cluster_id&#x60; is the &#x60;audio_id&#x60; that &#x60;/v1/instagram/audio/{audio_id}/media&#x60; takes.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramSearchMusicTest() throws ApiException {
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramSearchMusic(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search reels
+     *
+     * Reels for a keyword, under &#x60;reels_serp_modules[].clips[].media&#x60;, as Instagram sends them. Pass &#x60;next_cursor&#x60; back as &#x60;cursor&#x60; for the next page.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramSearchReelsTest() throws ApiException {
+        String query = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramSearchReels(query, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Search suggestions
+     *
+     * What Instagram suggests for the beginning of a search, under &#x60;list[].keyword.name&#x60;.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramSearchSuggestionsTest() throws ApiException {
+        String query = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramSearchSuggestions(query, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -488,6 +794,50 @@ public class InstagramApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         Object response = api.instagramTopHashtagPosts(tag, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Top location posts
+     *
+     * Top posts tagged at a location, paginated.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramTopLocationPostsTest() throws ApiException {
+        Long locationPk = null;
+        Long amount = null;
+        String cursor = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramTopLocationPosts(locationPk, amount, cursor, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Trending audio
+     *
+     * Audio tracks trending now. &#x60;audio_cluster_id&#x60; is the &#x60;audio_id&#x60; that &#x60;/v1/instagram/audio/{audio_id}/media&#x60; takes.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void instagramTrendingAudioTest() throws ApiException {
+        String product = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        Object response = api.instagramTrendingAudio(product, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
