@@ -23214,6 +23214,18 @@ paths:
           title: Language
           type: string
         style: form
+      - description: "private|business: only sellers of that kind, as registered with\
+          \ eBay (UK and EU sellers)"
+        explode: true
+        in: query
+        name: seller_type
+        required: false
+        schema:
+          description: "private|business: only sellers of that kind, as registered\
+            \ with eBay (UK and EU sellers)"
+          title: Seller Type
+          type: string
+        style: form
       - description: "`respond-async[, wait=N]` (RFC 7240): run the call async. If\
           \ it has not finished after `wait` seconds (0-120, default 25) the answer\
           \ is `202` with a `request_id`; poll `GET /v1/requests/{request_id}`. Its\
@@ -24034,6 +24046,31 @@ paths:
             \ delivery is priced for"
           title: Postal Code
           type: string
+        style: form
+      - description: "private|business: only sellers of that kind, as registered with\
+          \ eBay (UK and EU sellers)"
+        explode: true
+        in: query
+        name: seller_type
+        required: false
+        schema:
+          description: "private|business: only sellers of that kind, as registered\
+            \ with eBay (UK and EU sellers)"
+          title: Seller Type
+          type: string
+        style: form
+      - description: "Fill each result's seller_type, which eBay does not print on\
+          \ every marketplace. Takes a few seconds longer"
+        explode: true
+        in: query
+        name: include_seller_type
+        required: false
+        schema:
+          default: false
+          description: "Fill each result's seller_type, which eBay does not print\
+            \ on every marketplace. Takes a few seconds longer"
+          title: Include Seller Type
+          type: boolean
         style: form
       - description: "`respond-async[, wait=N]` (RFC 7240): run the call async. If\
           \ it has not finished after `wait` seconds (0-120, default 25) the answer\

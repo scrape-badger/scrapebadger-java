@@ -81,6 +81,7 @@ public class EBayApiTest {
         Double maxPrice = null;
         String location = null;
         String language = null;
+        String sellerType = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -88,7 +89,7 @@ public class EBayApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.ebayCompletedSoldListings(query, seller, domain, categoryId, page, perPage, sortBy, condition, minPrice, maxPrice, location, language, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.ebayCompletedSoldListings(query, seller, domain, categoryId, page, perPage, sortBy, condition, minPrice, maxPrice, location, language, sellerType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
@@ -340,6 +341,8 @@ public class EBayApiTest {
         String location = null;
         String language = null;
         String postalCode = null;
+        String sellerType = null;
+        Boolean includeSellerType = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -347,7 +350,7 @@ public class EBayApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.ebaySearchListings(query, domain, categoryId, page, perPage, sortBy, condition, buyingFormat, minPrice, maxPrice, freeShipping, location, language, postalCode, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.ebaySearchListings(query, domain, categoryId, page, perPage, sortBy, condition, buyingFormat, minPrice, maxPrice, freeShipping, location, language, postalCode, sellerType, includeSellerType, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
