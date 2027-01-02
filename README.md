@@ -26,7 +26,7 @@ PRs here, request changes via the [roadmap](https://github.com/scrape-badger/roa
 <dependency>
   <groupId>com.scrapebadger</groupId>
   <artifactId>scrapebadger</artifactId>
-  <version>0.3.0</version>
+  <version>0.4.0</version>
 </dependency>
 ```
 
@@ -102,7 +102,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.scrapebadger</groupId>
   <artifactId>scrapebadger</artifactId>
-  <version>0.3.1</version>
+  <version>0.4.0</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -118,7 +118,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.scrapebadger:scrapebadger:0.3.1"
+     implementation "com.scrapebadger:scrapebadger:0.4.0"
   }
 ```
 
@@ -132,7 +132,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/scrapebadger-0.3.1.jar`
+* `target/scrapebadger-0.4.0.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
