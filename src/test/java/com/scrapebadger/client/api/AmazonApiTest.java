@@ -242,6 +242,8 @@ public class AmazonApiTest {
         String sellerId = null;
         String domain = null;
         Long page = null;
+        Double minPrice = null;
+        Double maxPrice = null;
         String prefer = null;
         URI xCallbackURL = null;
         String idempotencyKey = null;
@@ -249,7 +251,7 @@ public class AmazonApiTest {
         Long asyncWait = null;
         URI callbackUrl = null;
         String idempotencyKey2 = null;
-        Object response = api.amazonGetSellerStorefrontProducts(sellerId, domain, page, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        Object response = api.amazonGetSellerStorefrontProducts(sellerId, domain, page, minPrice, maxPrice, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
