@@ -185,6 +185,8 @@ docs/KayakFlightOffer.md
 docs/KayakFlightSearch.md
 docs/KayakFlightSegment.md
 docs/KayakHotel.md
+docs/KayakHotelCalendar.md
+docs/KayakHotelCalendarDay.md
 docs/KayakHotelDetails.md
 docs/KayakHotelFilters.md
 docs/KayakHotelOffer.md
@@ -536,6 +538,8 @@ src/main/java/com/scrapebadger/client/model/KayakFlightOffer.java
 src/main/java/com/scrapebadger/client/model/KayakFlightSearch.java
 src/main/java/com/scrapebadger/client/model/KayakFlightSegment.java
 src/main/java/com/scrapebadger/client/model/KayakHotel.java
+src/main/java/com/scrapebadger/client/model/KayakHotelCalendar.java
+src/main/java/com/scrapebadger/client/model/KayakHotelCalendarDay.java
 src/main/java/com/scrapebadger/client/model/KayakHotelDetails.java
 src/main/java/com/scrapebadger/client/model/KayakHotelFilters.java
 src/main/java/com/scrapebadger/client/model/KayakHotelOffer.java
@@ -835,6 +839,8 @@ src/test/java/com/scrapebadger/client/model/KayakFlightOfferTest.java
 src/test/java/com/scrapebadger/client/model/KayakFlightSearchTest.java
 src/test/java/com/scrapebadger/client/model/KayakFlightSegmentTest.java
 src/test/java/com/scrapebadger/client/model/KayakFlightTest.java
+src/test/java/com/scrapebadger/client/model/KayakHotelCalendarDayTest.java
+src/test/java/com/scrapebadger/client/model/KayakHotelCalendarTest.java
 src/test/java/com/scrapebadger/client/model/KayakHotelDetailsTest.java
 src/test/java/com/scrapebadger/client/model/KayakHotelFiltersTest.java
 src/test/java/com/scrapebadger/client/model/KayakHotelOfferTest.java

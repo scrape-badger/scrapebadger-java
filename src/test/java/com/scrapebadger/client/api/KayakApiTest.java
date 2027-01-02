@@ -20,6 +20,7 @@ import com.scrapebadger.client.model.KayakCalendar;
 import com.scrapebadger.client.model.KayakCarSearch;
 import com.scrapebadger.client.model.KayakExplore;
 import com.scrapebadger.client.model.KayakFlightSearch;
+import com.scrapebadger.client.model.KayakHotelCalendar;
 import com.scrapebadger.client.model.KayakHotelDetails;
 import com.scrapebadger.client.model.KayakHotelRates;
 import com.scrapebadger.client.model.KayakHotelReviews;
@@ -161,6 +162,28 @@ public class KayakApiTest {
         URI callbackUrl = null;
         String idempotencyKey2 = null;
         KayakHotelDetails response = api.kayakGetHotel(hotelId, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
+        // TODO: test validations
+    }
+
+    /**
+     * Get hotel calendar
+     *
+     * Which days of the coming year are low, medium or high for hotels in a city, as Kayak rates them. Levels only, no prices, and only for the days Kayak has rated: usually 100 to 340 of them, depending on the city and the market. 5 credits; empty results free.
+     *
+     * @throws ApiException if the Api call fails
+     */
+    @Test
+    public void kayakGetHotelCalendarTest() throws ApiException {
+        String destination = null;
+        String market = null;
+        String prefer = null;
+        URI xCallbackURL = null;
+        String idempotencyKey = null;
+        Boolean async = null;
+        Long asyncWait = null;
+        URI callbackUrl = null;
+        String idempotencyKey2 = null;
+        KayakHotelCalendar response = api.kayakGetHotelCalendar(destination, market, prefer, xCallbackURL, idempotencyKey, async, asyncWait, callbackUrl, idempotencyKey2);
         // TODO: test validations
     }
 
